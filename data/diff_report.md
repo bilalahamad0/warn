@@ -1,6 +1,6 @@
 # WARN Layoff Monitor — Diff Report
 
-**Generated:** 2026-11-28 19:41:32 UTC
+**Generated:** 2026-11-29 04:51:40 UTC
 
 ---
 ## 📊 Data Comparison (Latest vs Snapshot)
@@ -106,7 +106,6 @@ M data/changelog.jsonl
  M data/states/me/warn_snapshot.json
  M data/states/mi/changelog.jsonl
  M data/states/mi/meta.json
- M data/states/mi/raw_download
  M data/states/mi/warn_cumulative.json
  M data/states/mi/warn_latest.json
  M data/states/mi/warn_snapshot.json
@@ -188,6 +187,7 @@ M data/changelog.jsonl
  M data/states/ut/warn_snapshot.json
  M data/states/va/changelog.jsonl
  M data/states/va/meta.json
+ M data/states/va/raw_download
  M data/states/va/warn_cumulative.json
  M data/states/va/warn_latest.json
  M data/states/va/warn_snapshot.json
@@ -218,16 +218,17 @@ M data/changelog.jsonl
 
 **Recent commits:**
 ```
+458f53140 auto: WARN data update [skip ci]
 f9b6a81d1 auto: WARN data update [skip ci]
 c134a2094 auto: WARN data update [skip ci]
 917e1ebbd auto: WARN data update [skip ci]
 2ea275d47 auto: WARN data update [skip ci]
-f16c7d675 auto: WARN data update [skip ci]
 ```
 
 ---
 ## 📋 Recent Changelog (last 10 runs)
 
+- `2026-11-29T04:37:05.434199+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-11-28T19:27:11.070280+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-11-28T05:34:05.675320+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-11-27T20:37:28.269160+00:00` — +0 added, -0 removed, 0 employees (new)
@@ -237,4 +238,3 @@ f16c7d675 auto: WARN data update [skip ci]
 - `2026-11-25T21:01:22.030500+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-11-25T06:09:49.289220+00:00` — +0 added, -541 removed, 0 employees (new)
 - `2026-11-24T21:51:06.118794+00:00` — +0 added, -0 removed, 0 employees (new)
-- `2026-11-24T07:39:46.961432+00:00` — +0 added, -0 removed, 0 employees (new)
