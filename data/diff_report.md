@@ -1,6 +1,6 @@
 # WARN Layoff Monitor — Diff Report
 
-**Generated:** 2026-11-29 20:06:23 UTC
+**Generated:** 2026-11-30 05:23:10 UTC
 
 ---
 ## 📊 Data Comparison (Latest vs Snapshot)
@@ -27,6 +27,7 @@ M data/changelog.jsonl
  M data/states/ak/warn_latest.json
  M data/states/ak/warn_snapshot.json
  M data/states/al/changelog.jsonl
+ M data/states/al/raw_download
  M data/states/al/warn_cumulative.json
  M data/states/al/warn_latest.json
  M data/states/al/warn_snapshot.json
@@ -105,6 +106,7 @@ M data/changelog.jsonl
  M data/states/me/warn_snapshot.json
  M data/states/mi/changelog.jsonl
  M data/states/mi/meta.json
+ M data/states/mi/raw_download
  M data/states/mi/warn_cumulative.json
  M data/states/mi/warn_latest.json
  M data/states/mi/warn_snapshot.json
@@ -127,7 +129,6 @@ M data/changelog.jsonl
  M data/states/nd/warn_snapshot.json
  M data/states/ne/changelog.jsonl
  M data/states/ne/meta.json
- M data/states/ne/raw_download
  M data/states/ne/warn_cumulative.json
  M data/states/ne/warn_latest.json
  M data/states/ne/warn_snapshot.json
@@ -175,13 +176,18 @@ M data/changelog.jsonl
  M data/states/sd/warn_cumulative.json
  M data/states/sd/warn_latest.json
  M data/states/sd/warn_snapshot.json
+ M data/states/tn/changelog.jsonl
+ M data/states/tn/raw_download
+ M data/states/tn/warn_cumulative.json
+ M data/states/tn/warn_latest.json
+ M data/states/tn/warn_snapshot.json
  M data/states/ut/changelog.jsonl
- M data/states/ut/meta.json
  M data/states/ut/warn_cumulative.json
  M data/states/ut/warn_latest.json
  M data/states/ut/warn_snapshot.json
  M data/states/va/changelog.jsonl
  M data/states/va/meta.json
+ M data/states/va/raw_download
  M data/states/va/warn_cumulative.json
  M data/states/va/warn_latest.json
  M data/states/va/warn_snapshot.json
@@ -212,16 +218,17 @@ M data/changelog.jsonl
 
 **Recent commits:**
 ```
+f265e62ba auto: WARN data update [skip ci]
 fad684b82 chore: weekly AI metrics update [skip actions]
 1fd02434f auto: WARN data update [skip ci]
 458f53140 auto: WARN data update [skip ci]
 f9b6a81d1 auto: WARN data update [skip ci]
-c134a2094 auto: WARN data update [skip ci]
 ```
 
 ---
 ## 📋 Recent Changelog (last 10 runs)
 
+- `2026-11-30T05:08:15.094247+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-11-29T19:51:33.678245+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-11-29T04:37:05.434199+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-11-28T19:27:11.070280+00:00` — +0 added, -0 removed, 0 employees (new)
@@ -231,4 +238,3 @@ c134a2094 auto: WARN data update [skip ci]
 - `2026-11-26T20:52:05.621504+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-11-26T06:00:42.815670+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-11-25T21:01:22.030500+00:00` — +0 added, -0 removed, 0 employees (new)
-- `2026-11-25T06:09:49.289220+00:00` — +0 added, -541 removed, 0 employees (new)
