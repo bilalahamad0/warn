@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T05:24:16.273282+00:00",
+  "updated_at": "2026-12-01T01:03:56.074059+00:00",
   "candidates": [
     {
       "id": "7a18493f0ba5",
@@ -1669,6 +1669,42 @@
         "CA:Intel Corporation (SC-12)__2026-11-15__19",
         "CA:Intel Corporation (SC-9)__2026-11-15__4",
         "CA:Intel Corporation (SC-11)__2026-11-15__1"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "9be2aaecfa36",
+      "created_at": "2026-12-01T01:03:56.074036+00:00",
+      "status": "pending",
+      "company": "sea pines rehabilitation hospital",
+      "display": "Sea Pines Rehabilitation Hospital",
+      "employees": 316,
+      "states": [
+        "FL"
+      ],
+      "per_state": {
+        "FL": 316
+      },
+      "sites": 1,
+      "card": {
+        "place": "MELBOURNE, FL",
+        "effective": "Nov 2, 2026",
+        "employees": 316
+      },
+      "arm": "size",
+      "reason": "316 >= 250",
+      "text": "Sea Pines Rehabilitation Hospital filed a WARN notice for 316 job cuts in MELBOURNE, FL.\n\nEffective Nov 2, 2026.\n\n#layoffs #Florida",
+      "thread": [],
+      "weighted_len": 131,
+      "warnings": [],
+      "keys": [
+        "FL:Sea Pines Rehabilitation Hospital__2026-11-02__316"
       ],
       "approved_by": null,
       "approved_at": null,

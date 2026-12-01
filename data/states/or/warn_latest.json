@@ -1,11 +1,23 @@
 {
-  "total_records": 1385,
-  "total_employees": 187473,
+  "total_records": 1386,
+  "total_employees": 187553,
   "date_range_start": "1988-11-28",
-  "date_range_end": "2026-10-30",
-  "last_updated": "2026-11-30T05:19:55.053997+00:00",
+  "date_range_end": "2026-11-30",
+  "last_updated": "2026-12-01T00:59:44.162888+00:00",
   "source_url": "https://ccwd.hecc.oregon.gov/Layoff/WARN",
   "records": [
+    {
+      "state": "OR",
+      "company": "Calaroga Terrace",
+      "notice_date": "2026-11-30",
+      "effective_date": "2027-01-29",
+      "employees": 80,
+      "layoff_type": "Permanent closure",
+      "county": "",
+      "city": "Portland",
+      "address": "",
+      "industry": ""
+    },
     {
       "state": "OR",
       "company": "HS/PRS - Morrison Home Study and Post R",

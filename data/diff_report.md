@@ -1,6 +1,6 @@
 # WARN Layoff Monitor — Diff Report
 
-**Generated:** 2026-11-30 05:23:10 UTC
+**Generated:** 2026-12-01 01:02:53 UTC
 
 ---
 ## 📊 Data Comparison (Latest vs Snapshot)
@@ -52,6 +52,7 @@ M data/changelog.jsonl
  M data/states/de/warn_latest.json
  M data/states/de/warn_snapshot.json
  M data/states/fl/changelog.jsonl
+ M data/states/fl/raw_download
  M data/states/fl/warn_cumulative.json
  M data/states/fl/warn_latest.json
  M data/states/fl/warn_snapshot.json
@@ -120,15 +121,23 @@ M data/changelog.jsonl
  M data/states/ms/warn_latest.json
  M data/states/ms/warn_snapshot.json
  M data/states/mt/changelog.jsonl
+ M data/states/mt/meta.json
+ M data/states/mt/raw_download.xlsx
  M data/states/mt/warn_cumulative.json
  M data/states/mt/warn_latest.json
  M data/states/mt/warn_snapshot.json
+ M data/states/nc/changelog.jsonl
+ M data/states/nc/meta.json
+ M data/states/nc/warn_cumulative.json
+ M data/states/nc/warn_latest.json
+ M data/states/nc/warn_snapshot.json
  M data/states/nd/changelog.jsonl
  M data/states/nd/warn_cumulative.json
  M data/states/nd/warn_latest.json
  M data/states/nd/warn_snapshot.json
  M data/states/ne/changelog.jsonl
  M data/states/ne/meta.json
+ M data/states/ne/raw_download
  M data/states/ne/warn_cumulative.json
  M data/states/ne/warn_latest.json
  M data/states/ne/warn_snapshot.json
@@ -154,6 +163,7 @@ M data/changelog.jsonl
  M data/states/or/changelog.jsonl
  M data/states/or/latest.xlsx
  M data/states/or/meta.json
+ M data/states/or/raw_download
  M data/states/or/warn_cumulative.json
  M data/states/or/warn_latest.json
  M data/states/or/warn_snapshot.json
@@ -182,6 +192,7 @@ M data/changelog.jsonl
  M data/states/tn/warn_latest.json
  M data/states/tn/warn_snapshot.json
  M data/states/ut/changelog.jsonl
+ M data/states/ut/meta.json
  M data/states/ut/warn_cumulative.json
  M data/states/ut/warn_latest.json
  M data/states/ut/warn_snapshot.json
@@ -198,6 +209,7 @@ M data/changelog.jsonl
  M data/states/vt/warn_snapshot.json
  M data/states/wa/changelog.jsonl
  M data/states/wa/meta.json
+ M data/states/wa/raw_download
  M data/states/wa/warn_cumulative.json
  M data/states/wa/warn_latest.json
  M data/states/wa/warn_snapshot.json
@@ -218,16 +230,17 @@ M data/changelog.jsonl
 
 **Recent commits:**
 ```
+c7729152a auto: WARN data update [skip ci]
 f265e62ba auto: WARN data update [skip ci]
 fad684b82 chore: weekly AI metrics update [skip actions]
 1fd02434f auto: WARN data update [skip ci]
 458f53140 auto: WARN data update [skip ci]
-f9b6a81d1 auto: WARN data update [skip ci]
 ```
 
 ---
 ## 📋 Recent Changelog (last 10 runs)
 
+- `2026-12-01T00:47:04.294942+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-11-30T05:08:15.094247+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-11-29T19:51:33.678245+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-11-29T04:37:05.434199+00:00` — +0 added, -0 removed, 0 employees (new)
@@ -237,4 +250,3 @@ f9b6a81d1 auto: WARN data update [skip ci]
 - `2026-11-27T05:55:14.392973+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-11-26T20:52:05.621504+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-11-26T06:00:42.815670+00:00` — +0 added, -0 removed, 0 employees (new)
-- `2026-11-25T21:01:22.030500+00:00` — +0 added, -0 removed, 0 employees (new)
