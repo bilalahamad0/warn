@@ -1,9 +1,9 @@
 {
-  "total_records": 486,
-  "total_employees": 36942,
+  "total_records": 487,
+  "total_employees": 37198,
   "date_range_start": "2025-01-02",
-  "date_range_end": "2026-11-30",
-  "last_updated": "2026-12-01T00:50:14.400421+00:00",
+  "date_range_end": "2026-12-01",
+  "last_updated": "2026-12-02T09:55:25.948914+00:00",
   "source_url": "https://reactwarn.floridajobs.org/WarnList/Records",
   "records": [
     {
@@ -5837,6 +5837,18 @@
       "city": "MELBOURNE",
       "address": "101 East Florida Avenue",
       "industry": "Health Care and Social Assistance"
+    },
+    {
+      "state": "FL",
+      "company": "Federal Highway Acquisition LLC, d/b/a The Big Easy Casino",
+      "notice_date": "2026-12-01",
+      "effective_date": "2027-01-31",
+      "employees": 256,
+      "layoff_type": "",
+      "county": "",
+      "city": "HALLANDALE",
+      "address": "831 North Federal Highway",
+      "industry": "Arts, Entertainment, and Recreation"
     }
   ]
 }

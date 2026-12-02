@@ -1,5 +1,17 @@
 [
  {
+  "employer": "Xanitos, Inc.",
+  "city": "Phoenix",
+  "zip": "85008",
+  "lwib_area": "5 - ARIZONA@WORK - City of Phoenix",
+  "notice_date": "Nov 30, 2026",
+  "warn_type": "WARN",
+  "record_number": "1017",
+  "detail_page_url": "https://www.azjobconnection.gov/search/warn_lookups/1017",
+  "number_of_employees_affected": "105",
+  "address": "2601 E. Roosevelt St; Phoenix, Arizona 85008"
+ },
+ {
   "employer": "ISS Action, Inc.",
   "city": "Tucson",
   "zip": "85714",

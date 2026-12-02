@@ -1,9 +1,9 @@
 {
-  "total_records": 4844,
-  "total_employees": 421935,
+  "total_records": 4846,
+  "total_employees": 422761,
   "date_range_start": "2016-01-04",
-  "date_range_end": "2026-11-04",
-  "last_updated": "2026-11-25T06:21:43.476501+00:00",
+  "date_range_end": "2026-11-06",
+  "last_updated": "2026-12-02T10:03:39.845305+00:00",
   "source_url": "https://public.tableau.com/views/WorkerAdjustmentRetrainingNotificationWARN/WARN.csv?%3Adisplay_static_image=y&%3AbootstrapWhenNotified=true&%3Aembed=true&%3Alanguage=en-US&:embed=y&:showVizHome=n&:apiID=host0",
   "records": [
     {
@@ -1468,18 +1468,6 @@
       "county": "Queens",
       "city": "",
       "address": "35-10 156th Street Flushing, NY, 11354",
-      "industry": ""
-    },
-    {
-      "state": "NY",
-      "company": "The Children's Village",
-      "notice_date": "2026-04-01",
-      "effective_date": "2026-06-30",
-      "employees": 200,
-      "layoff_type": "Closure Permanent",
-      "county": "Westchester",
-      "city": "",
-      "address": "1 Echo Hill Dobbs Ferry, NY, 10522",
       "industry": ""
     },
     {
@@ -58132,6 +58120,42 @@
       "county": "Monroe",
       "city": "",
       "address": "100 McAuley Drive Rochester, NY, 14610",
+      "industry": ""
+    },
+    {
+      "state": "NY",
+      "company": "The Children's Village",
+      "notice_date": "2026-04-01",
+      "effective_date": "2026-06-30",
+      "employees": 138,
+      "layoff_type": "Closure Permanent",
+      "county": "Westchester",
+      "city": "",
+      "address": "1 Echo Hill Dobbs Ferry, NY, 10522",
+      "industry": ""
+    },
+    {
+      "state": "NY",
+      "company": "Weil, Gotshal & Manges, LLP",
+      "notice_date": "2026-11-06",
+      "effective_date": "2027-02-04",
+      "employees": 157,
+      "layoff_type": "Closure Permanent",
+      "county": "New York",
+      "city": "",
+      "address": "600 Madison Avenue New York, NY, 10022",
+      "industry": ""
+    },
+    {
+      "state": "NY",
+      "company": "Weil, Gotshal & Manges, LLP",
+      "notice_date": "2026-11-06",
+      "effective_date": "2027-02-04",
+      "employees": 731,
+      "layoff_type": "Closure Permanent",
+      "county": "New York",
+      "city": "",
+      "address": "767 5th Avenue New York, NY, 10153",
       "industry": ""
     }
   ]

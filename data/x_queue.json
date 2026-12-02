@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T01:03:56.074059+00:00",
+  "updated_at": "2026-12-02T10:08:39.738943+00:00",
   "candidates": [
     {
       "id": "7a18493f0ba5",
@@ -1705,6 +1705,296 @@
       "warnings": [],
       "keys": [
         "FL:Sea Pines Rehabilitation Hospital__2026-11-02__316"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "ae1f5c32ceed",
+      "created_at": "2026-12-02T10:08:39.738706+00:00",
+      "status": "pending",
+      "company": "weil gotshal and manges",
+      "display": "Weil, Gotshal & Manges, LLP",
+      "employees": 888,
+      "states": [
+        "NY"
+      ],
+      "per_state": {
+        "NY": 888
+      },
+      "sites": 2,
+      "card": {
+        "place": "2 sites in New York",
+        "effective": "Feb 4, 2027",
+        "employees": 888
+      },
+      "arm": "size",
+      "reason": "888 >= 250",
+      "text": "Weil, Gotshal & Manges, LLP filed WARN notices for 888 job cuts across 2 sites in New York.\n\nFirst effective date Feb 4, 2027.\n\n#layoffs #NewYork",
+      "thread": [],
+      "weighted_len": 145,
+      "warnings": [],
+      "keys": [
+        "NY:Weil, Gotshal & Manges, LLP__2027-02-04__157",
+        "NY:Weil, Gotshal & Manges, LLP__2027-02-04__731"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "00cc303bef8c",
+      "created_at": "2026-12-02T10:08:39.738764+00:00",
+      "status": "pending",
+      "company": "keystone - pendleton oregon operations",
+      "display": "Keystone - Pendleton Oregon Operations",
+      "employees": 353,
+      "states": [
+        "OR"
+      ],
+      "per_state": {
+        "OR": 353
+      },
+      "sites": 1,
+      "card": {
+        "place": "Oregon",
+        "effective": "Jan 31, 2027",
+        "employees": 353
+      },
+      "arm": "size",
+      "reason": "353 >= 250",
+      "text": "Keystone - Pendleton Oregon Operations filed a WARN notice for 353 job cuts in Oregon.\n\nEffective Jan 31, 2027.\n\n#layoffs #Oregon",
+      "thread": [],
+      "weighted_len": 129,
+      "warnings": [],
+      "keys": [
+        "OR:Keystone - Pendleton Oregon Operations__2027-01-31__353"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "723d4e31ad90",
+      "created_at": "2026-12-02T10:08:39.738801+00:00",
+      "status": "pending",
+      "company": "straub distributing",
+      "display": "Straub Distributing Company",
+      "employees": 329,
+      "states": [
+        "CA"
+      ],
+      "per_state": {
+        "CA": 329
+      },
+      "sites": 1,
+      "card": {
+        "place": "Orange County, CA",
+        "effective": "Jan 22, 2026",
+        "employees": 329
+      },
+      "arm": "size",
+      "reason": "329 >= 250",
+      "text": "Straub Distributing Company filed a WARN notice for 329 job cuts in Orange County, CA.\n\nEffective Jan 22, 2026.\n\n#layoffs #California",
+      "thread": [],
+      "weighted_len": 133,
+      "warnings": [],
+      "keys": [
+        "CA:Straub Distributing Company__2026-01-22__329"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "921e1b2fe833",
+      "created_at": "2026-12-02T10:08:39.738830+00:00",
+      "status": "pending",
+      "company": "canus services",
+      "display": "CANUS Services LLC",
+      "employees": 326,
+      "states": [
+        "CA"
+      ],
+      "per_state": {
+        "CA": 326
+      },
+      "sites": 1,
+      "card": {
+        "place": "Orange County, CA",
+        "effective": "Jan 25, 2027",
+        "employees": 326
+      },
+      "arm": "size",
+      "reason": "326 >= 250",
+      "text": "CANUS Services LLC filed a WARN notice for 326 job cuts in Orange County, CA.\n\nEffective Jan 25, 2027.\n\n#layoffs #California",
+      "thread": [],
+      "weighted_len": 124,
+      "warnings": [],
+      "keys": [
+        "CA:CANUS Services LLC__2027-01-25__326"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "ee489715d7d5",
+      "created_at": "2026-12-02T10:08:39.738856+00:00",
+      "status": "pending",
+      "company": "federal highway acquisition",
+      "display": "Federal Highway Acquisition LLC",
+      "employees": 256,
+      "states": [
+        "FL"
+      ],
+      "per_state": {
+        "FL": 256
+      },
+      "sites": 1,
+      "card": {
+        "place": "HALLANDALE, FL",
+        "effective": "Jan 31, 2027",
+        "employees": 256
+      },
+      "arm": "size",
+      "reason": "256 >= 250",
+      "text": "Federal Highway Acquisition LLC filed a WARN notice for 256 job cuts in HALLANDALE, FL.\n\nEffective Jan 31, 2027.\n\n#layoffs #Florida",
+      "thread": [],
+      "weighted_len": 131,
+      "warnings": [],
+      "keys": [
+        "FL:Federal Highway Acquisition LLC, d/b/a The Big Easy Casino__2027-01-31__256"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "681e7aa07f9d",
+      "created_at": "2026-12-02T10:08:39.738881+00:00",
+      "status": "pending",
+      "company": "Cisco",
+      "display": "Cisco",
+      "employees": 182,
+      "states": [
+        "CA"
+      ],
+      "per_state": {
+        "CA": 182
+      },
+      "sites": 1,
+      "card": {
+        "place": "Santa Clara County, CA",
+        "effective": "Jan 19, 2027",
+        "employees": 182
+      },
+      "arm": "tech",
+      "reason": "tech brand, 182 >= 25",
+      "text": "Cisco filed a WARN notice for 182 job cuts in Santa Clara County, CA.\n\nEffective Jan 19, 2027.\n\n#layoffs #California",
+      "thread": [],
+      "weighted_len": 116,
+      "warnings": [],
+      "keys": [
+        "CA:Cisco Systems, Inc.__2027-01-19__182"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "d001325bfd18",
+      "created_at": "2026-12-02T10:08:39.738908+00:00",
+      "status": "pending",
+      "company": "Gate Gourmet",
+      "display": "Gate Gourmet",
+      "employees": 114,
+      "states": [
+        "CA"
+      ],
+      "per_state": {
+        "CA": 114
+      },
+      "sites": 1,
+      "card": {
+        "place": "Los Angeles County, CA",
+        "effective": "Jan 20, 2027",
+        "employees": 114
+      },
+      "arm": "brand",
+      "reason": "known brand, 114 >= 50",
+      "text": "Gate Gourmet filed a WARN notice for 114 job cuts in Los Angeles County, CA.\n\nEffective Jan 20, 2027.\n\n#layoffs #California",
+      "thread": [],
+      "weighted_len": 123,
+      "warnings": [],
+      "keys": [
+        "CA:Gate Gourmet, Inc.__2027-01-20__114"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "ce49ac755649",
+      "created_at": "2026-12-02T10:08:39.738933+00:00",
+      "status": "pending",
+      "company": "LinkedIn",
+      "display": "LinkedIn",
+      "employees": 70,
+      "states": [
+        "CA"
+      ],
+      "per_state": {
+        "CA": 70
+      },
+      "sites": 2,
+      "card": {
+        "place": "2 sites in California",
+        "effective": "Jul 12, 2027",
+        "employees": 70
+      },
+      "arm": "tech",
+      "reason": "tech brand, 70 >= 25",
+      "text": "LinkedIn filed WARN notices for 70 job cuts across 2 sites in California.\n\nFirst effective date Jul 12, 2027.\n\n#layoffs #California",
+      "thread": [],
+      "weighted_len": 131,
+      "warnings": [],
+      "keys": [
+        "CA:LinkedIn Corporation__2027-07-12__10",
+        "CA:LinkedIn Corporation__2027-07-12__60"
       ],
       "approved_by": null,
       "approved_at": null,

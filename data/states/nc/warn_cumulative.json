@@ -3,7 +3,7 @@
   "total_employees": 35878,
   "date_range_start": "2022-01-25",
   "date_range_end": "2026-11-10",
-  "last_updated": "2026-12-01T00:58:40.008041+00:00",
+  "last_updated": "2026-12-02T10:02:40.660834+00:00",
   "source_url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports",
   "records": [
     {
@@ -4520,18 +4520,6 @@
     },
     {
       "state": "NC",
-      "company": "FTGU, LLC",
-      "notice_date": "2026-10-20",
-      "effective_date": "2026-12-16",
-      "employees": 93,
-      "layoff_type": "Closure Permanent",
-      "county": "Catawba",
-      "city": "Conover",
-      "address": "103B Somerset Drive NW",
-      "industry": ""
-    },
-    {
-      "state": "NC",
       "company": "Foster",
       "notice_date": "2026-10-22",
       "effective_date": "2027-03-05",
@@ -4624,6 +4612,18 @@
       "county": "Rowan",
       "city": "Cleveland",
       "address": "10210 Statesville Blvd.",
+      "industry": ""
+    },
+    {
+      "state": "NC",
+      "company": "FTGU, LLC",
+      "notice_date": "2026-10-20",
+      "effective_date": "2027-04-19",
+      "employees": 93,
+      "layoff_type": "Closure Permanent",
+      "county": "Catawba",
+      "city": "Conover",
+      "address": "103B Somerset Drive NW",
       "industry": ""
     }
   ]

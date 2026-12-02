@@ -1070,6 +1070,25 @@
   "industry": "Finance and Insurance "
  },
  {
+  "company": "OMG MIDWEST INC d/b/a Des Moines Asphalt Paving",
+  "city": "Johnston",
+  "county": "Polk ",
+  "layoff_type": "Mass Layoff ",
+  "employees": 38,
+  "notice_date": "2026-11-30 00:00:00",
+  "effective_date": "2026-12-31 00:00:00",
+  "industry": "Construction"
+ },
+ {
+  "company": "OMG MIDWEST INC d/b/a Des Moines Asphalt Paving",
+  "city": "Johnston",
+  "county": "Polk ",
+  "employees": 3,
+  "notice_date": "2026-11-30 00:00:00",
+  "effective_date": "2026-12-31 00:00:00",
+  "industry": "Construction"
+ },
+ {
   "company": "John Deere Ottumwa Works ",
   "address": "928 E Vine St",
   "city": "Ottumwa",

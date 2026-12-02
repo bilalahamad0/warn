@@ -1,9 +1,9 @@
 {
-  "total_records": 4903,
-  "total_employees": 676662,
+  "total_records": 4904,
+  "total_employees": 676702,
   "date_range_start": "1987-09-01",
-  "date_range_end": "2026-11-05",
-  "last_updated": "2026-12-01T00:50:57.626536+00:00",
+  "date_range_end": "2026-12-01",
+  "last_updated": "2026-12-02T09:56:14.037479+00:00",
   "source_url": "https://apps.illinoisworknet.com/iebs/api/public/export?search=&layoffTypes=&trade=0&dateReportedStart=Invalid%20Date&dateReportedEnd=Invalid%20Date&statuses=4&reasons=&eventCauses=&naicsCodes=1&naicIndustries=&naics=&unionsInvolved=0&geolocation=1&cities=&counties=&lwias=&includeAdditionalLwias=false&edrs=&lat=0&lng=0&distance=.5&memberType=1&users=&accessList=&bookmarked=false",
   "records": [
     {
@@ -4288,6 +4288,18 @@
       "county": "Cook County",
       "city": "Chicago",
       "address": "2945 W 31ST St",
+      "industry": "Manufacturing"
+    },
+    {
+      "state": "IL",
+      "company": "Arrow Shed, LLC",
+      "notice_date": "2026-12-01",
+      "effective_date": null,
+      "employees": 40,
+      "layoff_type": "Mass Layoff",
+      "county": "Clinton County",
+      "city": "Breese",
+      "address": "1101 N 4th St",
       "industry": "Manufacturing"
     },
     {

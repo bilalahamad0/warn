@@ -1,9 +1,9 @@
 {
-  "total_records": 61,
+  "total_records": 62,
   "total_employees": 2985,
   "date_range_start": "2021-05-25",
-  "date_range_end": "2026-10-07",
-  "last_updated": "2026-12-01T01:02:53.504454+00:00",
+  "date_range_end": "2026-12-01",
+  "last_updated": "2026-12-02T10:07:12.086666+00:00",
   "source_url": "https://workforcewv.org/job-seeker/layoffs-downsizing/warn-listing/",
   "records": [
     {
@@ -730,6 +730,18 @@
       "state": "WV",
       "company": "Mullican Hardwood Flooring",
       "notice_date": "2026-09-21",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "",
+      "county": "",
+      "city": "",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "WV",
+      "company": "Marfork Coal Company",
+      "notice_date": "2026-12-01",
       "effective_date": null,
       "employees": 0,
       "layoff_type": "",

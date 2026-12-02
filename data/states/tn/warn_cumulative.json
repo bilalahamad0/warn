@@ -1,9 +1,9 @@
 {
-  "total_records": 1068,
-  "total_employees": 121806,
+  "total_records": 1069,
+  "total_employees": 121865,
   "date_range_start": "2012-01-05",
-  "date_range_end": "2026-11-09",
-  "last_updated": "2026-12-01T01:00:01.036727+00:00",
+  "date_range_end": "2026-12-01",
+  "last_updated": "2026-12-02T10:04:14.048162+00:00",
   "source_url": "https://www.tn.gov/workforce/general-resources/major-publications0/major-publications-redirect/reports.html",
   "records": [
     {
@@ -10888,6 +10888,18 @@
       "employees": 73,
       "layoff_type": "",
       "county": "Johnson",
+      "city": "",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "TN",
+      "company": "Genera Energy INC",
+      "notice_date": "2026-12-01",
+      "effective_date": "2026-12-18",
+      "employees": 59,
+      "layoff_type": "",
+      "county": "Monroe",
       "city": "",
       "address": "",
       "industry": ""

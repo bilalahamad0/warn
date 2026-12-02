@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-01T01:02:53.942922+00:00",
+  "last_updated": "2026-12-02T10:07:12.527580+00:00",
   "states_live": 47,
-  "total_records": 61099,
-  "total_employees": 6561617,
+  "total_records": 61136,
+  "total_employees": 6565116,
   "states": {
     "AK": {
       "name": "Alaska",
@@ -22,15 +22,15 @@
       "name": "Arizona",
       "agency": "Arizona Department of Economic Security",
       "source_url": "https://www.azjobconnection.gov/search/warn_lookups",
-      "total_records": 493,
-      "total_employees": 72259
+      "total_records": 494,
+      "total_employees": 72364
     },
     "CA": {
       "name": "California",
       "agency": "California Employment Development Department",
       "source_url": "https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn_report1.xlsx",
-      "total_records": 16701,
-      "total_employees": 1412691
+      "total_records": 16727,
+      "total_employees": 1414506
     },
     "CO": {
       "name": "Colorado",
@@ -64,8 +64,8 @@
       "name": "Florida",
       "agency": "Florida Department of Commerce (FloridaCommerce)",
       "source_url": "https://reactwarn.floridajobs.org/WarnList/Records",
-      "total_records": 486,
-      "total_employees": 36942
+      "total_records": 487,
+      "total_employees": 37198
     },
     "GA": {
       "name": "Georgia",
@@ -85,8 +85,8 @@
       "name": "Iowa",
       "agency": "Iowa Workforce Development",
       "source_url": "https://workforce.iowa.gov/employers/business-resources/warn",
-      "total_records": 950,
-      "total_employees": 52408
+      "total_records": 952,
+      "total_employees": 52449
     },
     "ID": {
       "name": "Idaho",
@@ -99,8 +99,8 @@
       "name": "Illinois",
       "agency": "Illinois Department of Commerce and Economic Opportunity",
       "source_url": "https://apps.illinoisworknet.com/iebs/api/public/export?search=&layoffTypes=&trade=0&dateReportedStart=Invalid%20Date&dateReportedEnd=Invalid%20Date&statuses=4&reasons=&eventCauses=&naicsCodes=1&naicIndustries=&naics=&unionsInvolved=0&geolocation=1&cities=&counties=&lwias=&includeAdditionalLwias=false&edrs=&lat=0&lng=0&distance=.5&memberType=1&users=&accessList=&bookmarked=false",
-      "total_records": 4899,
-      "total_employees": 676807
+      "total_records": 4900,
+      "total_employees": 676847
     },
     "IN": {
       "name": "Indiana",
@@ -197,8 +197,8 @@
       "name": "Nebraska",
       "agency": "Nebraska Department of Labor",
       "source_url": "https://dol.nebraska.gov/ReemploymentServices/LayoffServices/LayoffsAndDownsizingWARN",
-      "total_records": 1039,
-      "total_employees": 45810
+      "total_records": 1040,
+      "total_employees": 45814
     },
     "NJ": {
       "name": "New Jersey",
@@ -225,8 +225,8 @@
       "name": "New York",
       "agency": "New York State Department of Labor",
       "source_url": "https://public.tableau.com/views/WorkerAdjustmentRetrainingNotificationWARN/WARN.csv?%3Adisplay_static_image=y&%3AbootstrapWhenNotified=true&%3Aembed=true&%3Alanguage=en-US&:embed=y&:showVizHome=n&:apiID=host0",
-      "total_records": 5393,
-      "total_employees": 436864
+      "total_records": 5395,
+      "total_employees": 437690
     },
     "OH": {
       "name": "Ohio",
@@ -246,8 +246,8 @@
       "name": "Oregon",
       "agency": "Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development",
       "source_url": "https://ccwd.hecc.oregon.gov/Layoff/WARN",
-      "total_records": 1395,
-      "total_employees": 187809
+      "total_records": 1396,
+      "total_employees": 188162
     },
     "PA": {
       "name": "Pennsylvania",
@@ -281,8 +281,8 @@
       "name": "Tennessee",
       "agency": "Tennessee Department of Labor and Workforce Development",
       "source_url": "https://www.tn.gov/workforce/general-resources/major-publications0/major-publications-redirect/reports.html",
-      "total_records": 1068,
-      "total_employees": 121806
+      "total_records": 1069,
+      "total_employees": 121865
     },
     "TX": {
       "name": "Texas",
@@ -330,7 +330,7 @@
       "name": "West Virginia",
       "agency": "WorkForce West Virginia",
       "source_url": "https://workforcewv.org/job-seeker/layoffs-downsizing/warn-listing/",
-      "total_records": 61,
+      "total_records": 62,
       "total_employees": 2985
     }
   },
@@ -19989,6 +19989,18 @@
       "county": "",
       "city": "Yuma",
       "address": "14165 S Ave 3E; Yuma, Arizona 85365",
+      "industry": ""
+    },
+    {
+      "state": "AZ",
+      "company": "Xanitos, Inc.",
+      "notice_date": "2026-11-30",
+      "effective_date": null,
+      "employees": 105,
+      "layoff_type": "WARN",
+      "county": "",
+      "city": "Phoenix",
+      "address": "2601 E. Roosevelt St; Phoenix, Arizona 85008",
       "industry": ""
     },
     {
@@ -45334,6 +45346,318 @@
       "city": "",
       "address": "7916 Bellevue Rd.  Atwater CA 95301",
       "industry": "31-33 Manufacturing"
+    },
+    {
+      "state": "CA",
+      "company": "Straub Distributing Company",
+      "notice_date": "2026-11-20",
+      "effective_date": "2026-01-22",
+      "employees": 329,
+      "layoff_type": "Layoff Permanent",
+      "county": "Orange County",
+      "city": "",
+      "address": "4633 E La Palma Ave  Anaheim CA 92807",
+      "industry": "42 Wholesale Trade"
+    },
+    {
+      "state": "CA",
+      "company": "Chevy's",
+      "notice_date": "2026-11-19",
+      "effective_date": "2026-11-19",
+      "employees": 47,
+      "layoff_type": "Closure Permanent",
+      "county": "Solano County",
+      "city": "",
+      "address": "1730 Travis Blvd.  Fairfield CA 94533",
+      "industry": "72 Accommodation and Food Services"
+    },
+    {
+      "state": "CA",
+      "company": "TOMS Shoes, LLC",
+      "notice_date": "2026-11-19",
+      "effective_date": "2026-11-20",
+      "employees": 64,
+      "layoff_type": "Closure Permanent",
+      "county": "Los Angeles County",
+      "city": "",
+      "address": "5800 Uplander Way, Suite 100  Culver City CA 90230",
+      "industry": "42 Wholesale Trade"
+    },
+    {
+      "state": "CA",
+      "company": "University of Southern California (HC3)",
+      "notice_date": "2026-11-20",
+      "effective_date": "2027-01-09",
+      "employees": 3,
+      "layoff_type": "Layoff Permanent",
+      "county": "Los Angeles County",
+      "city": "",
+      "address": "1516 San Pablo St.  Los Angeles CA 90033",
+      "industry": "61 Educational Services"
+    },
+    {
+      "state": "CA",
+      "company": "University of Southern California (Keck Hospital)",
+      "notice_date": "2026-11-20",
+      "effective_date": "2027-01-09",
+      "employees": 9,
+      "layoff_type": "Layoff Permanent",
+      "county": "Los Angeles County",
+      "city": "",
+      "address": "1500 San Pablo Street  Los Angeles CA 90033",
+      "industry": "61 Educational Services"
+    },
+    {
+      "state": "CA",
+      "company": "University of Southern California (HC1)",
+      "notice_date": "2026-11-20",
+      "effective_date": "2027-01-09",
+      "employees": 9,
+      "layoff_type": "Layoff Permanent",
+      "county": "Los Angeles County",
+      "city": "",
+      "address": "1510 San Pablo St.  Los Angeles CA 90033",
+      "industry": "61 Educational Services"
+    },
+    {
+      "state": "CA",
+      "company": "University of Southern California (HC2)",
+      "notice_date": "2026-11-20",
+      "effective_date": "2027-01-09",
+      "employees": 12,
+      "layoff_type": "Layoff Permanent",
+      "county": "Los Angeles County",
+      "city": "",
+      "address": "1520 San Pablo St.  Los Angeles CA 90033",
+      "industry": "61 Educational Services"
+    },
+    {
+      "state": "CA",
+      "company": "University of Southern California (Soto II)",
+      "notice_date": "2026-11-20",
+      "effective_date": "2027-01-09",
+      "employees": 9,
+      "layoff_type": "Layoff Permanent",
+      "county": "Los Angeles County",
+      "city": "",
+      "address": "1509 San Pablo St.  Los Angeles CA 90033",
+      "industry": "61 Educational Services"
+    },
+    {
+      "state": "CA",
+      "company": "Merakey (13961 Kelsey Dr)",
+      "notice_date": "2023-11-03",
+      "effective_date": "2027-01-15",
+      "employees": 12,
+      "layoff_type": "Layoff Permanent",
+      "county": "Butte County",
+      "city": "",
+      "address": "13961 Kelsey Dr  Chico CA 95973",
+      "industry": "62 Healthcare and Social Assistance"
+    },
+    {
+      "state": "CA",
+      "company": "Merakey (1494 Archway)",
+      "notice_date": "2023-11-03",
+      "effective_date": "2027-01-15",
+      "employees": 10,
+      "layoff_type": "Layoff Permanent",
+      "county": "Butte County",
+      "city": "",
+      "address": "1494 Archway  Chico CA 95973",
+      "industry": "62 Healthcare and Social Assistance"
+    },
+    {
+      "state": "CA",
+      "company": "Merakey (3880 Marrow Ln.)",
+      "notice_date": "2023-11-03",
+      "effective_date": "2027-01-15",
+      "employees": 12,
+      "layoff_type": "Layoff Permanent",
+      "county": "Butte County",
+      "city": "",
+      "address": "3880 Marrow Ln. Suite 30  Chico CA 95928",
+      "industry": "62 Healthcare and Social Assistance"
+    },
+    {
+      "state": "CA",
+      "company": "Merakey (65 Tom Polk Circle)",
+      "notice_date": "2023-11-03",
+      "effective_date": "2027-01-15",
+      "employees": 17,
+      "layoff_type": "Layoff Permanent",
+      "county": "Butte County",
+      "city": "",
+      "address": "65 Tom Polk Circle  Chico CA 95973",
+      "industry": "62 Healthcare and Social Assistance"
+    },
+    {
+      "state": "CA",
+      "company": "Ralphs Food 4 Less",
+      "notice_date": "2026-11-20",
+      "effective_date": "2027-01-16",
+      "employees": 76,
+      "layoff_type": "Closure Permanent",
+      "county": "Orange County",
+      "city": "",
+      "address": "914 W. Orangethorpe Ave.  Fullerton CA 92832",
+      "industry": "44-45 Retail Trade"
+    },
+    {
+      "state": "CA",
+      "company": "Pinnpack Capital Holdings, LLC",
+      "notice_date": "2026-11-19",
+      "effective_date": "2027-01-18",
+      "employees": 51,
+      "layoff_type": "Closure Permanent",
+      "county": "Ventura County",
+      "city": "",
+      "address": "1151 Pacific Ave.  Oxnard CA 93033",
+      "industry": "31-33 Manufacturing"
+    },
+    {
+      "state": "CA",
+      "company": "Morgan Truck Body, LLC",
+      "notice_date": "2026-11-18",
+      "effective_date": "2027-01-18",
+      "employees": 116,
+      "layoff_type": "Closure Permanent",
+      "county": "Riverside County",
+      "city": "",
+      "address": "7888 Lincoln Avenue  Riverside CA 92504",
+      "industry": "31-33 Manufacturing"
+    },
+    {
+      "state": "CA",
+      "company": "Cisco Systems, Inc.",
+      "notice_date": "2026-11-17",
+      "effective_date": "2027-01-19",
+      "employees": 182,
+      "layoff_type": "Layoff Permanent",
+      "county": "Santa Clara County",
+      "city": "",
+      "address": "560 McCarthy Blvd.  Milpitas CA 95035",
+      "industry": "54 Professional Scientific and Technical Services"
+    },
+    {
+      "state": "CA",
+      "company": "Gate Gourmet, Inc.",
+      "notice_date": "2026-11-19",
+      "effective_date": "2027-01-20",
+      "employees": 114,
+      "layoff_type": "Layoff Permanent",
+      "county": "Los Angeles County",
+      "city": "",
+      "address": "6701 West Imperial Hwy  Los Angeles CA 90045",
+      "industry": "72 Accommodation and Food Services"
+    },
+    {
+      "state": "CA",
+      "company": "CALINC Services, Inc.",
+      "notice_date": "2026-11-23",
+      "effective_date": "2027-01-25",
+      "employees": 137,
+      "layoff_type": "Layoff Permanent",
+      "county": "Solano County",
+      "city": "",
+      "address": "2040 Peabody Rd, Ste 400  Vacaville CA 95687",
+      "industry": "23 Construction"
+    },
+    {
+      "state": "CA",
+      "company": "CANUS LLC",
+      "notice_date": "2026-11-23",
+      "effective_date": "2027-01-25",
+      "employees": 67,
+      "layoff_type": "Layoff Permanent",
+      "county": "Orange County",
+      "city": "",
+      "address": "27611 La Paz Road  Laguna Niguel CA 92677",
+      "industry": "23 Construction"
+    },
+    {
+      "state": "CA",
+      "company": "CANUS Services LLC",
+      "notice_date": "2026-11-23",
+      "effective_date": "2027-01-25",
+      "employees": 326,
+      "layoff_type": "Layoff Permanent",
+      "county": "Orange County",
+      "city": "",
+      "address": "27611 La Paz Road Suite A5  Laguna Niguel CA 92677",
+      "industry": "23 Construction"
+    },
+    {
+      "state": "CA",
+      "company": "DesigneRx Pharmaceuticals, Inc.",
+      "notice_date": "2026-11-25",
+      "effective_date": "2027-01-26",
+      "employees": 15,
+      "layoff_type": "Closure Permanent",
+      "county": "Solano County",
+      "city": "",
+      "address": "4941 Allison Parkway, Suite B  Vacaville CA 95688",
+      "industry": "31-33 Manufacturing"
+    },
+    {
+      "state": "CA",
+      "company": "Blue Diamond Growers",
+      "notice_date": "2026-11-20",
+      "effective_date": "2027-01-29",
+      "employees": 10,
+      "layoff_type": "Closure Permanent",
+      "county": "Sacramento County",
+      "city": "",
+      "address": "1802 C Street  Sacramento CA 95811",
+      "industry": "31-33 Manufacturing"
+    },
+    {
+      "state": "CA",
+      "company": "Psychemedics Corporation",
+      "notice_date": "2026-11-30",
+      "effective_date": "2027-01-29",
+      "employees": 60,
+      "layoff_type": "Closure Permanent",
+      "county": "Los Angeles County",
+      "city": "",
+      "address": "5832 Uplander Way  Culver City CA 90230",
+      "industry": "62 Healthcare and Social Assistance"
+    },
+    {
+      "state": "CA",
+      "company": "Step Up on Second Street, Inc.",
+      "notice_date": "2026-11-30",
+      "effective_date": "2027-01-31",
+      "employees": 58,
+      "layoff_type": "Layoff Permanent",
+      "county": "San Bernardino County",
+      "city": "",
+      "address": "290 North D Street  San Bernardino CA 92401",
+      "industry": "62 Healthcare and Social Assistance"
+    },
+    {
+      "state": "CA",
+      "company": "LinkedIn Corporation",
+      "notice_date": "2026-11-19",
+      "effective_date": "2027-07-12",
+      "employees": 10,
+      "layoff_type": "Layoff Permanent",
+      "county": "San Francisco County",
+      "city": "",
+      "address": "222 Second Street  San Francisco CA 94105",
+      "industry": "51 Information"
+    },
+    {
+      "state": "CA",
+      "company": "LinkedIn Corporation",
+      "notice_date": "2026-11-19",
+      "effective_date": "2027-07-12",
+      "employees": 60,
+      "layoff_type": "Layoff Permanent",
+      "county": "Santa Clara County",
+      "city": "",
+      "address": "1000 W. Maude Avenue  Sunnyvale CA 94085",
+      "industry": "51 Information"
     },
     {
       "company": "Adventist Health St. Helena",
@@ -208036,6 +208360,18 @@
       "industry": "Health Care and Social Assistance"
     },
     {
+      "state": "FL",
+      "company": "Federal Highway Acquisition LLC, d/b/a The Big Easy Casino",
+      "notice_date": "2026-12-01",
+      "effective_date": "2027-01-31",
+      "employees": 256,
+      "layoff_type": "",
+      "county": "",
+      "city": "HALLANDALE",
+      "address": "831 North Federal Highway",
+      "industry": "Arts, Entertainment, and Recreation"
+    },
+    {
       "state": "GA",
       "company": "Dexter Axle Company",
       "notice_date": null,
@@ -281836,6 +282172,30 @@
       "industry": "Finance and Insurance"
     },
     {
+      "state": "IA",
+      "company": "OMG MIDWEST INC d/b/a Des Moines Asphalt Paving",
+      "notice_date": "2026-11-30",
+      "effective_date": "2026-12-31",
+      "employees": 38,
+      "layoff_type": "Mass Layoff",
+      "county": "Polk",
+      "city": "Johnston",
+      "address": "",
+      "industry": "Construction"
+    },
+    {
+      "state": "IA",
+      "company": "OMG MIDWEST INC d/b/a Des Moines Asphalt Paving",
+      "notice_date": "2026-11-30",
+      "effective_date": "2026-12-31",
+      "employees": 3,
+      "layoff_type": "",
+      "county": "Polk",
+      "city": "Johnston",
+      "address": "",
+      "industry": "Construction"
+    },
+    {
       "state": "ID",
       "company": "Fortrex",
       "notice_date": "2026-07-01",
@@ -343022,6 +343382,18 @@
       "city": "Chicago",
       "address": "5715 W Belmont",
       "industry": "Other Services (except Public Administration)"
+    },
+    {
+      "state": "IL",
+      "company": "Arrow Shed, LLC",
+      "notice_date": "2026-12-01",
+      "effective_date": null,
+      "employees": 40,
+      "layoff_type": "Mass Layoff",
+      "county": "Clinton County",
+      "city": "Breese",
+      "address": "1101 N 4th St",
+      "industry": "Manufacturing"
     },
     {
       "state": "IN",
@@ -416984,18 +417356,6 @@
     },
     {
       "state": "NC",
-      "company": "FTGU, LLC",
-      "notice_date": "2026-10-20",
-      "effective_date": "2026-12-16",
-      "employees": 93,
-      "layoff_type": "Closure Permanent",
-      "county": "Catawba",
-      "city": "Conover",
-      "address": "103B Somerset Drive NW",
-      "industry": ""
-    },
-    {
-      "state": "NC",
       "company": "Foster",
       "notice_date": "2026-10-22",
       "effective_date": "2027-03-05",
@@ -417088,6 +417448,18 @@
       "county": "Rowan",
       "city": "Cleveland",
       "address": "10210 Statesville Blvd.",
+      "industry": ""
+    },
+    {
+      "state": "NC",
+      "company": "FTGU, LLC",
+      "notice_date": "2026-10-20",
+      "effective_date": "2027-04-19",
+      "employees": 93,
+      "layoff_type": "Closure Permanent",
+      "county": "Catawba",
+      "city": "Conover",
+      "address": "103B Somerset Drive NW",
       "industry": ""
     },
     {
@@ -430203,6 +430575,18 @@
       "layoff_type": "",
       "county": "",
       "city": "Pawnee City",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "Endeavors",
+      "notice_date": "2026-10-29",
+      "effective_date": null,
+      "employees": 4,
+      "layoff_type": "",
+      "county": "",
+      "city": "Remote",
       "address": "",
       "industry": ""
     },
@@ -469336,18 +469720,6 @@
       "county": "Queens",
       "city": "",
       "address": "35-10 156th Street Flushing, NY, 11354",
-      "industry": ""
-    },
-    {
-      "state": "NY",
-      "company": "The Children's Village",
-      "notice_date": "2026-04-01",
-      "effective_date": "2026-06-30",
-      "employees": 200,
-      "layoff_type": "Closure Permanent",
-      "county": "Westchester",
-      "city": "",
-      "address": "1 Echo Hill Dobbs Ferry, NY, 10522",
       "industry": ""
     },
     {
@@ -526004,6 +526376,42 @@
     },
     {
       "state": "NY",
+      "company": "The Children's Village",
+      "notice_date": "2026-04-01",
+      "effective_date": "2026-06-30",
+      "employees": 138,
+      "layoff_type": "Closure Permanent",
+      "county": "Westchester",
+      "city": "",
+      "address": "1 Echo Hill Dobbs Ferry, NY, 10522",
+      "industry": ""
+    },
+    {
+      "state": "NY",
+      "company": "Weil, Gotshal & Manges, LLP",
+      "notice_date": "2026-11-06",
+      "effective_date": "2027-02-04",
+      "employees": 157,
+      "layoff_type": "Closure Permanent",
+      "county": "New York",
+      "city": "",
+      "address": "600 Madison Avenue New York, NY, 10022",
+      "industry": ""
+    },
+    {
+      "state": "NY",
+      "company": "Weil, Gotshal & Manges, LLP",
+      "notice_date": "2026-11-06",
+      "effective_date": "2027-02-04",
+      "employees": 731,
+      "layoff_type": "Closure Permanent",
+      "county": "New York",
+      "city": "",
+      "address": "767 5th Avenue New York, NY, 10153",
+      "industry": ""
+    },
+    {
+      "state": "NY",
       "company": "Cardionet, LLC. an affiliate of Philips North America, LLC.",
       "notice_date": "2025-04-01",
       "effective_date": "2025-06-30",
@@ -566575,6 +566983,18 @@
       "industry": ""
     },
     {
+      "state": "OR",
+      "company": "Keystone - Pendleton Oregon Operations",
+      "notice_date": "2026-12-01",
+      "effective_date": "2027-01-31",
+      "employees": 353,
+      "layoff_type": "Permanent closure",
+      "county": "",
+      "city": "",
+      "address": "",
+      "industry": ""
+    },
+    {
       "state": "PA",
       "company": "Transform Warehouse Operations, LLC",
       "notice_date": null,
@@ -591136,6 +591556,18 @@
       "employees": 73,
       "layoff_type": "",
       "county": "Johnson",
+      "city": "",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "TN",
+      "company": "Genera Energy INC",
+      "notice_date": "2026-12-01",
+      "effective_date": "2026-12-18",
+      "employees": 59,
+      "layoff_type": "",
+      "county": "Monroe",
       "city": "",
       "address": "",
       "industry": ""
@@ -654075,7 +654507,7 @@
       "state": "VA",
       "company": "Haynes Furniture Company Inc.",
       "notice_date": "2026-10-30",
-      "effective_date": "2026-12-01",
+      "effective_date": "2026-12-02",
       "employees": 83,
       "layoff_type": "Closure",
       "county": "",
@@ -681687,6 +682119,18 @@
       "state": "WV",
       "company": "Mullican Hardwood Flooring",
       "notice_date": "2026-09-21",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "",
+      "county": "",
+      "city": "",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "WV",
+      "company": "Marfork Coal Company",
+      "notice_date": "2026-12-01",
       "effective_date": null,
       "employees": 0,
       "layoff_type": "",
