@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-02T10:07:12.527580+00:00",
+  "last_updated": "2026-12-03T14:31:23.397845+00:00",
   "states_live": 47,
-  "total_records": 61136,
-  "total_employees": 6565116,
+  "total_records": 61144,
+  "total_employees": 6566052,
   "states": {
     "AK": {
       "name": "Alaska",
@@ -22,8 +22,8 @@
       "name": "Arizona",
       "agency": "Arizona Department of Economic Security",
       "source_url": "https://www.azjobconnection.gov/search/warn_lookups",
-      "total_records": 494,
-      "total_employees": 72364
+      "total_records": 495,
+      "total_employees": 72440
     },
     "CA": {
       "name": "California",
@@ -183,8 +183,8 @@
       "name": "North Carolina",
       "agency": "North Carolina Department of Commerce",
       "source_url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports",
-      "total_records": 385,
-      "total_employees": 35878
+      "total_records": 386,
+      "total_employees": 35938
     },
     "ND": {
       "name": "North Dakota",
@@ -253,8 +253,8 @@
       "name": "Pennsylvania",
       "agency": "Pennsylvania Department of Labor & Industry",
       "source_url": "https://www.pa.gov/agencies/dli/programs-services/workforce-development-home/warn-requirements/warn-notices",
-      "total_records": 320,
-      "total_employees": 46804
+      "total_records": 321,
+      "total_employees": 46857
     },
     "RI": {
       "name": "Rhode Island",
@@ -302,8 +302,8 @@
       "name": "Virginia",
       "agency": "Virginia Works (Virginia Employment Commission)",
       "source_url": "https://virginiaworks.gov/im-an-employer/retain-and-grow/warn-notices/",
-      "total_records": 1141,
-      "total_employees": 132883
+      "total_records": 1145,
+      "total_employees": 133499
     },
     "VT": {
       "name": "Vermont",
@@ -316,8 +316,8 @@
       "name": "Washington",
       "agency": "Washington Employment Security Department",
       "source_url": "https://fortress.wa.gov/esd/file/warn/Public/SearchWARN.aspx",
-      "total_records": 1557,
-      "total_employees": 253171
+      "total_records": 1558,
+      "total_employees": 253302
     },
     "WI": {
       "name": "Wisconsin",
@@ -20001,6 +20001,18 @@
       "county": "",
       "city": "Phoenix",
       "address": "2601 E. Roosevelt St; Phoenix, Arizona 85008",
+      "industry": ""
+    },
+    {
+      "state": "AZ",
+      "company": "Tejo, Inc.",
+      "notice_date": "2026-12-02",
+      "effective_date": null,
+      "employees": 76,
+      "layoff_type": "WARN",
+      "county": "",
+      "city": "Phoenix",
+      "address": "3235 E. Jackson St; Phoenix, Arizona 85034",
       "industry": ""
     },
     {
@@ -417463,6 +417475,18 @@
       "industry": ""
     },
     {
+      "state": "NC",
+      "company": "Heron Therapeutics, Inc.",
+      "notice_date": "2026-12-01",
+      "effective_date": "2027-01-30",
+      "employees": 60,
+      "layoff_type": "Layoff Permanent",
+      "county": "Wake",
+      "city": "Cary",
+      "address": "25 Fenton Main Street",
+      "industry": ""
+    },
+    {
       "state": "ND",
       "company": "EGS Customer Care Inc",
       "notice_date": "2015-07-31",
@@ -570835,6 +570859,18 @@
       "industry": ""
     },
     {
+      "state": "PA",
+      "company": "ITG Cigars, Inc",
+      "notice_date": null,
+      "effective_date": "2027-02-01",
+      "employees": 53,
+      "layoff_type": "Closure",
+      "county": "Schuylkill",
+      "city": "",
+      "address": "1000 Tresckow Road, McAdoo, PA 18237",
+      "industry": ""
+    },
+    {
       "state": "RI",
       "company": "Conduent",
       "notice_date": "2026-06-26",
@@ -654507,11 +654543,59 @@
       "state": "VA",
       "company": "Haynes Furniture Company Inc.",
       "notice_date": "2026-10-30",
-      "effective_date": "2026-12-02",
+      "effective_date": "2026-12-03",
       "employees": 83,
       "layoff_type": "Closure",
       "county": "",
       "city": "Virginia Beach",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "VA",
+      "company": "Wells Fargo",
+      "notice_date": "2026-11-10",
+      "effective_date": "2027-01-09",
+      "employees": 88,
+      "layoff_type": "Layoff",
+      "county": "",
+      "city": "Roanoke",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "VA",
+      "company": "James River Insurance",
+      "notice_date": "2026-12-02",
+      "effective_date": "2027-01-30",
+      "employees": 25,
+      "layoff_type": "Layoff",
+      "county": "",
+      "city": "Richmond",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "VA",
+      "company": "Leidos",
+      "notice_date": "2026-12-01",
+      "effective_date": "2026-12-23",
+      "employees": 84,
+      "layoff_type": "Layoff",
+      "county": "",
+      "city": "Ashburn",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "VA",
+      "company": "Owens & Minor (Avid Medical LLC)",
+      "notice_date": "2026-11-24",
+      "effective_date": "2027-01-29",
+      "employees": 419,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Toano",
       "address": "",
       "industry": ""
     },
@@ -673664,6 +673748,18 @@
       "layoff_type": "Closure Permanent",
       "county": "",
       "city": "Tacoma",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "WA",
+      "company": "Milgard Windows and Doors",
+      "notice_date": "2026-12-02",
+      "effective_date": "2027-02-12",
+      "employees": 131,
+      "layoff_type": "Layoff Permanent",
+      "county": "",
+      "city": "Fife",
       "address": "",
       "industry": ""
     },

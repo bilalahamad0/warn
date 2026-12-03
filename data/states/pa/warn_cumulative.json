@@ -1,9 +1,9 @@
 {
-  "total_records": 320,
-  "total_employees": 46804,
+  "total_records": 321,
+  "total_employees": 46857,
   "date_range_start": "2023-01-09",
   "date_range_end": "2027-03-01",
-  "last_updated": "2026-12-02T10:03:49.521536+00:00",
+  "last_updated": "2026-12-03T14:28:15.625898+00:00",
   "source_url": "https://www.pa.gov/agencies/dli/programs-services/workforce-development-home/warn-requirements/warn-notices",
   "records": [
     {
@@ -3844,6 +3844,18 @@
       "county": "Lancaster",
       "city": "",
       "address": "303 North Plum Street, Lancaster, PA  17602",
+      "industry": ""
+    },
+    {
+      "state": "PA",
+      "company": "ITG Cigars, Inc",
+      "notice_date": null,
+      "effective_date": "2027-02-01",
+      "employees": 53,
+      "layoff_type": "Closure",
+      "county": "Schuylkill",
+      "city": "",
+      "address": "1000 Tresckow Road, McAdoo, PA 18237",
       "industry": ""
     }
   ]

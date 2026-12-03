@@ -1,5 +1,17 @@
 [
  {
+  "employer": "Tejo, Inc.",
+  "city": "Phoenix",
+  "zip": "85034",
+  "lwib_area": "5 - ARIZONA@WORK - City of Phoenix",
+  "notice_date": "Dec 02, 2026",
+  "warn_type": "WARN",
+  "record_number": "1018",
+  "detail_page_url": "https://www.azjobconnection.gov/search/warn_lookups/1018",
+  "number_of_employees_affected": "76",
+  "address": "3235 E. Jackson St; Phoenix, Arizona 85034"
+ },
+ {
   "employer": "Xanitos, Inc.",
   "city": "Phoenix",
   "zip": "85008",

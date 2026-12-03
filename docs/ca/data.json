@@ -2,7 +2,7 @@
   "scope": "ca",
   "state": "CA",
   "coverage_start": "2025-01-01",
-  "last_updated": "2026-12-02T10:07:12.527580+00:00",
+  "last_updated": "2026-12-03T14:31:23.397845+00:00",
   "source_url": "https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn_report1.xlsx",
   "total_records": 2203,
   "total_employees": 122583,
@@ -20,7 +20,7 @@
       "address": "5832 Uplander Way  Culver City CA 90230",
       "industry": "62 Healthcare and Social Assistance",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "Step Up on Second Street, Inc.",
@@ -33,7 +33,7 @@
       "address": "290 North D Street  San Bernardino CA 92401",
       "industry": "62 Healthcare and Social Assistance",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "DesigneRx Pharmaceuticals, Inc.",
@@ -46,7 +46,7 @@
       "address": "4941 Allison Parkway, Suite B  Vacaville CA 95688",
       "industry": "31-33 Manufacturing",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "CALINC Services, Inc.",
@@ -59,7 +59,7 @@
       "address": "2040 Peabody Rd, Ste 400  Vacaville CA 95687",
       "industry": "23 Construction",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "CANUS LLC",
@@ -72,7 +72,7 @@
       "address": "27611 La Paz Road  Laguna Niguel CA 92677",
       "industry": "23 Construction",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "CANUS Services LLC",
@@ -85,7 +85,7 @@
       "address": "27611 La Paz Road Suite A5  Laguna Niguel CA 92677",
       "industry": "23 Construction",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "Straub Distributing Company",
@@ -98,7 +98,7 @@
       "address": "4633 E La Palma Ave  Anaheim CA 92807",
       "industry": "42 Wholesale Trade",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "University of Southern California (HC3)",
@@ -111,7 +111,7 @@
       "address": "1516 San Pablo St.  Los Angeles CA 90033",
       "industry": "61 Educational Services",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "University of Southern California (Keck Hospital)",
@@ -124,7 +124,7 @@
       "address": "1500 San Pablo Street  Los Angeles CA 90033",
       "industry": "61 Educational Services",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "University of Southern California (HC1)",
@@ -137,7 +137,7 @@
       "address": "1510 San Pablo St.  Los Angeles CA 90033",
       "industry": "61 Educational Services",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "University of Southern California (HC2)",
@@ -150,7 +150,7 @@
       "address": "1520 San Pablo St.  Los Angeles CA 90033",
       "industry": "61 Educational Services",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "University of Southern California (Soto II)",
@@ -163,7 +163,7 @@
       "address": "1509 San Pablo St.  Los Angeles CA 90033",
       "industry": "61 Educational Services",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "Ralphs Food 4 Less",
@@ -176,7 +176,7 @@
       "address": "914 W. Orangethorpe Ave.  Fullerton CA 92832",
       "industry": "44-45 Retail Trade",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "Blue Diamond Growers",
@@ -189,7 +189,7 @@
       "address": "1802 C Street  Sacramento CA 95811",
       "industry": "31-33 Manufacturing",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "Chevy's",
@@ -202,7 +202,7 @@
       "address": "1730 Travis Blvd.  Fairfield CA 94533",
       "industry": "72 Accommodation and Food Services",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "TOMS Shoes, LLC",
@@ -215,7 +215,7 @@
       "address": "5800 Uplander Way, Suite 100  Culver City CA 90230",
       "industry": "42 Wholesale Trade",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "Pinnpack Capital Holdings, LLC",
@@ -228,7 +228,7 @@
       "address": "1151 Pacific Ave.  Oxnard CA 93033",
       "industry": "31-33 Manufacturing",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "Gate Gourmet, Inc.",
@@ -241,7 +241,7 @@
       "address": "6701 West Imperial Hwy  Los Angeles CA 90045",
       "industry": "72 Accommodation and Food Services",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "LinkedIn Corporation",
@@ -254,7 +254,7 @@
       "address": "222 Second Street  San Francisco CA 94105",
       "industry": "51 Information",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "LinkedIn Corporation",
@@ -267,7 +267,7 @@
       "address": "1000 W. Maude Avenue  Sunnyvale CA 94085",
       "industry": "51 Information",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "Paper Bag Division (Ampac Mobile Holdings LLC)",
@@ -306,7 +306,7 @@
       "address": "7888 Lincoln Avenue  Riverside CA 92504",
       "industry": "31-33 Manufacturing",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "SOL",
@@ -384,7 +384,7 @@
       "address": "560 McCarthy Blvd.  Milpitas CA 95035",
       "industry": "54 Professional Scientific and Technical Services",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "Sierra Monrovia Chevrolet, LLC",

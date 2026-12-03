@@ -1,9 +1,9 @@
 {
-  "total_records": 60,
+  "total_records": 61,
   "total_employees": 2985,
   "date_range_start": "2021-05-25",
-  "date_range_end": "2026-10-07",
-  "last_updated": "2026-12-01T01:02:53.503610+00:00",
+  "date_range_end": "2026-12-01",
+  "last_updated": "2026-12-02T10:07:12.085147+00:00",
   "source_url": "https://workforcewv.org/job-seeker/layoffs-downsizing/warn-listing/",
   "records": [
     {
@@ -292,6 +292,18 @@
       "county": "Hancock",
       "city": "",
       "address": "75 Nielson Street, Watsonville, CA 95076",
+      "industry": ""
+    },
+    {
+      "state": "WV",
+      "company": "Marfork Coal Company",
+      "notice_date": "2026-12-01",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "",
+      "county": "",
+      "city": "",
+      "address": "",
       "industry": ""
     },
     {

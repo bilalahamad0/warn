@@ -1,9 +1,9 @@
 {
-  "total_records": 385,
-  "total_employees": 35878,
+  "total_records": 386,
+  "total_employees": 35938,
   "date_range_start": "2022-01-25",
-  "date_range_end": "2026-11-10",
-  "last_updated": "2026-12-02T10:02:40.660834+00:00",
+  "date_range_end": "2026-12-01",
+  "last_updated": "2026-12-03T14:27:10.046630+00:00",
   "source_url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports",
   "records": [
     {
@@ -4624,6 +4624,18 @@
       "county": "Catawba",
       "city": "Conover",
       "address": "103B Somerset Drive NW",
+      "industry": ""
+    },
+    {
+      "state": "NC",
+      "company": "Heron Therapeutics, Inc.",
+      "notice_date": "2026-12-01",
+      "effective_date": "2027-01-30",
+      "employees": 60,
+      "layoff_type": "Layoff Permanent",
+      "county": "Wake",
+      "city": "Cary",
+      "address": "25 Fenton Main Street",
       "industry": ""
     }
   ]
