@@ -1,9 +1,9 @@
 {
-  "total_records": 1558,
-  "total_employees": 253302,
+  "total_records": 1559,
+  "total_employees": 253372,
   "date_range_start": "2004-01-12",
   "date_range_end": "2026-12-02",
-  "last_updated": "2026-12-03T14:31:18.353079+00:00",
+  "last_updated": "2026-12-04T12:21:41.063604+00:00",
   "source_url": "https://fortress.wa.gov/esd/file/warn/Public/SearchWARN.aspx",
   "records": [
     {
@@ -18699,6 +18699,18 @@
       "layoff_type": "Layoff Permanent",
       "county": "",
       "city": "Fife",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "WA",
+      "company": "SSP America",
+      "notice_date": "2026-12-02",
+      "effective_date": "2027-01-31",
+      "employees": 70,
+      "layoff_type": "Layoff Temporary",
+      "county": "",
+      "city": "Seattle",
       "address": "",
       "industry": ""
     }

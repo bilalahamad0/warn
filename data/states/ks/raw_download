@@ -1,5 +1,17 @@
 [
  {
+  "employer": "Revelyst",
+  "city": "Olathe",
+  "zip": "66062",
+  "lwib_area": "3 - Workforce Partnership",
+  "notice_date": "Dec 01, 2026",
+  "warn_type": "WARN",
+  "record_number": "2318",
+  "detail_page_url": "https://www.kansasworks.com/search/warn_lookups/2318",
+  "number_of_employees_affected": "73",
+  "address": "22101 W. 167th Street; Olathe, Kansas 66062"
+ },
+ {
   "employer": "General Motors",
   "city": "Kansas City",
   "zip": "66115",

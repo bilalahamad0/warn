@@ -1,268 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T14:32:15.162897+00:00",
+  "updated_at": "2026-12-04T12:22:54.260893+00:00",
   "candidates": [
-    {
-      "id": "c3c1871d3c3e",
-      "created_at": "2026-11-03T19:26:39.629073+00:00",
-      "status": "expired",
-      "company": "aeg management oakland",
-      "display": "AEG Management Oakland LLC",
-      "employees": 1605,
-      "states": [
-        "CA"
-      ],
-      "per_state": {
-        "CA": 1605
-      },
-      "sites": 1,
-      "card": {
-        "place": "Alameda County, CA",
-        "effective": "Dec 31, 2026",
-        "employees": 1605
-      },
-      "arm": "size",
-      "reason": "1,605 >= 250",
-      "text": "AEG Management Oakland LLC filed a WARN notice for 1,605 job cuts in Alameda County, CA.\n\nEffective Dec 31, 2026.\n\n#layoffs #California",
-      "thread": [],
-      "weighted_len": 135,
-      "warnings": [],
-      "keys": [
-        "CA:AEG Management Oakland LLC__2026-12-31__1605"
-      ],
-      "approved_by": null,
-      "approved_at": null,
-      "rejected_reason": null,
-      "tweet_id": null,
-      "posted_at": null,
-      "attempts": 0,
-      "last_error": null
-    },
-    {
-      "id": "3d6da046d6f6",
-      "created_at": "2026-11-03T19:26:39.629117+00:00",
-      "status": "expired",
-      "company": "davey tree surgery",
-      "display": "Davey Tree Surgery",
-      "employees": 368,
-      "states": [
-        "CA"
-      ],
-      "per_state": {
-        "CA": 368
-      },
-      "sites": 10,
-      "card": {
-        "place": "10 sites in California",
-        "effective": "Dec 31, 2026",
-        "employees": 368
-      },
-      "arm": "size",
-      "reason": "368 >= 250",
-      "text": "Davey Tree Surgery filed WARN notices for 368 job cuts across 10 sites in California.\n\nFirst effective date Dec 31, 2026.\n\n#layoffs #California",
-      "thread": [],
-      "weighted_len": 143,
-      "warnings": [],
-      "keys": [
-        "CA:Davey Tree Surgery Company (244 Hall Road)__2026-12-31__34",
-        "CA:Davey Tree Surgery Company (132 Roache Road)__2026-12-31__22",
-        "CA:Davey Tree Surgery Company (1847 144th Street)__2026-12-31__12",
-        "CA:Davey Tree Surgery Company (2505 N Palm Drive)__2026-12-31__64",
-        "CA:Davey Tree Surgery Company (8188 Katella Avenue)__2026-12-31__37",
-        "CA:Davey Tree Surgery Company (E/O Crittenden Lane)__2026-12-31__19",
-        "CA:Davey Tree Surgery Company (12694 Los Nietos Road)__2026-12-31__39",
-        "CA:Davey Tree Surgery Company (R/O 6 Church Street)__2026-12-31__20",
-        "CA:Davey Tree Surgery Company (Remote)__2026-12-31__57",
-        "CA:Davey Tree Surgery (5843 Graham Hill Road)__2026-12-31__64"
-      ],
-      "approved_by": null,
-      "approved_at": null,
-      "rejected_reason": null,
-      "tweet_id": null,
-      "posted_at": null,
-      "attempts": 0,
-      "last_error": null
-    },
-    {
-      "id": "b06803ecd18e",
-      "created_at": "2026-11-03T19:26:39.629141+00:00",
-      "status": "expired",
-      "company": "Danone",
-      "display": "Danone",
-      "employees": 135,
-      "states": [
-        "CA"
-      ],
-      "per_state": {
-        "CA": 135
-      },
-      "sites": 1,
-      "card": {
-        "place": "Los Angeles County, CA",
-        "effective": "Dec 29, 2026",
-        "employees": 135
-      },
-      "arm": "brand",
-      "reason": "known brand, 135 >= 50",
-      "text": "Danone filed a WARN notice for 135 job cuts in Los Angeles County, CA.\n\nEffective Dec 29, 2026.\n\n#layoffs #California",
-      "thread": [],
-      "weighted_len": 117,
-      "warnings": [],
-      "keys": [
-        "CA:Danone USA PBC__2026-12-29__135"
-      ],
-      "approved_by": null,
-      "approved_at": null,
-      "rejected_reason": null,
-      "tweet_id": null,
-      "posted_at": null,
-      "attempts": 0,
-      "last_error": null
-    },
-    {
-      "id": "68082ca57159",
-      "created_at": "2026-11-03T19:26:39.629161+00:00",
-      "status": "expired",
-      "company": "Amazon",
-      "display": "Amazon",
-      "employees": 95,
-      "states": [
-        "WA"
-      ],
-      "per_state": {
-        "WA": 95
-      },
-      "sites": 1,
-      "card": {
-        "place": "Sumner, Pasco, Bellevue, Redmond, Seattle and Remote, WA",
-        "effective": "Dec 7, 2026",
-        "employees": 95
-      },
-      "arm": "tech",
-      "reason": "tech brand, 95 >= 25",
-      "text": "Amazon filed a WARN notice for 95 job cuts in Sumner, Pasco, Bellevue, Redmond, Seattle and Remote, WA.\n\nEffective Dec 7, 2026.\n\n#layoffs #Washington",
-      "thread": [],
-      "weighted_len": 149,
-      "warnings": [],
-      "keys": [
-        "WA:Amazon__2026-12-07__95"
-      ],
-      "approved_by": null,
-      "approved_at": null,
-      "rejected_reason": null,
-      "tweet_id": null,
-      "posted_at": null,
-      "attempts": 0,
-      "last_error": null
-    },
-    {
-      "id": "5bd3deb2ded5",
-      "created_at": "2026-11-03T19:26:39.629179+00:00",
-      "status": "expired",
-      "company": "Chick-fil-A",
-      "display": "Chick-fil-A",
-      "employees": 87,
-      "states": [
-        "CA"
-      ],
-      "per_state": {
-        "CA": 87
-      },
-      "sites": 1,
-      "card": {
-        "place": "Ventura County, CA",
-        "effective": "Dec 31, 2026",
-        "employees": 87
-      },
-      "arm": "brand",
-      "reason": "known brand, 87 >= 50",
-      "text": "Chick-fil-A filed a WARN notice for 87 job cuts in Ventura County, CA.\n\nEffective Dec 31, 2026.\n\n#layoffs #California",
-      "thread": [],
-      "weighted_len": 117,
-      "warnings": [],
-      "keys": [
-        "CA:Chick-fil-A - Worthy Integrated Holdings LLC__2026-12-31__87"
-      ],
-      "approved_by": null,
-      "approved_at": null,
-      "rejected_reason": null,
-      "tweet_id": null,
-      "posted_at": null,
-      "attempts": 0,
-      "last_error": null
-    },
-    {
-      "id": "6e4b05e4675c",
-      "created_at": "2026-11-03T19:26:39.629196+00:00",
-      "status": "expired",
-      "company": "Comcast",
-      "display": "Comcast",
-      "employees": 82,
-      "states": [
-        "CA"
-      ],
-      "per_state": {
-        "CA": 82
-      },
-      "sites": 1,
-      "card": {
-        "place": "Alameda County, CA",
-        "effective": "Dec 31, 2026",
-        "employees": 82
-      },
-      "arm": "brand",
-      "reason": "known brand, 82 >= 50",
-      "text": "Comcast filed a WARN notice for 82 job cuts in Alameda County, CA.\n\nEffective Dec 31, 2026.\n\n#layoffs #California",
-      "thread": [],
-      "weighted_len": 113,
-      "warnings": [],
-      "keys": [
-        "CA:Comcast__2026-12-31__82"
-      ],
-      "approved_by": null,
-      "approved_at": null,
-      "rejected_reason": null,
-      "tweet_id": null,
-      "posted_at": null,
-      "attempts": 0,
-      "last_error": null
-    },
-    {
-      "id": "175431d419a5",
-      "created_at": "2026-11-04T04:13:21.073785+00:00",
-      "status": "expired",
-      "company": "medline industries",
-      "display": "Medline Industries, LP",
-      "employees": 304,
-      "states": [
-        "IL"
-      ],
-      "per_state": {
-        "IL": 304
-      },
-      "sites": 1,
-      "card": {
-        "place": "Northfield, Cook County, IL",
-        "effective": null,
-        "employees": 304
-      },
-      "arm": "size",
-      "reason": "304 >= 250",
-      "text": "Medline Industries, LP filed a WARN notice for 304 job cuts in Northfield, Cook County, IL.\n\nEffective date not reported.\n\n#layoffs #Illinois",
-      "thread": [],
-      "weighted_len": 141,
-      "warnings": [],
-      "keys": [
-        "IL:Medline Industries, LP__None__304"
-      ],
-      "approved_by": null,
-      "approved_at": null,
-      "rejected_reason": null,
-      "tweet_id": null,
-      "posted_at": null,
-      "attempts": 0,
-      "last_error": null
-    },
     {
       "id": "0dbc98637d36",
       "created_at": "2026-11-04T19:27:26.685975+00:00",
@@ -1923,6 +1662,377 @@
       "warnings": [],
       "keys": [
         "VA:Leidos__2026-12-23__84"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "9f35132f1b55",
+      "created_at": "2026-12-04T12:22:54.260726+00:00",
+      "status": "pending",
+      "company": "FedEx",
+      "display": "FedEx",
+      "employees": 693,
+      "states": [
+        "CA"
+      ],
+      "per_state": {
+        "CA": 693
+      },
+      "sites": 8,
+      "card": {
+        "place": "8 sites in California",
+        "effective": "Feb 1, 2027",
+        "employees": 693
+      },
+      "arm": "size",
+      "reason": "693 >= 250",
+      "text": "FedEx filed WARN notices for 693 job cuts across 8 sites in California.\n\nFirst effective date Feb 1, 2027.\n\n#layoffs #California",
+      "thread": [],
+      "weighted_len": 128,
+      "warnings": [],
+      "keys": [
+        "CA:Federal Express Corporation__2027-02-01__37",
+        "CA:Federal Express Corporation - Ridgecrest__2027-02-01__5",
+        "CA:Federal Express Corporation__2027-02-01__74",
+        "CA:Federal Express Corporation__2027-02-01__36",
+        "CA:Federal Express Corporation - Gardena__2027-03-01__78",
+        "CA:Federal Express Corporation - Santa Fe__2027-03-01__106",
+        "CA:Federal Express Corporation__2027-03-01__215",
+        "CA:Federal Express Corporation - Rowland Heights__2027-03-01__142"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "e225ca918c48",
+      "created_at": "2026-12-04T12:22:54.260761+00:00",
+      "status": "pending",
+      "company": "CNH Industrial",
+      "display": "CNH Industrial",
+      "employees": 0,
+      "states": [
+        "IA"
+      ],
+      "per_state": {},
+      "sites": 16,
+      "card": {
+        "place": "16 sites in Iowa",
+        "effective": "Mar 23, 2026",
+        "employees": null
+      },
+      "arm": "brand",
+      "reason": "known brand; state reports no headcount",
+      "text": "CNH Industrial filed a WARN notice in Burlington, Des Moines, IA. Headcount not reported by the state.\n\n#layoffs #Iowa",
+      "thread": [],
+      "weighted_len": 118,
+      "warnings": [
+        "employees_unknown"
+      ],
+      "keys": [
+        "IA:CNH Industrial America LLC__2026-04-01__0",
+        "IA:CNH Industrial America LLC__2026-04-10__0",
+        "IA:CNH Industrial America LLC__2026-03-23__0",
+        "IA:CNH Industrial America LLC__2026-04-02__0",
+        "IA:CNH Industrial America LLC__2026-04-08__0",
+        "IA:CNH Industrial America LLC__2026-04-09__0",
+        "IA:CNH Industrial America LLC__2026-04-13__0",
+        "IA:CNH Industrial America LLC__2026-04-17__0",
+        "IA:CNH Industrial America LLC__2026-04-24__0",
+        "IA:CNH Industrial America LLC__2026-04-30__0",
+        "IA:CNH Industrial America LLC__2026-05-01__0",
+        "IA:CNH Industrial America LLC__2026-05-22__0",
+        "IA:CNH Industrial America LLC__2026-05-29__0",
+        "IA:CNH Industrial America LLC__2026-06-26__0",
+        "IA:CNH Industrial America LLC__2026-09-25__0",
+        "IA:CNH Industrial America LLC__2026-12-31__0"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "694919cdf70c",
+      "created_at": "2026-12-04T12:22:54.260784+00:00",
+      "status": "pending",
+      "company": "General Mills",
+      "display": "General Mills",
+      "employees": 0,
+      "states": [
+        "IA"
+      ],
+      "per_state": {},
+      "sites": 2,
+      "card": {
+        "place": "2 sites in Iowa",
+        "effective": "Oct 6, 2023",
+        "employees": null
+      },
+      "arm": "brand",
+      "reason": "known brand; state reports no headcount",
+      "text": "General Mills filed a WARN notice in Independence, Buchanan, IA. Headcount not reported by the state.\n\n#layoffs #Iowa",
+      "thread": [],
+      "weighted_len": 117,
+      "warnings": [
+        "employees_unknown"
+      ],
+      "keys": [
+        "IA:General Mills Operations, LLC__2023-10-06__0",
+        "IA:General Mills Operations, LLC__2023-12-01__0"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "4dd5a0a34e46",
+      "created_at": "2026-12-04T12:22:54.260802+00:00",
+      "status": "pending",
+      "company": "John Deere",
+      "display": "John Deere",
+      "employees": 0,
+      "states": [
+        "IA"
+      ],
+      "per_state": {},
+      "sites": 11,
+      "card": {
+        "place": "11 sites in Iowa",
+        "effective": "Apr 8, 2024",
+        "employees": null
+      },
+      "arm": "brand",
+      "reason": "known brand; state reports no headcount",
+      "text": "John Deere filed a WARN notice in Ankeny, Polk, IA. Headcount not reported by the state.\n\n#layoffs #Iowa",
+      "thread": [],
+      "weighted_len": 104,
+      "warnings": [
+        "employees_unknown"
+      ],
+      "keys": [
+        "IA:John Deere Des Moines Works__2024-04-08__0",
+        "IA:John Deere Des Moines Works__2024-04-15__0",
+        "IA:John Deere Des Moines Works__2024-04-29__0",
+        "IA:John Deere Des Moines Works__2024-05-06__0",
+        "IA:John Deere Des Moines Works__2024-05-20__0",
+        "IA:John Deere Waterloo Works__2024-09-20__0",
+        "IA:John Deere Waterloo Works__2024-09-20__0",
+        "IA:John Deere Waterloo Works__2024-09-20__0",
+        "IA:John Deere Des Moines Works__2025-03-31__0",
+        "IA:John Deere Des Moines Works__2025-04-07__0",
+        "IA:John Deere Des Moines Works__2025-04-28__0"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "4a59e092b7e1",
+      "created_at": "2026-12-04T12:22:54.260819+00:00",
+      "status": "pending",
+      "company": "Principal Financial Group",
+      "display": "Principal Financial Group",
+      "employees": 0,
+      "states": [
+        "IA"
+      ],
+      "per_state": {},
+      "sites": 1,
+      "card": {
+        "place": "Des Moines, Polk, IA",
+        "effective": "Nov 19, 2021",
+        "employees": null
+      },
+      "arm": "brand",
+      "reason": "known brand; state reports no headcount",
+      "text": "Principal Financial Group filed a WARN notice in Des Moines, Polk, IA. Headcount not reported by the state.\n\n#layoffs #Iowa",
+      "thread": [],
+      "weighted_len": 123,
+      "warnings": [
+        "employees_unknown"
+      ],
+      "keys": [
+        "IA:Principal Life Insurance Company__2021-11-19__0"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "feeaf5e83dcc",
+      "created_at": "2026-12-04T12:22:54.260838+00:00",
+      "status": "pending",
+      "company": "Siemens",
+      "display": "Siemens",
+      "employees": 0,
+      "states": [
+        "IA"
+      ],
+      "per_state": {},
+      "sites": 1,
+      "card": {
+        "place": "Fort Madison, Lee, IA",
+        "effective": "May 20, 2022",
+        "employees": null
+      },
+      "arm": "brand",
+      "reason": "known brand; state reports no headcount",
+      "text": "Siemens filed a WARN notice in Fort Madison, Lee, IA. Headcount not reported by the state.\n\n#layoffs #Iowa",
+      "thread": [],
+      "weighted_len": 106,
+      "warnings": [
+        "employees_unknown"
+      ],
+      "keys": [
+        "IA:Siemens Gamesa Renewable Energy Inc__2022-05-20__0"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "a1f0ce8d8aeb",
+      "created_at": "2026-12-04T12:22:54.260854+00:00",
+      "status": "pending",
+      "company": "Transamerica",
+      "display": "Transamerica",
+      "employees": 0,
+      "states": [
+        "IA"
+      ],
+      "per_state": {},
+      "sites": 1,
+      "card": {
+        "place": "Cedar Rapids, Linn, IA",
+        "effective": "Sep 26, 2022",
+        "employees": null
+      },
+      "arm": "brand",
+      "reason": "known brand; state reports no headcount",
+      "text": "Transamerica filed a WARN notice in Cedar Rapids, Linn, IA. Headcount not reported by the state.\n\n#layoffs #Iowa",
+      "thread": [],
+      "weighted_len": 112,
+      "warnings": [
+        "employees_unknown"
+      ],
+      "keys": [
+        "IA:Transamerica Life Insurance Co__2022-09-26__0"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "142ff82db5ce",
+      "created_at": "2026-12-04T12:22:54.260871+00:00",
+      "status": "pending",
+      "company": "Tyson Foods",
+      "display": "Tyson Foods",
+      "employees": 0,
+      "states": [
+        "IA"
+      ],
+      "per_state": {},
+      "sites": 4,
+      "card": {
+        "place": "4 sites in Iowa",
+        "effective": "Jul 27, 2024",
+        "employees": null
+      },
+      "arm": "brand",
+      "reason": "known brand; state reports no headcount",
+      "text": "Tyson Foods filed a WARN notice in Perry, Dallas, IA. Headcount not reported by the state.\n\n#layoffs #Iowa",
+      "thread": [],
+      "weighted_len": 106,
+      "warnings": [
+        "employees_unknown"
+      ],
+      "keys": [
+        "IA:Tyson Foods__2024-07-27__0",
+        "IA:Tyson Foods__2024-08-24__0",
+        "IA:Tyson Foods__2024-09-28__0",
+        "IA:Tyson Foods__2024-11-01__0"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "f8dd1611b535",
+      "created_at": "2026-12-04T12:22:54.260889+00:00",
+      "status": "pending",
+      "company": "Wells Fargo",
+      "display": "Wells Fargo",
+      "employees": 0,
+      "states": [
+        "IA"
+      ],
+      "per_state": {},
+      "sites": 12,
+      "card": {
+        "place": "12 sites in Iowa",
+        "effective": "Apr 18, 2023",
+        "employees": null
+      },
+      "arm": "brand",
+      "reason": "known brand; state reports no headcount",
+      "text": "Wells Fargo filed a WARN notice in Des Moines, Polk, IA. Headcount not reported by the state.\n\n#layoffs #Iowa",
+      "thread": [],
+      "weighted_len": 109,
+      "warnings": [
+        "employees_unknown"
+      ],
+      "keys": [
+        "IA:Wells Fargo__2023-04-18__0",
+        "IA:Wells Fargo__2023-04-18__0",
+        "IA:Wells Fargo__2023-04-18__0",
+        "IA:Wells Fargo__2023-07-11__0",
+        "IA:Wells Fargo__2023-07-11__0",
+        "IA:Wells Fargo__2023-08-08__0",
+        "IA:Wells Fargo__2023-12-17__0",
+        "IA:Wells Fargo__2023-12-17__0",
+        "IA:Wells Fargo__2023-12-17__0",
+        "IA:Wells Fargo__2024-01-23__0",
+        "IA:Wells Fargo__2024-02-06__0",
+        "IA:Wells Fargo__2024-02-20__0"
       ],
       "approved_by": null,
       "approved_at": null,

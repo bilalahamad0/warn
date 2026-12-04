@@ -1,0 +1,21 @@
+{
+  "count": 1,
+  "last_updated": "2026-12-04T12:22:50.814258+00:00",
+  "amendments": [
+    {
+      "company": "Genera Energy INC",
+      "county": "Monroe",
+      "city": "",
+      "notice_date": "2026-12-01",
+      "effective_date": null,
+      "employees": 177,
+      "old_effective_date": "2026-12-18",
+      "new_effective_date": null,
+      "old_employees": 59,
+      "new_employees": 177,
+      "key": "Genera Energy INC__None__177",
+      "held_since": "2026-12-04T12:22:50.814224+00:00",
+      "revisions": 1
+    }
+  ]
+}

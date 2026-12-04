@@ -1,11 +1,23 @@
 {
-  "total_records": 320,
-  "total_employees": 46804,
+  "total_records": 321,
+  "total_employees": 46857,
   "date_range_start": NaN,
   "date_range_end": NaN,
-  "last_updated": "2026-12-02T10:03:49.517279+00:00",
+  "last_updated": "2026-12-03T14:28:15.623162+00:00",
   "source_url": "https://www.pa.gov/agencies/dli/programs-services/workforce-development-home/warn-requirements/warn-notices",
   "records": [
+    {
+      "state": "PA",
+      "company": "ITG Cigars, Inc",
+      "notice_date": null,
+      "effective_date": "2027-02-01",
+      "employees": 53,
+      "layoff_type": "Closure",
+      "county": "Schuylkill",
+      "city": "",
+      "address": "1000 Tresckow Road, McAdoo, PA 18237",
+      "industry": ""
+    },
     {
       "state": "PA",
       "company": "J. L. Clark LLC",
