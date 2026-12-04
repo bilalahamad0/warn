@@ -1957,5 +1957,13 @@
   "Launchpad__Notice_Date__c": "2026-08-05",
   "Select_Local_Workforce_Board__c": "Central",
   "RecordTypeId": "012cs000001OucAAAS"
+ },
+ {
+  "Id": "a1Acs0000115me1EAA",
+  "OESC_Employer_Name__c": "Ovations Food Service",
+  "Launchpad__Layoff_Closure_Type__c": "Mass Layoff",
+  "Launchpad__Notice_Date__c": "2026-12-01",
+  "Select_Local_Workforce_Board__c": "Southern",
+  "RecordTypeId": "012cs000001OucAAAS"
  }
 ]

@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-04T12:21:45.821653+00:00",
+  "last_updated": "2026-12-04T20:34:01.324564+00:00",
   "states_live": 47,
-  "total_records": 61266,
-  "total_employees": 6547073,
+  "total_records": 61251,
+  "total_employees": 6547164,
   "states": {
     "AK": {
       "name": "Alaska",
@@ -64,8 +64,8 @@
       "name": "Florida",
       "agency": "Florida Department of Commerce (FloridaCommerce)",
       "source_url": "https://reactwarn.floridajobs.org/WarnList/Records",
-      "total_records": 487,
-      "total_employees": 37198
+      "total_records": 488,
+      "total_employees": 37273
     },
     "GA": {
       "name": "Georgia",
@@ -85,8 +85,8 @@
       "name": "Iowa",
       "agency": "Iowa Workforce Development",
       "source_url": "https://workforce.iowa.gov/employers/business-resources/warn",
-      "total_records": 1054,
-      "total_employees": 31614
+      "total_records": 1035,
+      "total_employees": 31338
     },
     "ID": {
       "name": "Idaho",
@@ -141,8 +141,8 @@
       "name": "Maryland",
       "agency": "Maryland Department of Labor",
       "source_url": "https://www.dllr.state.md.us/employment/warn.shtml",
-      "total_records": 1387,
-      "total_employees": 117855
+      "total_records": 1388,
+      "total_employees": 118147
     },
     "ME": {
       "name": "Maine",
@@ -232,14 +232,14 @@
       "name": "Ohio",
       "agency": "Ohio Department of Job and Family Services",
       "source_url": "https://jfs.ohio.gov/job-workforce-services/job-programs-and-services/submit-a-warn-notice/current-public-notices-of-layoffs-and-closures",
-      "total_records": 1277,
+      "total_records": 1278,
       "total_employees": 173698
     },
     "OK": {
       "name": "Oklahoma",
       "agency": "Oklahoma Employment Security Commission",
       "source_url": "https://www.employoklahoma.gov/Participants/s/warnnotices",
-      "total_records": 205,
+      "total_records": 206,
       "total_employees": 0
     },
     "OR": {
@@ -208588,6 +208588,18 @@
       "industry": "Arts, Entertainment, and Recreation"
     },
     {
+      "state": "FL",
+      "company": "Pella\u2019s CWS-SF LLC",
+      "notice_date": "2026-12-04",
+      "effective_date": "2026-12-03",
+      "employees": 75,
+      "layoff_type": "",
+      "county": "",
+      "city": "MEDLEY",
+      "address": "8501 NW 90th Street",
+      "industry": "Manufacturing"
+    },
+    {
       "state": "GA",
       "company": "Dexter Axle Company",
       "notice_date": null,
@@ -271280,33 +271292,9 @@
       "company": "UnityPoint Health",
       "notice_date": "2026-04-14",
       "effective_date": "2026-07-24",
-      "employees": 3,
-      "layoff_type": "Mass Layoff",
-      "county": "Polk",
-      "city": "Des Moines",
-      "address": "",
-      "industry": "Management of Companies and Enterprises"
-    },
-    {
-      "state": "IA",
-      "company": "UnityPoint Health",
-      "notice_date": "2026-04-14",
-      "effective_date": "2026-07-24",
       "employees": 5,
       "layoff_type": "Mass Layoff",
       "county": "Pollk",
-      "city": "Des Moines",
-      "address": "",
-      "industry": "Management of Companies and Enterprises"
-    },
-    {
-      "state": "IA",
-      "company": "UnityPoint Health",
-      "notice_date": "2026-04-14",
-      "effective_date": "2026-07-24",
-      "employees": 76,
-      "layoff_type": "Mass Layoff",
-      "county": "Polk",
       "city": "Des Moines",
       "address": "",
       "industry": "Management of Companies and Enterprises"
@@ -272249,30 +272237,6 @@
     },
     {
       "state": "IA",
-      "company": "Winnebago Industries",
-      "notice_date": "2025-07-09",
-      "effective_date": "2025-09-08",
-      "employees": 18,
-      "layoff_type": "Closing",
-      "county": "Floyd",
-      "city": "Charles City",
-      "address": "1100 11th St",
-      "industry": "Manufacturing"
-    },
-    {
-      "state": "IA",
-      "company": "Winnebago Industries",
-      "notice_date": "2025-07-09",
-      "effective_date": "2025-12-12",
-      "employees": 26,
-      "layoff_type": "Closing",
-      "county": "Floyd",
-      "city": "Charles City",
-      "address": "1100 11th St",
-      "industry": "Manufacturing"
-    },
-    {
-      "state": "IA",
       "company": "Lennox Industries",
       "notice_date": "2025-08-29",
       "effective_date": "2025-08-01",
@@ -272294,30 +272258,6 @@
       "city": "Marshalltown",
       "address": "200 S 12th Ave",
       "industry": "Manufacturing"
-    },
-    {
-      "state": "IA",
-      "company": "Burlington Trailways",
-      "notice_date": "2025-09-18",
-      "effective_date": "2025-10-18",
-      "employees": 6,
-      "layoff_type": "Closing",
-      "county": "Scott",
-      "city": "Davenport",
-      "address": "8735 NW Blvd",
-      "industry": "Transportation and Warehousing"
-    },
-    {
-      "state": "IA",
-      "company": "Burlington Trailways",
-      "notice_date": "2025-09-18",
-      "effective_date": "2025-10-18",
-      "employees": 7,
-      "layoff_type": "Closing",
-      "county": "Scott",
-      "city": "Davenport",
-      "address": "304 W River Dr",
-      "industry": "Transportation and Warehousing"
     },
     {
       "state": "IA",
@@ -273005,30 +272945,6 @@
     },
     {
       "state": "IA",
-      "company": "Southeast Iowa Regional Medical Center",
-      "notice_date": "2023-12-19",
-      "effective_date": "2024-02-23",
-      "employees": 45,
-      "layoff_type": "Mass Layoff",
-      "county": "Des Moines",
-      "city": "West Burlington",
-      "address": "1221 S Gear Ave",
-      "industry": "Health Care and Social Assistance"
-    },
-    {
-      "state": "IA",
-      "company": "Southeast Iowa Regional Medical Center",
-      "notice_date": "2023-12-19",
-      "effective_date": "2024-02-23",
-      "employees": 11,
-      "layoff_type": "Mass Layoff",
-      "county": "Des Moines",
-      "city": "West Burlington",
-      "address": "1307 S Gear Ave",
-      "industry": "Health Care and Social Assistance"
-    },
-    {
-      "state": "IA",
       "company": "Siemens Gamesa Renewable Engergy Inc",
       "notice_date": "2022-05-20",
       "effective_date": "2022-05-20",
@@ -273065,66 +272981,6 @@
     },
     {
       "state": "IA",
-      "company": "Wells Fargo",
-      "notice_date": "2022-06-30",
-      "effective_date": "2022-08-30",
-      "employees": 6,
-      "layoff_type": "Amendment",
-      "county": "Polk",
-      "city": "Des Moines",
-      "address": "800 Walnut St",
-      "industry": "Finance and Insurance"
-    },
-    {
-      "state": "IA",
-      "company": "Wells Fargo",
-      "notice_date": "2022-06-30",
-      "effective_date": "2022-08-30",
-      "employees": 37,
-      "layoff_type": "Amendment",
-      "county": "Polk",
-      "city": "Des Moines",
-      "address": "600 Army Post Rd",
-      "industry": "Finance and Insurance"
-    },
-    {
-      "state": "IA",
-      "company": "Wells Fargo",
-      "notice_date": "2022-07-28",
-      "effective_date": "2022-09-28",
-      "employees": 14,
-      "layoff_type": "Amendment",
-      "county": "Polk",
-      "city": "Des Moines",
-      "address": "600 Army Post Rd",
-      "industry": "Finance and Insurance"
-    },
-    {
-      "state": "IA",
-      "company": "Wells Fargo",
-      "notice_date": "2022-07-28",
-      "effective_date": "2022-09-28",
-      "employees": 6,
-      "layoff_type": "Amendment",
-      "county": "Polk",
-      "city": "Des Moines",
-      "address": "800 Walnut St",
-      "industry": "Finance and Insurance"
-    },
-    {
-      "state": "IA",
-      "company": "Wells Fargo",
-      "notice_date": "2022-07-28",
-      "effective_date": "2022-09-28",
-      "employees": 1,
-      "layoff_type": "Amendment",
-      "county": "Polk",
-      "city": "Des Moines",
-      "address": "206 8th St",
-      "industry": "Finance and Insurance"
-    },
-    {
-      "state": "IA",
       "company": "Jack Link's Inc",
       "notice_date": "2022-08-19",
       "effective_date": "2022-09-18",
@@ -273149,42 +273005,6 @@
     },
     {
       "state": "IA",
-      "company": "Wells Fargo",
-      "notice_date": "2022-09-22",
-      "effective_date": "2022-11-22",
-      "employees": 13,
-      "layoff_type": "Amendment",
-      "county": "Polk",
-      "city": "Des Moines",
-      "address": "800 Walnut St",
-      "industry": "Finance and Insurance"
-    },
-    {
-      "state": "IA",
-      "company": "Wells Fargo",
-      "notice_date": "2022-09-22",
-      "effective_date": "2022-11-22",
-      "employees": 2,
-      "layoff_type": "Amendment",
-      "county": "Polk",
-      "city": "Des Moines",
-      "address": "801 Walnut St",
-      "industry": "Finance and Insurance"
-    },
-    {
-      "state": "IA",
-      "company": "Wells Fargo",
-      "notice_date": "2022-09-22",
-      "effective_date": "2022-11-22",
-      "employees": 1,
-      "layoff_type": "Amendment",
-      "county": "Polk",
-      "city": "Des Moines",
-      "address": "600 Army Post Rd SW",
-      "industry": "Finance and Insurance"
-    },
-    {
-      "state": "IA",
       "company": "Employers Mutual Causality Company",
       "notice_date": "2022-11-22",
       "effective_date": "2023-01-03",
@@ -273193,30 +273013,6 @@
       "county": "Polk",
       "city": "Des Moines",
       "address": "717 Mulberry St",
-      "industry": "Finance and Insurance"
-    },
-    {
-      "state": "IA",
-      "company": "Wells Fargo",
-      "notice_date": "2022-12-01",
-      "effective_date": "2023-02-01",
-      "employees": 2,
-      "layoff_type": "Amendment",
-      "county": "Polk",
-      "city": "Des Moines",
-      "address": "800 Walnut St",
-      "industry": "Finance and Insurance"
-    },
-    {
-      "state": "IA",
-      "company": "Wells Fargo",
-      "notice_date": "2022-12-01",
-      "effective_date": "2023-02-01",
-      "employees": 1,
-      "layoff_type": "Amendment",
-      "county": "Polk",
-      "city": "Des Moines",
-      "address": "206 8th St",
       "industry": "Finance and Insurance"
     },
     {
@@ -277394,18 +277190,6 @@
       "city": "Burlington",
       "address": "",
       "industry": "Manufacturing"
-    },
-    {
-      "state": "IA",
-      "company": "RTX",
-      "notice_date": "2026-08-25",
-      "effective_date": "2026-09-30",
-      "employees": 1,
-      "layoff_type": "Amendment - Additional Employees",
-      "county": "Linn",
-      "city": "Cedar Rapids",
-      "address": "400 Collins Rd NE",
-      "industry": "Professional, Scientific, and Technical Services"
     },
     {
       "state": "IA",
@@ -395084,6 +394868,18 @@
       "city": "",
       "address": "10 Loveton Circle Sparks, MD 21152",
       "industry": "513210"
+    },
+    {
+      "state": "MD",
+      "company": "Enterprise Community Partners, Inc.",
+      "notice_date": "2026-12-03",
+      "effective_date": "2027-02-01",
+      "employees": 292,
+      "layoff_type": "Mass Layoff - No Recall",
+      "county": "Baltimore City",
+      "city": "",
+      "address": "20 Hollins Street, Suite 202 Baltimore, MD 21201",
+      "industry": "813319"
     },
     {
       "state": "ME",
@@ -546080,6 +545876,18 @@
     },
     {
       "state": "OH",
+      "company": "American Fine Sinter Co, Ltd.",
+      "notice_date": "2026-12-04",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "Closure",
+      "county": "Seneca",
+      "city": "Tiffin",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "OH",
       "company": "Marc Glassman, Inc.",
       "notice_date": "2023-01-03",
       "effective_date": "2023-03-06",
@@ -551715,6 +551523,18 @@
       "layoff_type": "Plant Closing",
       "county": "",
       "city": "STILLWATER",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "OK",
+      "company": "Ovations Food Service",
+      "notice_date": "2026-12-01",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "Mass Layoff",
+      "county": "",
+      "city": "Southern",
       "address": "",
       "industry": ""
     },

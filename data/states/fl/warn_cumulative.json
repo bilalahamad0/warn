@@ -1,9 +1,9 @@
 {
-  "total_records": 487,
-  "total_employees": 37198,
+  "total_records": 488,
+  "total_employees": 37273,
   "date_range_start": "2025-01-02",
-  "date_range_end": "2026-12-01",
-  "last_updated": "2026-12-04T12:10:20.740714+00:00",
+  "date_range_end": "2026-12-04",
+  "last_updated": "2026-12-04T20:21:56.610238+00:00",
   "source_url": "https://reactwarn.floridajobs.org/WarnList/Records",
   "records": [
     {
@@ -5849,6 +5849,18 @@
       "city": "HALLANDALE",
       "address": "831 North Federal Highway",
       "industry": "Arts, Entertainment, and Recreation"
+    },
+    {
+      "state": "FL",
+      "company": "Pella\u2019s CWS-SF LLC",
+      "notice_date": "2026-12-04",
+      "effective_date": "2026-12-03",
+      "employees": 75,
+      "layoff_type": "",
+      "county": "",
+      "city": "MEDLEY",
+      "address": "8501 NW 90th Street",
+      "industry": "Manufacturing"
     }
   ]
 }

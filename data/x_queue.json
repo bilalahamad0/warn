@@ -1,79 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T12:22:54.260893+00:00",
+  "updated_at": "2026-12-04T20:35:31.415277+00:00",
   "candidates": [
-    {
-      "id": "0dbc98637d36",
-      "created_at": "2026-11-04T19:27:26.685975+00:00",
-      "status": "expired",
-      "company": "allstaff group",
-      "display": "The Allstaff Group",
-      "employees": 659,
-      "states": [
-        "IL"
-      ],
-      "per_state": {
-        "IL": 659
-      },
-      "sites": 1,
-      "card": {
-        "place": "Gurnee, Lake County, IL",
-        "effective": null,
-        "employees": 659
-      },
-      "arm": "size",
-      "reason": "659 >= 250",
-      "text": "The Allstaff Group filed a WARN notice for 659 job cuts in Gurnee, Lake County, IL.\n\nEffective date not reported.\n\n#layoffs #Illinois",
-      "thread": [],
-      "weighted_len": 133,
-      "warnings": [],
-      "keys": [
-        "IL:The Allstaff Group__None__659"
-      ],
-      "approved_by": null,
-      "approved_at": null,
-      "rejected_reason": null,
-      "tweet_id": null,
-      "posted_at": null,
-      "attempts": 0,
-      "last_error": null
-    },
-    {
-      "id": "f1088a702b22",
-      "created_at": "2026-11-04T19:27:26.686007+00:00",
-      "status": "expired",
-      "company": "northpointe bank",
-      "display": "Northpointe Bank",
-      "employees": 338,
-      "states": [
-        "MI"
-      ],
-      "per_state": {
-        "MI": 338
-      },
-      "sites": 1,
-      "card": {
-        "place": "Clinton, Kent, MI",
-        "effective": "Dec 31, 2026",
-        "employees": 338
-      },
-      "arm": "size",
-      "reason": "338 >= 250",
-      "text": "Northpointe Bank filed a WARN notice for 338 job cuts in Clinton, Kent, MI.\n\nEffective Dec 31, 2026.\n\n#layoffs #Michigan",
-      "thread": [],
-      "weighted_len": 120,
-      "warnings": [],
-      "keys": [
-        "MI:Northpointe Bank__2026-12-31__338"
-      ],
-      "approved_by": null,
-      "approved_at": null,
-      "rejected_reason": null,
-      "tweet_id": null,
-      "posted_at": null,
-      "attempts": 0,
-      "last_error": null
-    },
     {
       "id": "89d52c81f47d",
       "created_at": "2026-11-05T04:32:22.119107+00:00",
@@ -2033,6 +1961,42 @@
         "IA:Wells Fargo__2024-01-23__0",
         "IA:Wells Fargo__2024-02-06__0",
         "IA:Wells Fargo__2024-02-20__0"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "435510023972",
+      "created_at": "2026-12-04T20:35:31.415251+00:00",
+      "status": "pending",
+      "company": "enterprise community partners",
+      "display": "Enterprise Community Partners, Inc.",
+      "employees": 292,
+      "states": [
+        "MD"
+      ],
+      "per_state": {
+        "MD": 292
+      },
+      "sites": 1,
+      "card": {
+        "place": "Baltimore City, MD",
+        "effective": "Feb 1, 2027",
+        "employees": 292
+      },
+      "arm": "size",
+      "reason": "292 >= 250",
+      "text": "Enterprise Community Partners, Inc. filed a WARN notice for 292 job cuts in Baltimore City, MD.\n\nEffective Feb 1, 2027.\n\n#layoffs #Maryland",
+      "thread": [],
+      "weighted_len": 139,
+      "warnings": [],
+      "keys": [
+        "MD:Enterprise Community Partners, Inc.__2027-02-01__292"
       ],
       "approved_by": null,
       "approved_at": null,

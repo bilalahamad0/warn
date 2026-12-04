@@ -1,9 +1,9 @@
 {
-  "total_records": 205,
+  "total_records": 206,
   "total_employees": 0,
   "date_range_start": "2001-03-21",
-  "date_range_end": "2026-11-09",
-  "last_updated": "2026-12-04T12:18:21.640526+00:00",
+  "date_range_end": "2026-12-01",
+  "last_updated": "2026-12-04T20:30:29.643027+00:00",
   "source_url": "https://www.employoklahoma.gov/Participants/s/warnnotices",
   "records": [
     {
@@ -2463,6 +2463,18 @@
       "layoff_type": "Plant Closing",
       "county": "",
       "city": "STILLWATER",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "OK",
+      "company": "Ovations Food Service",
+      "notice_date": "2026-12-01",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "Mass Layoff",
+      "county": "",
+      "city": "Southern",
       "address": "",
       "industry": ""
     }

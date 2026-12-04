@@ -1,9 +1,9 @@
 {
-  "total_records": 1387,
-  "total_employees": 117855,
+  "total_records": 1388,
+  "total_employees": 118147,
   "date_range_start": "2010-01-07",
-  "date_range_end": "2026-11-17",
-  "last_updated": "2026-12-04T12:15:00.121500+00:00",
+  "date_range_end": "2026-12-03",
+  "last_updated": "2026-12-04T20:26:34.088668+00:00",
   "source_url": "https://www.dllr.state.md.us/employment/warn.shtml",
   "records": [
     {
@@ -16649,6 +16649,18 @@
       "city": "",
       "address": "10 Loveton Circle Sparks, MD 21152",
       "industry": "513210"
+    },
+    {
+      "state": "MD",
+      "company": "Enterprise Community Partners, Inc.",
+      "notice_date": "2026-12-03",
+      "effective_date": "2027-02-01",
+      "employees": 292,
+      "layoff_type": "Mass Layoff - No Recall",
+      "county": "Baltimore City",
+      "city": "",
+      "address": "20 Hollins Street, Suite 202 Baltimore, MD 21201",
+      "industry": "813319"
     }
   ]
 }
