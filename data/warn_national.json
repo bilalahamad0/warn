@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-04T20:34:01.324564+00:00",
+  "last_updated": "2026-12-05T05:32:59.225170+00:00",
   "states_live": 47,
-  "total_records": 61251,
-  "total_employees": 6547164,
+  "total_records": 61252,
+  "total_employees": 6547168,
   "states": {
     "AK": {
       "name": "Alaska",
@@ -246,8 +246,8 @@
       "name": "Oregon",
       "agency": "Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development",
       "source_url": "https://ccwd.hecc.oregon.gov/Layoff/WARN",
-      "total_records": 1396,
-      "total_employees": 188162
+      "total_records": 1397,
+      "total_employees": 188166
     },
     "PA": {
       "name": "Pennsylvania",
@@ -568291,6 +568291,18 @@
       "industry": ""
     },
     {
+      "state": "OR",
+      "company": "Portland Support Center",
+      "notice_date": "2026-11-30",
+      "effective_date": "2027-02-01",
+      "employees": 4,
+      "layoff_type": "Reduction",
+      "county": "",
+      "city": "Portland",
+      "address": "",
+      "industry": ""
+    },
+    {
       "state": "PA",
       "company": "Transform Warehouse Operations, LLC",
       "notice_date": null,
@@ -655741,18 +655753,6 @@
     },
     {
       "state": "VA",
-      "company": "Haynes Furniture Company Inc.",
-      "notice_date": "2026-10-30",
-      "effective_date": "2026-12-04",
-      "employees": 83,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Virginia Beach",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "VA",
       "company": "James River Insurance",
       "notice_date": "2026-12-02",
       "effective_date": "2027-01-30",
@@ -655868,6 +655868,18 @@
       "layoff_type": "Layoff",
       "county": "",
       "city": "Staunton",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "VA",
+      "company": "Haynes Furniture Company Inc.",
+      "notice_date": "2026-10-30",
+      "effective_date": "2026-12-05",
+      "employees": 83,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Virginia Beach",
       "address": "",
       "industry": ""
     },

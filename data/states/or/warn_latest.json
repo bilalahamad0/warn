@@ -1,11 +1,23 @@
 {
-  "total_records": 1387,
-  "total_employees": 187906,
+  "total_records": 1388,
+  "total_employees": 187910,
   "date_range_start": "1988-11-28",
   "date_range_end": "2026-12-01",
-  "last_updated": "2026-12-03T14:28:15.102128+00:00",
+  "last_updated": "2026-12-05T05:29:43.577923+00:00",
   "source_url": "https://ccwd.hecc.oregon.gov/Layoff/WARN",
   "records": [
+    {
+      "state": "OR",
+      "company": "Portland Support Center",
+      "notice_date": "2026-11-30",
+      "effective_date": "2027-02-01",
+      "employees": 4,
+      "layoff_type": "Reduction",
+      "county": "",
+      "city": "Portland",
+      "address": "",
+      "industry": ""
+    },
     {
       "state": "OR",
       "company": "Keystone - Pendleton Oregon Operations",
@@ -1916,18 +1928,6 @@
     },
     {
       "state": "OR",
-      "company": "#3911 - Milwaukie",
-      "notice_date": "2024-11-14",
-      "effective_date": "2025-03-09",
-      "employees": 14,
-      "layoff_type": "Permanent closure",
-      "county": "",
-      "city": "Milwaukie",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "OR",
       "company": "#3573 - Gresham",
       "notice_date": "2024-11-14",
       "effective_date": "2025-03-09",
@@ -1940,13 +1940,13 @@
     },
     {
       "state": "OR",
-      "company": "#3574 - Gresham",
+      "company": "#3911 - Milwaukie",
       "notice_date": "2024-11-14",
-      "effective_date": "2025-03-05",
-      "employees": 9,
+      "effective_date": "2025-03-09",
+      "employees": 14,
       "layoff_type": "Permanent closure",
       "county": "",
-      "city": "Gresham",
+      "city": "Milwaukie",
       "address": "",
       "industry": ""
     },
@@ -1971,6 +1971,18 @@
       "layoff_type": "Permanent closure",
       "county": "",
       "city": "Portland",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "OR",
+      "company": "#3574 - Gresham",
+      "notice_date": "2024-11-14",
+      "effective_date": "2025-03-05",
+      "employees": 9,
+      "layoff_type": "Permanent closure",
+      "county": "",
+      "city": "Gresham",
       "address": "",
       "industry": ""
     },
@@ -3824,6 +3836,42 @@
     },
     {
       "state": "OR",
+      "company": "BOISE CASCADE ELGIN PLYWOOD MILL",
+      "notice_date": "2022-12-14",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "Large Layoff - 10 or more workers",
+      "county": "",
+      "city": "ELGIN",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "OR",
+      "company": "Rise Services, Inc.",
+      "notice_date": "2023-07-18",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "Permanent closure",
+      "county": "",
+      "city": "Mesa, AZ",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "OR",
+      "company": "Zeco Systems, Inc. dba Shell EV Chargin",
+      "notice_date": "2025-08-18",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "Large Layoff - 10 or more workers",
+      "county": "",
+      "city": "Los Angeles, CA",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "OR",
       "company": "Providence",
       "notice_date": "2020-11-16",
       "effective_date": "2021-01-15",
@@ -3867,42 +3915,6 @@
       "layoff_type": "Permanent closure",
       "county": "",
       "city": "Portland",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "OR",
-      "company": "BOISE CASCADE ELGIN PLYWOOD MILL",
-      "notice_date": "2022-12-14",
-      "effective_date": null,
-      "employees": 0,
-      "layoff_type": "Large Layoff - 10 or more workers",
-      "county": "",
-      "city": "ELGIN",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "OR",
-      "company": "Rise Services, Inc.",
-      "notice_date": "2023-07-18",
-      "effective_date": null,
-      "employees": 0,
-      "layoff_type": "Permanent closure",
-      "county": "",
-      "city": "Mesa, AZ",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "OR",
-      "company": "Zeco Systems, Inc. dba Shell EV Chargin",
-      "notice_date": "2025-08-18",
-      "effective_date": null,
-      "employees": 0,
-      "layoff_type": "Large Layoff - 10 or more workers",
-      "county": "",
-      "city": "Los Angeles, CA",
       "address": "",
       "industry": ""
     },

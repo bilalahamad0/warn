@@ -3,7 +3,7 @@
   "total_employees": 133505,
   "date_range_start": "2010-07-29",
   "date_range_end": "2026-12-02",
-  "last_updated": "2026-12-04T20:31:07.718771+00:00",
+  "last_updated": "2026-12-05T05:30:07.154376+00:00",
   "source_url": "https://virginiaworks.gov/im-an-employer/retain-and-grow/warn-notices/",
   "records": [
     {
@@ -13616,18 +13616,6 @@
     },
     {
       "state": "VA",
-      "company": "Haynes Furniture Company Inc.",
-      "notice_date": "2026-10-30",
-      "effective_date": "2026-12-04",
-      "employees": 83,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Virginia Beach",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "VA",
       "company": "James River Insurance",
       "notice_date": "2026-12-02",
       "effective_date": "2027-01-30",
@@ -13743,6 +13731,18 @@
       "layoff_type": "Layoff",
       "county": "",
       "city": "Staunton",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "VA",
+      "company": "Haynes Furniture Company Inc.",
+      "notice_date": "2026-10-30",
+      "effective_date": "2026-12-05",
+      "employees": 83,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Virginia Beach",
       "address": "",
       "industry": ""
     }

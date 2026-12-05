@@ -1,9 +1,9 @@
 {
-  "total_records": 495,
-  "total_employees": 38085,
+  "total_records": 496,
+  "total_employees": 38160,
   "date_range_start": "2025-01-02",
-  "date_range_end": "2026-12-01",
-  "last_updated": "2026-12-04T12:10:20.737228+00:00",
+  "date_range_end": "2026-12-04",
+  "last_updated": "2026-12-04T20:21:56.603462+00:00",
   "source_url": "https://reactwarn.floridajobs.org/WarnList/Records",
   "records": [
     {
@@ -3245,6 +3245,18 @@
       "city": "BOCA RATON",
       "address": "4700 Exchange Court, Suite 125",
       "industry": "Health Care and Social Assistance"
+    },
+    {
+      "state": "FL",
+      "company": "Pella\u2019s CWS-SF LLC",
+      "notice_date": "2026-12-04",
+      "effective_date": "2026-12-03",
+      "employees": 75,
+      "layoff_type": "",
+      "county": "",
+      "city": "MEDLEY",
+      "address": "8501 NW 90th Street",
+      "industry": "Manufacturing"
     },
     {
       "state": "FL",

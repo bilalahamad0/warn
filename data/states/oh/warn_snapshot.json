@@ -1,11 +1,23 @@
 {
-  "total_records": 821,
+  "total_records": 822,
   "total_employees": 120646,
   "date_range_start": "2017-01-09",
-  "date_range_end": "2026-11-18",
-  "last_updated": "2026-12-04T12:18:18.996183+00:00",
+  "date_range_end": "2026-12-04",
+  "last_updated": "2026-12-04T20:30:27.075541+00:00",
   "source_url": "https://jfs.ohio.gov/job-workforce-services/job-programs-and-services/submit-a-warn-notice/current-public-notices-of-layoffs-and-closures",
   "records": [
+    {
+      "state": "OH",
+      "company": "American Fine Sinter Co, Ltd.",
+      "notice_date": "2026-12-04",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "Closure",
+      "county": "Seneca",
+      "city": "Tiffin",
+      "address": "",
+      "industry": ""
+    },
     {
       "state": "OH",
       "company": "Morgan Truck Body, LLC",
