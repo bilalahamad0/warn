@@ -1,43 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T05:10:51.412420+00:00",
+  "updated_at": "2026-12-06T20:06:37.139320+00:00",
   "candidates": [
-    {
-      "id": "75fdb50ef844",
-      "created_at": "2026-11-06T19:08:21.968801+00:00",
-      "status": "expired",
-      "company": "childrens place",
-      "display": "The Children's Place",
-      "employees": 732,
-      "states": [
-        "NJ"
-      ],
-      "per_state": {
-        "NJ": 732
-      },
-      "sites": 1,
-      "card": {
-        "place": "Atlantic, Bergen, Camden, Essex, Gloucester, Hudson, Mercer, Middlesex, Monmouth, Morris, Ocean, Passaic, Somerset, Union, NJ",
-        "effective": "Feb 4, 2027",
-        "employees": 732
-      },
-      "arm": "size",
-      "reason": "732 >= 250",
-      "text": "The Children's Place filed a WARN notice for 732 job cuts in Atlantic, Bergen, Camden, Essex, Gloucester, Hudson, Mercer, Middlesex, Monmouth, Morris, Ocean, Passaic, Somerset, Union, NJ.\n\nEffective Feb 4, 2027.\n\n#layoffs #NewJersey",
-      "thread": [],
-      "weighted_len": 232,
-      "warnings": [],
-      "keys": [
-        "NJ:The Children's Place__2027-02-04__732"
-      ],
-      "approved_by": null,
-      "approved_at": null,
-      "rejected_reason": null,
-      "tweet_id": null,
-      "posted_at": null,
-      "attempts": 0,
-      "last_error": null
-    },
     {
       "id": "d4dc546c9d0a",
       "created_at": "2026-11-10T05:29:56.643570+00:00",

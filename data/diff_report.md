@@ -1,6 +1,6 @@
 # WARN Layoff Monitor — Diff Report
 
-**Generated:** 2026-12-06 05:10:01 UTC
+**Generated:** 2026-12-06 20:05:30 UTC
 
 ---
 ## 📊 Data Comparison (Latest vs Snapshot)
@@ -133,6 +133,7 @@ M data/changelog.jsonl
  M data/states/nd/warn_snapshot.json
  M data/states/ne/changelog.jsonl
  M data/states/ne/meta.json
+ M data/states/ne/raw_download
  M data/states/ne/warn_cumulative.json
  M data/states/ne/warn_latest.json
  M data/states/ne/warn_snapshot.json
@@ -185,6 +186,11 @@ M data/changelog.jsonl
  M data/states/sd/warn_cumulative.json
  M data/states/sd/warn_latest.json
  M data/states/sd/warn_snapshot.json
+ M data/states/tn/changelog.jsonl
+ M data/states/tn/raw_download
+ M data/states/tn/warn_cumulative.json
+ M data/states/tn/warn_latest.json
+ M data/states/tn/warn_snapshot.json
  M data/states/ut/changelog.jsonl
  M data/states/ut/meta.json
  M data/states/ut/warn_cumulative.json
@@ -192,7 +198,6 @@ M data/changelog.jsonl
  M data/states/ut/warn_snapshot.json
  M data/states/va/changelog.jsonl
  M data/states/va/meta.json
- M data/states/va/raw_download
  M data/states/va/warn_cumulative.json
  M data/states/va/warn_latest.json
  M data/states/va/warn_snapshot.json
@@ -223,16 +228,17 @@ M data/changelog.jsonl
 
 **Recent commits:**
 ```
+d64f734a9 chore: weekly AI metrics update [skip actions]
+b93014371 auto: WARN data update [skip ci]
 fbad94c26 auto: WARN data update [skip ci]
 51d48389f auto: WARN data update [skip ci]
 15cb43bd3 auto: WARN data update [skip ci]
-a0f82bca3 auto: WARN data update [skip ci]
-389784517 auto: WARN data update [skip ci]
 ```
 
 ---
 ## 📋 Recent Changelog (last 10 runs)
 
+- `2026-12-06T19:49:17.701719+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-12-06T04:54:06.291539+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-12-05T19:50:43.448601+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-12-05T05:14:44.744582+00:00` — +0 added, -0 removed, 0 employees (new)
@@ -242,4 +248,3 @@ a0f82bca3 auto: WARN data update [skip ci]
 - `2026-12-02T09:52:22.510577+00:00` — +26 added, -0 removed, 1,815 employees (new)
 - `2026-12-01T00:47:04.294942+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-11-30T05:08:15.094247+00:00` — +0 added, -0 removed, 0 employees (new)
-- `2026-11-29T19:51:33.678245+00:00` — +0 added, -0 removed, 0 employees (new)

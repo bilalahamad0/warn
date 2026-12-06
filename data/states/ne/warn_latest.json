@@ -3,7 +3,7 @@
   "total_employees": 46040,
   "date_range_start": "2009-03-09",
   "date_range_end": "2026-11-04",
-  "last_updated": "2026-12-06T05:06:17.703606+00:00",
+  "last_updated": "2026-12-06T20:01:43.090583+00:00",
   "source_url": "https://dol.nebraska.gov/ReemploymentServices/LayoffServices/LayoffsAndDownsizingWARN",
   "records": [
     {
@@ -2132,18 +2132,6 @@
     },
     {
       "state": "NE",
-      "company": "Fresh Thyme",
-      "notice_date": "2019-11-16",
-      "effective_date": null,
-      "employees": 45,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Grand Island",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
       "company": "Wilber Meat Market",
       "notice_date": "2019-11-16",
       "effective_date": null,
@@ -2163,6 +2151,18 @@
       "layoff_type": "Closure",
       "county": "",
       "city": "Omaha",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "Fresh Thyme",
+      "notice_date": "2019-11-16",
+      "effective_date": null,
+      "employees": 45,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Grand Island",
       "address": "",
       "industry": ""
     },
@@ -2300,18 +2300,6 @@
     },
     {
       "state": "NE",
-      "company": "Regis Salon",
-      "notice_date": "2019-10-22",
-      "effective_date": null,
-      "employees": 5,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Grand Island",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
       "company": "Blue Prairie Brands",
       "notice_date": "2019-10-22",
       "effective_date": null,
@@ -2319,6 +2307,18 @@
       "layoff_type": "Closure",
       "county": "",
       "city": "Gering",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "Regis Salon",
+      "notice_date": "2019-10-22",
+      "effective_date": null,
+      "employees": 5,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Grand Island",
       "address": "",
       "industry": ""
     },
@@ -2411,10 +2411,10 @@
       "company": "Kentucky Fried Chicken",
       "notice_date": "2019-09-25",
       "effective_date": null,
-      "employees": 0,
+      "employees": 17,
       "layoff_type": "Closure",
       "county": "",
-      "city": "Columbus",
+      "city": "S. Sioux City",
       "address": "",
       "industry": ""
     },
@@ -2423,10 +2423,10 @@
       "company": "Kentucky Fried Chicken",
       "notice_date": "2019-09-25",
       "effective_date": null,
-      "employees": 17,
+      "employees": 0,
       "layoff_type": "Closure",
       "county": "",
-      "city": "S. Sioux City",
+      "city": "Columbus",
       "address": "",
       "industry": ""
     },
@@ -2684,6 +2684,18 @@
     },
     {
       "state": "NE",
+      "company": "The Pipeline Clothing eXchange",
+      "notice_date": "2019-07-31",
+      "effective_date": null,
+      "employees": 1,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Beatrice",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
       "company": "Norfolk Natural Market",
       "notice_date": "2019-07-31",
       "effective_date": null,
@@ -2720,18 +2732,6 @@
     },
     {
       "state": "NE",
-      "company": "The Pipeline Clothing eXchange",
-      "notice_date": "2019-07-31",
-      "effective_date": null,
-      "employees": 1,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Beatrice",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
       "company": "Goodyear Fitness Center",
       "notice_date": "2019-07-28",
       "effective_date": null,
@@ -2756,18 +2756,6 @@
     },
     {
       "state": "NE",
-      "company": "B & B Grill and Arcade",
-      "notice_date": "2019-07-27",
-      "effective_date": null,
-      "employees": 11,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Bellevue",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
       "company": "Merle's Food & Drink",
       "notice_date": "2019-07-27",
       "effective_date": null,
@@ -2775,6 +2763,18 @@
       "layoff_type": "Closure",
       "county": "",
       "city": "Lincoln",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "B & B Grill and Arcade",
+      "notice_date": "2019-07-27",
+      "effective_date": null,
+      "employees": 11,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Bellevue",
       "address": "",
       "industry": ""
     },
@@ -2876,7 +2876,7 @@
     },
     {
       "state": "NE",
-      "company": "Shopko Hometown xxxx",
+      "company": "Shopko Corporate Office",
       "notice_date": "2019-06-23",
       "effective_date": null,
       "employees": 53,
@@ -2888,7 +2888,7 @@
     },
     {
       "state": "NE",
-      "company": "Shopko Corporate Office",
+      "company": "Shopko Hometown xxxx",
       "notice_date": "2019-06-23",
       "effective_date": null,
       "employees": 53,
@@ -2984,18 +2984,6 @@
     },
     {
       "state": "NE",
-      "company": "Shopko Hometown xxxx",
-      "notice_date": "2019-06-16",
-      "effective_date": null,
-      "employees": 25,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Wayne",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
       "company": "Shopko xxxx",
       "notice_date": "2019-06-16",
       "effective_date": null,
@@ -3003,6 +2991,18 @@
       "layoff_type": "Closure",
       "county": "",
       "city": "O.Neil",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "Shopko Hometown xxxx",
+      "notice_date": "2019-06-16",
+      "effective_date": null,
+      "employees": 25,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Wayne",
       "address": "",
       "industry": ""
     },
@@ -3047,18 +3047,6 @@
       "company": "Shopko Corporate Office",
       "notice_date": "2019-06-16",
       "effective_date": null,
-      "employees": 15,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Broken Bow",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
-      "company": "Shopko Corporate Office",
-      "notice_date": "2019-06-16",
-      "effective_date": null,
       "employees": 45,
       "layoff_type": "Closure",
       "county": "",
@@ -3087,6 +3075,18 @@
       "layoff_type": "Closure",
       "county": "",
       "city": "Grand Island",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "Shopko Corporate Office",
+      "notice_date": "2019-06-16",
+      "effective_date": null,
+      "employees": 15,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Broken Bow",
       "address": "",
       "industry": ""
     },
@@ -3224,6 +3224,18 @@
     },
     {
       "state": "NE",
+      "company": "Shopko Corporate Office",
+      "notice_date": "2019-05-12",
+      "effective_date": null,
+      "employees": 18,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Ainsworth",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
       "company": "Shopko Hometown xxxx",
       "notice_date": "2019-05-12",
       "effective_date": null,
@@ -3243,18 +3255,6 @@
       "layoff_type": "Closure",
       "county": "",
       "city": "Beatrice",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
-      "company": "Shopko Corporate Office",
-      "notice_date": "2019-05-12",
-      "effective_date": null,
-      "employees": 18,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Ainsworth",
       "address": "",
       "industry": ""
     },
@@ -3284,18 +3284,6 @@
     },
     {
       "state": "NE",
-      "company": "Norfolk Care & Rehabilitation Center",
-      "notice_date": "2019-05-11",
-      "effective_date": null,
-      "employees": 42,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Norfolk",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
       "company": "Schuyler Care & Rehabilitation Center",
       "notice_date": "2019-05-11",
       "effective_date": null,
@@ -3308,6 +3296,18 @@
     },
     {
       "state": "NE",
+      "company": "Norfolk Care & Rehabilitation Center",
+      "notice_date": "2019-05-11",
+      "effective_date": null,
+      "employees": 42,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Norfolk",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
       "company": "Shopko xxxx",
       "notice_date": "2019-05-05",
       "effective_date": null,
@@ -3315,6 +3315,18 @@
       "layoff_type": "Closure",
       "county": "",
       "city": "Gothenburg",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "Shopko Hometown xxxx",
+      "notice_date": "2019-05-05",
+      "effective_date": null,
+      "employees": 20,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Auburn",
       "address": "",
       "industry": ""
     },
@@ -3339,18 +3351,6 @@
       "layoff_type": "Closure",
       "county": "",
       "city": "Gothenburg",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
-      "company": "Shopko Hometown xxxx",
-      "notice_date": "2019-05-05",
-      "effective_date": null,
-      "employees": 20,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Auburn",
       "address": "",
       "industry": ""
     },
@@ -3428,18 +3428,6 @@
     },
     {
       "state": "NE",
-      "company": "Payless",
-      "notice_date": "2019-04-19",
-      "effective_date": null,
-      "employees": 5,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "North Platte",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
       "company": "Payless ShoeSource",
       "notice_date": "2019-04-19",
       "effective_date": null,
@@ -3447,6 +3435,18 @@
       "layoff_type": "Closure",
       "county": "",
       "city": "Lincoln",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "Payless",
+      "notice_date": "2019-04-19",
+      "effective_date": null,
+      "employees": 5,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "North Platte",
       "address": "",
       "industry": ""
     },
@@ -3584,13 +3584,13 @@
     },
     {
       "state": "NE",
-      "company": "SkateDaze",
+      "company": "Shopko Hometown xxxx",
       "notice_date": "2019-03-31",
       "effective_date": null,
-      "employees": 6,
+      "employees": 17,
       "layoff_type": "Closure",
       "county": "",
-      "city": "Omaha",
+      "city": "Albion",
       "address": "",
       "industry": ""
     },
@@ -3608,13 +3608,13 @@
     },
     {
       "state": "NE",
-      "company": "Shopko Hometown xxxx",
+      "company": "SkateDaze",
       "notice_date": "2019-03-31",
       "effective_date": null,
-      "employees": 17,
+      "employees": 6,
       "layoff_type": "Closure",
       "county": "",
-      "city": "Albion",
+      "city": "Omaha",
       "address": "",
       "industry": ""
     },
@@ -3764,6 +3764,30 @@
     },
     {
       "state": "NE",
+      "company": "Shopko Corporate Office",
+      "notice_date": "2019-03-02",
+      "effective_date": null,
+      "employees": 48,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Lincoln",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "Shopko Corporate Office",
+      "notice_date": "2019-03-02",
+      "effective_date": null,
+      "employees": 17,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Ord",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
       "company": "Shopko xxxx",
       "notice_date": "2019-03-02",
       "effective_date": null,
@@ -3783,30 +3807,6 @@
       "layoff_type": "Closure",
       "county": "",
       "city": "Ord",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
-      "company": "Shopko Corporate Office",
-      "notice_date": "2019-03-02",
-      "effective_date": null,
-      "employees": 17,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Ord",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
-      "company": "Shopko Corporate Office",
-      "notice_date": "2019-03-02",
-      "effective_date": null,
-      "employees": 48,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Lincoln",
       "address": "",
       "industry": ""
     },
@@ -3836,18 +3836,6 @@
     },
     {
       "state": "NE",
-      "company": "Sears",
-      "notice_date": "2019-02-28",
-      "effective_date": null,
-      "employees": 27,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Grand Island",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
       "company": "Corps of Discovery Welcome Center",
       "notice_date": "2019-02-28",
       "effective_date": null,
@@ -3855,6 +3843,18 @@
       "layoff_type": "Closure",
       "county": "",
       "city": "Crofton",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "Sears",
+      "notice_date": "2019-02-28",
+      "effective_date": null,
+      "employees": 27,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Grand Island",
       "address": "",
       "industry": ""
     },
@@ -3959,10 +3959,10 @@
       "company": "US Bank",
       "notice_date": "2019-01-25",
       "effective_date": null,
-      "employees": 0,
+      "employees": 1,
       "layoff_type": "Closure",
       "county": "",
-      "city": "Lincoln",
+      "city": "North Platte",
       "address": "",
       "industry": ""
     },
@@ -3971,10 +3971,10 @@
       "company": "US Bank",
       "notice_date": "2019-01-25",
       "effective_date": null,
-      "employees": 1,
+      "employees": 0,
       "layoff_type": "Closure",
       "county": "",
-      "city": "North Platte",
+      "city": "Lincoln",
       "address": "",
       "industry": ""
     },
@@ -4100,6 +4100,18 @@
     },
     {
       "state": "NE",
+      "company": "Diversified Foods & Seasoning",
+      "notice_date": "2019-01-04",
+      "effective_date": null,
+      "employees": 54,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Nebraska City",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
       "company": "Quad Graphics",
       "notice_date": "2019-01-04",
       "effective_date": null,
@@ -4119,18 +4131,6 @@
       "layoff_type": "Layoff",
       "county": "",
       "city": "Lincoln",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
-      "company": "Diversified Foods & Seasoning",
-      "notice_date": "2019-01-04",
-      "effective_date": null,
-      "employees": 54,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Nebraska City",
       "address": "",
       "industry": ""
     },
@@ -4268,18 +4268,6 @@
     },
     {
       "state": "NE",
-      "company": "CraftHouse",
-      "notice_date": "2018-12-22",
-      "effective_date": null,
-      "employees": 0,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Lincoln",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
       "company": "Shopko Corporate Office",
       "notice_date": "2018-12-22",
       "effective_date": null,
@@ -4287,6 +4275,18 @@
       "layoff_type": "Closure",
       "county": "",
       "city": "Ogallala",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "CraftHouse",
+      "notice_date": "2018-12-22",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Lincoln",
       "address": "",
       "industry": ""
     },
@@ -4592,6 +4592,18 @@
     },
     {
       "state": "NE",
+      "company": "Save Best Store",
+      "notice_date": "2018-08-31",
+      "effective_date": null,
+      "employees": 8,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Lincoln",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
       "company": "Herbergers",
       "notice_date": "2018-08-31",
       "effective_date": null,
@@ -4683,18 +4695,6 @@
       "layoff_type": "Closure",
       "county": "",
       "city": "Omaha",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
-      "company": "Save Best Store",
-      "notice_date": "2018-08-31",
-      "effective_date": null,
-      "employees": 8,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Lincoln",
       "address": "",
       "industry": ""
     },
@@ -4868,18 +4868,6 @@
     },
     {
       "state": "NE",
-      "company": "Building Healthy Futures",
-      "notice_date": "2018-06-30",
-      "effective_date": null,
-      "employees": 5,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Omaha",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
       "company": "Randolph Car Wash",
       "notice_date": "2018-06-30",
       "effective_date": null,
@@ -4899,6 +4887,18 @@
       "layoff_type": "Closure",
       "county": "",
       "city": "Crete",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "Building Healthy Futures",
+      "notice_date": "2018-06-30",
+      "effective_date": null,
+      "employees": 5,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Omaha",
       "address": "",
       "industry": ""
     },
@@ -4946,7 +4946,7 @@
       "employees": 30,
       "layoff_type": "Closure",
       "county": "",
-      "city": "Omaha",
+      "city": "Lincoln",
       "address": "",
       "industry": ""
     },
@@ -4958,7 +4958,7 @@
       "employees": 30,
       "layoff_type": "Closure",
       "county": "",
-      "city": "Lincoln",
+      "city": "Omaha",
       "address": "",
       "industry": ""
     },
@@ -5072,18 +5072,6 @@
     },
     {
       "state": "NE",
-      "company": "The Minuteman Hotel",
-      "notice_date": "2018-05-31",
-      "effective_date": null,
-      "employees": 4,
-      "layoff_type": "Layoff",
-      "county": "",
-      "city": "Lexington",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
       "company": "Roadrunner Temperature Controlled",
       "notice_date": "2018-05-31",
       "effective_date": null,
@@ -5091,6 +5079,18 @@
       "layoff_type": "Layoff",
       "county": "",
       "city": "Omaha",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "The Minuteman Hotel",
+      "notice_date": "2018-05-31",
+      "effective_date": null,
+      "employees": 4,
+      "layoff_type": "Layoff",
+      "county": "",
+      "city": "Lexington",
       "address": "",
       "industry": ""
     },
@@ -5162,18 +5162,6 @@
       "employees": 3,
       "layoff_type": "Closure",
       "county": "",
-      "city": "Hastings",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
-      "company": "Liberty Cleaners",
-      "notice_date": "2018-05-01",
-      "effective_date": null,
-      "employees": 3,
-      "layoff_type": "Closure",
-      "county": "",
       "city": "North Platte",
       "address": "",
       "industry": ""
@@ -5187,6 +5175,18 @@
       "layoff_type": "Closure",
       "county": "",
       "city": "York",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "Liberty Cleaners",
+      "notice_date": "2018-05-01",
+      "effective_date": null,
+      "employees": 3,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Hastings",
       "address": "",
       "industry": ""
     },
@@ -5288,6 +5288,18 @@
     },
     {
       "state": "NE",
+      "company": "Election Systems & Software",
+      "notice_date": "2018-04-02",
+      "effective_date": null,
+      "employees": 1,
+      "layoff_type": "Layoff",
+      "county": "",
+      "city": "Omaha",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
       "company": "Eagle Distributing",
       "notice_date": "2018-04-02",
       "effective_date": null,
@@ -5307,18 +5319,6 @@
       "layoff_type": "Layoff",
       "county": "",
       "city": "Fargo",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
-      "company": "Election Systems & Software",
-      "notice_date": "2018-04-02",
-      "effective_date": null,
-      "employees": 1,
-      "layoff_type": "Layoff",
-      "county": "",
-      "city": "Omaha",
       "address": "",
       "industry": ""
     },
@@ -5960,18 +5960,6 @@
     },
     {
       "state": "NE",
-      "company": "Union Tank Car",
-      "notice_date": "2017-12-29",
-      "effective_date": null,
-      "employees": 12,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Omaha",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
       "company": "Stagecoach Mall",
       "notice_date": "2017-12-29",
       "effective_date": null,
@@ -5979,6 +5967,18 @@
       "layoff_type": "Closure",
       "county": "",
       "city": "Fairbury",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "Union Tank Car",
+      "notice_date": "2017-12-29",
+      "effective_date": null,
+      "employees": 12,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Omaha",
       "address": "",
       "industry": ""
     },
@@ -6068,18 +6068,6 @@
     },
     {
       "state": "NE",
-      "company": "Buss Stop Petro",
-      "notice_date": "2017-12-15",
-      "effective_date": null,
-      "employees": 5,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Beatrice",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
       "company": "Foster Lumber Company",
       "notice_date": "2017-12-15",
       "effective_date": null,
@@ -6087,6 +6075,18 @@
       "layoff_type": "Closure",
       "county": "",
       "city": "Sidney",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "Buss Stop Petro",
+      "notice_date": "2017-12-15",
+      "effective_date": null,
+      "employees": 5,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Beatrice",
       "address": "",
       "industry": ""
     },
@@ -7808,18 +7808,6 @@
     },
     {
       "state": "NE",
-      "company": "D.L. Blair",
-      "notice_date": "2016-09-30",
-      "effective_date": null,
-      "employees": 14,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Blair",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
       "company": "Beacon Hills Restaurant",
       "notice_date": "2016-09-30",
       "effective_date": null,
@@ -7827,6 +7815,18 @@
       "layoff_type": "Closure",
       "county": "",
       "city": "Lincoln",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "D.L. Blair",
+      "notice_date": "2016-09-30",
+      "effective_date": null,
+      "employees": 14,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Blair",
       "address": "",
       "industry": ""
     },
@@ -8084,18 +8084,6 @@
     },
     {
       "state": "NE",
-      "company": "Goodwill's Reserve 99",
-      "notice_date": "2016-05-31",
-      "effective_date": null,
-      "employees": 0,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Omaha",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
       "company": "Liberty Social Hall",
       "notice_date": "2016-05-31",
       "effective_date": null,
@@ -8103,6 +8091,18 @@
       "layoff_type": "Closure",
       "county": "",
       "city": "Papillion",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "Goodwill's Reserve 99",
+      "notice_date": "2016-05-31",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Omaha",
       "address": "",
       "industry": ""
     },
@@ -8420,6 +8420,30 @@
     },
     {
       "state": "NE",
+      "company": "Bag'n Save/No Frills",
+      "notice_date": "2016-03-31",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Omaha",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "Bag'n Save/No Frills",
+      "notice_date": "2016-03-31",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Omaha",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
       "company": "CommScope",
       "notice_date": "2016-03-31",
       "effective_date": null,
@@ -8427,30 +8451,6 @@
       "layoff_type": "Closure",
       "county": "",
       "city": "Sidney",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
-      "company": "Bag'n Save/No Frills",
-      "notice_date": "2016-03-31",
-      "effective_date": null,
-      "employees": 0,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Omaha",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
-      "company": "Bag'n Save/No Frills",
-      "notice_date": "2016-03-31",
-      "effective_date": null,
-      "employees": 0,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Omaha",
       "address": "",
       "industry": ""
     },
@@ -8648,6 +8648,18 @@
     },
     {
       "state": "NE",
+      "company": "Piccolo Pete's",
+      "notice_date": "2016-01-31",
+      "effective_date": null,
+      "employees": 50,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Omaha",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
       "company": "Schweser's",
       "notice_date": "2016-01-31",
       "effective_date": null,
@@ -8665,18 +8677,6 @@
       "effective_date": null,
       "employees": 191,
       "layoff_type": "Layoff",
-      "county": "",
-      "city": "Omaha",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
-      "company": "Piccolo Pete's",
-      "notice_date": "2016-01-31",
-      "effective_date": null,
-      "employees": 50,
-      "layoff_type": "Closure",
       "county": "",
       "city": "Omaha",
       "address": "",
@@ -8744,6 +8744,18 @@
     },
     {
       "state": "NE",
+      "company": "Shopko xxxx",
+      "notice_date": "2016-01-01",
+      "effective_date": null,
+      "employees": 265,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Omaha",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
       "company": "Shopko Corporate Office",
       "notice_date": "2016-01-01",
       "effective_date": null,
@@ -8775,18 +8787,6 @@
       "layoff_type": "Closure",
       "county": "",
       "city": "Columbus",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
-      "company": "Shopko xxxx",
-      "notice_date": "2016-01-01",
-      "effective_date": null,
-      "employees": 265,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Omaha",
       "address": "",
       "industry": ""
     },
@@ -9008,18 +9008,6 @@
     },
     {
       "state": "NE",
-      "company": "Folders Express",
-      "notice_date": "2015-12-31",
-      "effective_date": null,
-      "employees": 57,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Omaha",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
       "company": "Lockheed Martin",
       "notice_date": "2015-12-31",
       "effective_date": null,
@@ -9027,6 +9015,18 @@
       "layoff_type": "Layoff",
       "county": "",
       "city": "Bellevue",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "Folders Express",
+      "notice_date": "2015-12-31",
+      "effective_date": null,
+      "employees": 57,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Omaha",
       "address": "",
       "industry": ""
     },
@@ -9044,18 +9044,6 @@
     },
     {
       "state": "NE",
-      "company": "Catholic Health Initiative",
-      "notice_date": "2015-12-18",
-      "effective_date": null,
-      "employees": 60,
-      "layoff_type": "Layoff",
-      "county": "",
-      "city": "Omaha",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
       "company": "Subway Pizza Express/Auntie Anne's Pretzels",
       "notice_date": "2015-12-18",
       "effective_date": null,
@@ -9063,6 +9051,18 @@
       "layoff_type": "Closure",
       "county": "",
       "city": "Lincoln",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "Catholic Health Initiative",
+      "notice_date": "2015-12-18",
+      "effective_date": null,
+      "employees": 60,
+      "layoff_type": "Layoff",
+      "county": "",
+      "city": "Omaha",
       "address": "",
       "industry": ""
     },
@@ -9080,18 +9080,6 @@
     },
     {
       "state": "NE",
-      "company": "Sears Automotive Center",
-      "notice_date": "2015-12-05",
-      "effective_date": null,
-      "employees": 4,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Grand Island",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
       "company": "Packers Sanitation Services, Inc.",
       "notice_date": "2015-12-05",
       "effective_date": null,
@@ -9099,6 +9087,18 @@
       "layoff_type": "Closure",
       "county": "",
       "city": "Columbus",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "Sears Automotive Center",
+      "notice_date": "2015-12-05",
+      "effective_date": null,
+      "employees": 4,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Grand Island",
       "address": "",
       "industry": ""
     },
@@ -9488,10 +9488,10 @@
     },
     {
       "state": "NE",
-      "company": "Telecare Corporation",
+      "company": "Staples",
       "notice_date": "2015-10-07",
       "effective_date": null,
-      "employees": 0,
+      "employees": 13,
       "layoff_type": "Closure",
       "county": "",
       "city": "Omaha",
@@ -9500,10 +9500,10 @@
     },
     {
       "state": "NE",
-      "company": "Staples",
+      "company": "Telecare Corporation",
       "notice_date": "2015-10-07",
       "effective_date": null,
-      "employees": 13,
+      "employees": 0,
       "layoff_type": "Closure",
       "county": "",
       "city": "Omaha",
@@ -9524,18 +9524,6 @@
     },
     {
       "state": "NE",
-      "company": "The Knolls Restaurant",
-      "notice_date": "2015-10-04",
-      "effective_date": null,
-      "employees": 11,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Lincoln",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
       "company": "Apogee Call Center/Savers",
       "notice_date": "2015-10-04",
       "effective_date": null,
@@ -9543,6 +9531,18 @@
       "layoff_type": "Closure",
       "county": "",
       "city": "Columbus",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "The Knolls Restaurant",
+      "notice_date": "2015-10-04",
+      "effective_date": null,
+      "employees": 11,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Lincoln",
       "address": "",
       "industry": ""
     },
@@ -9656,18 +9656,6 @@
     },
     {
       "state": "NE",
-      "company": "Potter's Wheel Ministries",
-      "notice_date": "2015-09-23",
-      "effective_date": null,
-      "employees": 1,
-      "layoff_type": "Layoff",
-      "county": "",
-      "city": "Scotts Bluff",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
       "company": "Cabela's Corporation",
       "notice_date": "2015-09-23",
       "effective_date": null,
@@ -9680,13 +9668,13 @@
     },
     {
       "state": "NE",
-      "company": "Cox's Drywall",
+      "company": "Potter's Wheel Ministries",
       "notice_date": "2015-09-23",
       "effective_date": null,
       "employees": 1,
-      "layoff_type": "Closure",
+      "layoff_type": "Layoff",
       "county": "",
-      "city": "North Platte",
+      "city": "Scotts Bluff",
       "address": "",
       "industry": ""
     },
@@ -9704,6 +9692,18 @@
     },
     {
       "state": "NE",
+      "company": "Cox's Drywall",
+      "notice_date": "2015-09-23",
+      "effective_date": null,
+      "employees": 1,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "North Platte",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
       "company": "Medicine Shoppe Pharmacy",
       "notice_date": "2015-09-18",
       "effective_date": null,
@@ -9716,18 +9716,6 @@
     },
     {
       "state": "NE",
-      "company": "Depot Bar & Grill",
-      "notice_date": "2015-09-18",
-      "effective_date": null,
-      "employees": 0,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "North Platte",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
       "company": "Allmand Brothers",
       "notice_date": "2015-09-18",
       "effective_date": null,
@@ -9735,6 +9723,18 @@
       "layoff_type": "Layoff",
       "county": "",
       "city": "Holdrege",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "Depot Bar & Grill",
+      "notice_date": "2015-09-18",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "North Platte",
       "address": "",
       "industry": ""
     },
@@ -10055,10 +10055,10 @@
       "company": "Alco Discount Store",
       "notice_date": "2015-02-28",
       "effective_date": null,
-      "employees": 15,
+      "employees": 16,
       "layoff_type": "Closure",
       "county": "",
-      "city": "Valentine",
+      "city": "Albion",
       "address": "",
       "industry": ""
     },
@@ -10067,10 +10067,10 @@
       "company": "Alco Discount Store",
       "notice_date": "2015-02-28",
       "effective_date": null,
-      "employees": 16,
+      "employees": 15,
       "layoff_type": "Closure",
       "county": "",
-      "city": "Albion",
+      "city": "Valentine",
       "address": "",
       "industry": ""
     },
@@ -10115,18 +10115,6 @@
       "company": "Alco Discount Store",
       "notice_date": "2015-02-10",
       "effective_date": null,
-      "employees": 11,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Ord",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
-      "company": "Alco Discount Store",
-      "notice_date": "2015-02-10",
-      "effective_date": null,
       "employees": 13,
       "layoff_type": "Closure",
       "county": "",
@@ -10143,6 +10131,30 @@
       "layoff_type": "Closure",
       "county": "",
       "city": "Cozad",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "Alco Discount Store",
+      "notice_date": "2015-02-10",
+      "effective_date": null,
+      "employees": 11,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Ord",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "Alco Discount Store",
+      "notice_date": "2015-01-31",
+      "effective_date": null,
+      "employees": 28,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Ainsworth",
       "address": "",
       "industry": ""
     },
@@ -10173,12 +10185,12 @@
     {
       "state": "NE",
       "company": "Alco Discount Store",
-      "notice_date": "2015-01-31",
+      "notice_date": "2015-01-30",
       "effective_date": null,
-      "employees": 28,
+      "employees": 17,
       "layoff_type": "Closure",
       "county": "",
-      "city": "Ainsworth",
+      "city": "Ogallala",
       "address": "",
       "industry": ""
     },
@@ -10191,18 +10203,6 @@
       "layoff_type": "Closure",
       "county": "",
       "city": "West Point",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
-      "company": "Alco Discount Store",
-      "notice_date": "2015-01-30",
-      "effective_date": null,
-      "employees": 17,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Ogallala",
       "address": "",
       "industry": ""
     },
@@ -10808,13 +10808,13 @@
     },
     {
       "state": "NE",
-      "company": "AMES Companies, Inc.",
+      "company": "Pacific Coast Feather Company",
       "notice_date": "2013-12-31",
       "effective_date": null,
-      "employees": 22,
+      "employees": 117,
       "layoff_type": "Closure",
       "county": "",
-      "city": "Falls City",
+      "city": "Wayne",
       "address": "",
       "industry": ""
     },
@@ -10832,13 +10832,13 @@
     },
     {
       "state": "NE",
-      "company": "Pacific Coast Feather Company",
+      "company": "AMES Companies, Inc.",
       "notice_date": "2013-12-31",
       "effective_date": null,
-      "employees": 117,
+      "employees": 22,
       "layoff_type": "Closure",
       "county": "",
-      "city": "Wayne",
+      "city": "Falls City",
       "address": "",
       "industry": ""
     },
@@ -12152,18 +12152,6 @@
     },
     {
       "state": "NE",
-      "company": "Intralot, Inc.",
-      "notice_date": "2011-08-31",
-      "effective_date": null,
-      "employees": 20,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "Lincoln",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
       "company": "Connectivity Solutions Manufacturing",
       "notice_date": "2011-08-31",
       "effective_date": null,
@@ -12171,6 +12159,18 @@
       "layoff_type": "Layoff",
       "county": "",
       "city": "Omaha",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "Intralot, Inc.",
+      "notice_date": "2011-08-31",
+      "effective_date": null,
+      "employees": 20,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Lincoln",
       "address": "",
       "industry": ""
     },
@@ -12236,18 +12236,6 @@
     },
     {
       "state": "NE",
-      "company": "Lincoln Journal Star",
-      "notice_date": "2011-06-30",
-      "effective_date": null,
-      "employees": 11,
-      "layoff_type": "Layoff",
-      "county": "",
-      "city": "Lincoln",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "NE",
       "company": "Infogroup",
       "notice_date": "2011-06-30",
       "effective_date": null,
@@ -12255,6 +12243,18 @@
       "layoff_type": "Layoff",
       "county": "",
       "city": "Omaha",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "Lincoln Journal Star",
+      "notice_date": "2011-06-30",
+      "effective_date": null,
+      "employees": 11,
+      "layoff_type": "Layoff",
+      "county": "",
+      "city": "Lincoln",
       "address": "",
       "industry": ""
     },
