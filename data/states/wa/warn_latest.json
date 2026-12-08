@@ -1,9 +1,9 @@
 {
-  "total_records": 1559,
-  "total_employees": 253178,
+  "total_records": 1560,
+  "total_employees": 253293,
   "date_range_start": "2004-01-12",
   "date_range_end": "2026-12-07",
-  "last_updated": "2026-12-08T01:25:26.714680+00:00",
+  "last_updated": "2026-12-08T23:12:12.840231+00:00",
   "source_url": "https://fortress.wa.gov/esd/file/warn/Public/SearchWARN.aspx",
   "records": [
     {
@@ -15,6 +15,18 @@
       "layoff_type": "Closure Permanent",
       "county": "",
       "city": "Sumner",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "WA",
+      "company": "Blue Star Growers, Inc.",
+      "notice_date": "2026-12-07",
+      "effective_date": "2027-02-02",
+      "employees": 148,
+      "layoff_type": "Layoff Permanent",
+      "county": "",
+      "city": "Cashmere",
       "address": "",
       "industry": ""
     },
@@ -1076,13 +1088,13 @@
     },
     {
       "state": "WA",
-      "company": "Lavish Roots, Inc.",
+      "company": "Expeditors International of Washington, Inc.",
       "notice_date": "2026-06-08",
-      "effective_date": "2026-08-09",
-      "employees": 263,
+      "effective_date": "2026-08-08",
+      "employees": 230,
       "layoff_type": "Layoff Permanent",
       "county": "",
-      "city": "Seattle, Bellevue, Redmond",
+      "city": "Various locations in Washington",
       "address": "",
       "industry": ""
     },

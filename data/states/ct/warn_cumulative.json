@@ -1,9 +1,9 @@
 {
-  "total_records": 36,
-  "total_employees": 3539,
+  "total_records": 37,
+  "total_employees": 3546,
   "date_range_start": "2025-08-25",
-  "date_range_end": "2026-12-01",
-  "last_updated": "2026-12-08T01:10:28.860874+00:00",
+  "date_range_end": "2026-12-07",
+  "last_updated": "2026-12-08T22:56:43.321775+00:00",
   "source_url": "https://dolpublicdocumentlibrary.ct.gov/CsblrCategory?prefix=%2Frapid_response%2Fwarn_documents",
   "records": [
     {
@@ -435,6 +435,18 @@
       "layoff_type": "",
       "county": "",
       "city": "Remote",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "CT",
+      "company": "IDEX Health and Science LLC",
+      "notice_date": "2026-12-07",
+      "effective_date": null,
+      "employees": 7,
+      "layoff_type": "",
+      "county": "",
+      "city": "Bristol",
       "address": "",
       "industry": ""
     }

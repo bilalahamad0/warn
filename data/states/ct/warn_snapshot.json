@@ -1,11 +1,23 @@
 {
-  "total_records": 20,
-  "total_employees": 2704,
+  "total_records": 21,
+  "total_employees": 2705,
   "date_range_start": "2026-01-07",
-  "date_range_end": "2026-11-23",
-  "last_updated": "2026-12-06T19:49:42.105305+00:00",
+  "date_range_end": "2026-12-01",
+  "last_updated": "2026-12-08T01:10:28.860351+00:00",
   "source_url": "https://dolpublicdocumentlibrary.ct.gov/CsblrCategory?prefix=%2Frapid_response%2Fwarn_documents",
   "records": [
+    {
+      "state": "CT",
+      "company": "Catalight Foundation",
+      "notice_date": "2026-12-01",
+      "effective_date": "2026-12-04",
+      "employees": 1,
+      "layoff_type": "",
+      "county": "",
+      "city": "Remote",
+      "address": "",
+      "industry": ""
+    },
     {
       "state": "CT",
       "company": "CPC Special Logistics East, LLC",

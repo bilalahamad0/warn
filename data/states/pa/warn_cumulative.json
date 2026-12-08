@@ -1,9 +1,9 @@
 {
-  "total_records": 322,
-  "total_employees": 46952,
+  "total_records": 323,
+  "total_employees": 47025,
   "date_range_start": "2023-01-09",
   "date_range_end": "2027-03-01",
-  "last_updated": "2026-12-08T01:22:27.470180+00:00",
+  "last_updated": "2026-12-08T23:08:54.435519+00:00",
   "source_url": "https://www.pa.gov/agencies/dli/programs-services/workforce-development-home/warn-requirements/warn-notices",
   "records": [
     {
@@ -3868,6 +3868,18 @@
       "county": "Washington",
       "city": "",
       "address": "43 Greaves Road, West Alexander, PA  15376",
+      "industry": ""
+    },
+    {
+      "state": "PA",
+      "company": "Almo Corporation",
+      "notice_date": null,
+      "effective_date": "2027-02-05",
+      "employees": 73,
+      "layoff_type": "Layoff",
+      "county": "Philadelphia",
+      "city": "",
+      "address": "2709 Commerce Way, Philadelphia, PA  19154",
       "industry": ""
     }
   ]

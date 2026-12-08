@@ -1,9 +1,9 @@
 {
-  "total_records": 1397,
-  "total_employees": 188166,
+  "total_records": 1398,
+  "total_employees": 188219,
   "date_range_start": "1988-11-28",
-  "date_range_end": "2026-12-01",
-  "last_updated": "2026-12-08T01:22:26.522324+00:00",
+  "date_range_end": "2026-12-08",
+  "last_updated": "2026-12-08T23:08:53.830592+00:00",
   "source_url": "https://ccwd.hecc.oregon.gov/Layoff/WARN",
   "records": [
     {
@@ -16764,6 +16764,18 @@
       "notice_date": "2026-11-30",
       "effective_date": "2027-02-01",
       "employees": 4,
+      "layoff_type": "Reduction",
+      "county": "",
+      "city": "Portland",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "OR",
+      "company": "Portland Store Support Centre",
+      "notice_date": "2026-12-08",
+      "effective_date": "2027-02-07",
+      "employees": 53,
       "layoff_type": "Reduction",
       "county": "",
       "city": "Portland",

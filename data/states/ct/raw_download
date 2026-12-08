@@ -2,6 +2,20 @@
   "blobItems": [
     {
       "blobProperties": {
+        "affected_company": "IDEX Health and Science LLC",
+        "closing_dates_": "2-5-27",
+        "layoff_dates": "1-22-27 - 2-5-27",
+        "layoff_locations__": "Bristol",
+        "number_of_impacted_workers": "7",
+        "union": "N/A",
+        "warn_document_date": "2026-12-07",
+        "warn_document_received_date": "2026-12-08"
+      },
+      "modifiedDate": "2026-12-08T17:14:17+00:00",
+      "name": "rapid_response/warn_documents/2026/IDEX Health & Science LLC (Bristol) 12-7-2026.pdf"
+    },
+    {
+      "blobProperties": {
         "affected_company": "Catalight Foundation",
         "layoff_dates": "12/4/2026",
         "layoff_locations__": "Remote",

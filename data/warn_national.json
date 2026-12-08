@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-08T01:25:31.600524+00:00",
+  "last_updated": "2026-12-08T23:12:18.392657+00:00",
   "states_live": 47,
-  "total_records": 61264,
-  "total_employees": 6547877,
+  "total_records": 61269,
+  "total_employees": 6548159,
   "states": {
     "AK": {
       "name": "Alaska",
@@ -43,8 +43,8 @@
       "name": "Connecticut",
       "agency": "Connecticut Department of Labor",
       "source_url": "https://dolpublicdocumentlibrary.ct.gov/CsblrCategory?prefix=%2Frapid_response%2Fwarn_documents",
-      "total_records": 36,
-      "total_employees": 3539
+      "total_records": 37,
+      "total_employees": 3546
     },
     "DC": {
       "name": "District of Columbia",
@@ -141,8 +141,8 @@
       "name": "Maryland",
       "agency": "Maryland Department of Labor",
       "source_url": "https://www.dllr.state.md.us/employment/warn.shtml",
-      "total_records": 1388,
-      "total_employees": 118147
+      "total_records": 1389,
+      "total_employees": 118148
     },
     "ME": {
       "name": "Maine",
@@ -246,15 +246,15 @@
       "name": "Oregon",
       "agency": "Oregon Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development",
       "source_url": "https://ccwd.hecc.oregon.gov/Layoff/WARN",
-      "total_records": 1397,
-      "total_employees": 188166
+      "total_records": 1398,
+      "total_employees": 188219
     },
     "PA": {
       "name": "Pennsylvania",
       "agency": "Pennsylvania Department of Labor & Industry",
       "source_url": "https://www.pa.gov/agencies/dli/programs-services/workforce-development-home/warn-requirements/warn-notices",
-      "total_records": 322,
-      "total_employees": 46952
+      "total_records": 323,
+      "total_employees": 47025
     },
     "RI": {
       "name": "Rhode Island",
@@ -316,8 +316,8 @@
       "name": "Washington",
       "agency": "Washington Employment Security Department",
       "source_url": "https://fortress.wa.gov/esd/file/warn/Public/SearchWARN.aspx",
-      "total_records": 1561,
-      "total_employees": 253436
+      "total_records": 1562,
+      "total_employees": 253584
     },
     "WI": {
       "name": "Wisconsin",
@@ -200536,6 +200536,18 @@
       "industry": ""
     },
     {
+      "state": "CT",
+      "company": "IDEX Health and Science LLC",
+      "notice_date": "2026-12-07",
+      "effective_date": null,
+      "employees": 7,
+      "layoff_type": "",
+      "county": "",
+      "city": "Bristol",
+      "address": "",
+      "industry": ""
+    },
+    {
       "state": "DC",
       "company": "Elior North America",
       "notice_date": "2026-02-02",
@@ -394954,6 +394966,18 @@
       "industry": "813319"
     },
     {
+      "state": "MD",
+      "company": "The Catalight Foundation",
+      "notice_date": "2026-12-01",
+      "effective_date": "2026-12-04",
+      "employees": 1,
+      "layoff_type": "Mass Layoff - No Recall",
+      "county": "Statewide",
+      "city": "",
+      "address": "2730 Shadelands Drive Walnut Creek, CA 94598",
+      "industry": "624120"
+    },
+    {
       "state": "ME",
       "company": "SMBC-Sumitomo Mitsui Banking Corporation",
       "notice_date": "2026-01-13",
@@ -568399,6 +568423,18 @@
       "industry": ""
     },
     {
+      "state": "OR",
+      "company": "Portland Store Support Centre",
+      "notice_date": "2026-12-08",
+      "effective_date": "2027-02-07",
+      "employees": 53,
+      "layoff_type": "Reduction",
+      "county": "",
+      "city": "Portland",
+      "address": "",
+      "industry": ""
+    },
+    {
       "state": "PA",
       "company": "Transform Warehouse Operations, LLC",
       "notice_date": null,
@@ -572260,6 +572296,18 @@
       "county": "Washington",
       "city": "",
       "address": "43 Greaves Road, West Alexander, PA  15376",
+      "industry": ""
+    },
+    {
+      "state": "PA",
+      "company": "Almo Corporation",
+      "notice_date": null,
+      "effective_date": "2027-02-05",
+      "employees": 73,
+      "layoff_type": "Layoff",
+      "county": "Philadelphia",
+      "city": "",
+      "address": "2709 Commerce Way, Philadelphia, PA  19154",
       "industry": ""
     },
     {
@@ -675200,6 +675248,18 @@
       "layoff_type": "Layoff Permanent",
       "county": "",
       "city": "Teleworking in State",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "WA",
+      "company": "Blue Star Growers, Inc.",
+      "notice_date": "2026-12-07",
+      "effective_date": "2027-02-02",
+      "employees": 148,
+      "layoff_type": "Layoff Permanent",
+      "county": "",
+      "city": "Cashmere",
       "address": "",
       "industry": ""
     },

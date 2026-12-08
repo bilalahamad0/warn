@@ -1,9 +1,9 @@
 {
-  "total_records": 1561,
-  "total_employees": 253436,
+  "total_records": 1562,
+  "total_employees": 253584,
   "date_range_start": "2004-01-12",
   "date_range_end": "2026-12-07",
-  "last_updated": "2026-12-08T01:25:26.727788+00:00",
+  "last_updated": "2026-12-08T23:12:12.859637+00:00",
   "source_url": "https://fortress.wa.gov/esd/file/warn/Public/SearchWARN.aspx",
   "records": [
     {
@@ -18735,6 +18735,18 @@
       "layoff_type": "Layoff Permanent",
       "county": "",
       "city": "Teleworking in State",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "WA",
+      "company": "Blue Star Growers, Inc.",
+      "notice_date": "2026-12-07",
+      "effective_date": "2027-02-02",
+      "employees": 148,
+      "layoff_type": "Layoff Permanent",
+      "county": "",
+      "city": "Cashmere",
       "address": "",
       "industry": ""
     }

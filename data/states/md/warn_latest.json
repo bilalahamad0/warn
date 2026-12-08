@@ -1,11 +1,23 @@
 {
-  "total_records": 1436,
-  "total_employees": 119268,
+  "total_records": 1437,
+  "total_employees": 119269,
   "date_range_start": "2010-01-07",
   "date_range_end": "2026-12-03",
-  "last_updated": "2026-12-08T01:18:13.877968+00:00",
+  "last_updated": "2026-12-08T23:03:53.575726+00:00",
   "source_url": "https://www.dllr.state.md.us/employment/warn.shtml",
   "records": [
+    {
+      "state": "MD",
+      "company": "The Catalight Foundation",
+      "notice_date": "2026-12-01",
+      "effective_date": "2026-12-04",
+      "employees": 1,
+      "layoff_type": "Mass Layoff - No Recall",
+      "county": "Statewide",
+      "city": "",
+      "address": "2730 Shadelands Drive Walnut Creek, CA 94598",
+      "industry": "624120"
+    },
     {
       "state": "MD",
       "company": "Enterprise Community Partners, Inc.",

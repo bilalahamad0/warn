@@ -1,9 +1,9 @@
 {
-  "total_records": 1388,
-  "total_employees": 118147,
+  "total_records": 1389,
+  "total_employees": 118148,
   "date_range_start": "2010-01-07",
   "date_range_end": "2026-12-03",
-  "last_updated": "2026-12-08T01:18:13.888727+00:00",
+  "last_updated": "2026-12-08T23:03:53.594783+00:00",
   "source_url": "https://www.dllr.state.md.us/employment/warn.shtml",
   "records": [
     {
@@ -16661,6 +16661,18 @@
       "city": "",
       "address": "20 Hollins Street, Suite 202 Baltimore, MD 21201",
       "industry": "813319"
+    },
+    {
+      "state": "MD",
+      "company": "The Catalight Foundation",
+      "notice_date": "2026-12-01",
+      "effective_date": "2026-12-04",
+      "employees": 1,
+      "layoff_type": "Mass Layoff - No Recall",
+      "county": "Statewide",
+      "city": "",
+      "address": "2730 Shadelands Drive Walnut Creek, CA 94598",
+      "industry": "624120"
     }
   ]
 }
