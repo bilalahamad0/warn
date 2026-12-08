@@ -1,9 +1,9 @@
 {
-  "total_records": 2373,
-  "total_employees": 356072,
+  "total_records": 2374,
+  "total_employees": 356279,
   "date_range_start": "2004-02-24",
   "date_range_end": "2027-04-01",
-  "last_updated": "2026-12-07T05:25:27.322443+00:00",
+  "last_updated": "2026-12-08T01:21:59.244803+00:00",
   "source_url": "https://www.nj.gov/labor/assets/PDFs/WARN/WARN_Notice_Archive.xlsx",
   "records": [
     {
@@ -28479,6 +28479,18 @@
       "layoff_type": "",
       "county": "",
       "city": "Parsippany",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NJ",
+      "company": "Communications Test Design Inc.",
+      "notice_date": null,
+      "effective_date": "2027-03-19",
+      "employees": 207,
+      "layoff_type": "",
+      "county": "",
+      "city": "Logan Twp",
       "address": "",
       "industry": ""
     }

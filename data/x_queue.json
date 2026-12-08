@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T05:30:15.364787+00:00",
+  "updated_at": "2026-12-08T01:26:34.853658+00:00",
   "candidates": [
     {
       "id": "d4dc546c9d0a",
@@ -913,7 +913,7 @@
     {
       "id": "9be2aaecfa36",
       "created_at": "2026-12-01T01:03:56.074036+00:00",
-      "status": "pending",
+      "status": "expired",
       "company": "sea pines rehabilitation hospital",
       "display": "Sea Pines Rehabilitation Hospital",
       "employees": 316,

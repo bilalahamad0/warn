@@ -1,9 +1,9 @@
 {
-  "total_records": 321,
-  "total_employees": 46857,
+  "total_records": 322,
+  "total_employees": 46952,
   "date_range_start": "2023-01-09",
   "date_range_end": "2027-03-01",
-  "last_updated": "2026-12-07T05:25:56.577787+00:00",
+  "last_updated": "2026-12-08T01:22:27.470180+00:00",
   "source_url": "https://www.pa.gov/agencies/dli/programs-services/workforce-development-home/warn-requirements/warn-notices",
   "records": [
     {
@@ -3856,6 +3856,18 @@
       "county": "Schuylkill",
       "city": "",
       "address": "1000 Tresckow Road, McAdoo, PA 18237",
+      "industry": ""
+    },
+    {
+      "state": "PA",
+      "company": "Expand Completions Services, LLC",
+      "notice_date": null,
+      "effective_date": "2026-12-01",
+      "employees": 95,
+      "layoff_type": "Closure",
+      "county": "Washington",
+      "city": "",
+      "address": "43 Greaves Road, West Alexander, PA  15376",
       "industry": ""
     }
   ]

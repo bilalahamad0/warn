@@ -1,11 +1,23 @@
 {
-  "total_records": 822,
-  "total_employees": 120646,
+  "total_records": 823,
+  "total_employees": 120647,
   "date_range_start": "2017-01-09",
-  "date_range_end": "2026-12-04",
-  "last_updated": "2026-12-07T05:25:48.040540+00:00",
+  "date_range_end": "2026-12-05",
+  "last_updated": "2026-12-08T01:22:19.897581+00:00",
   "source_url": "https://jfs.ohio.gov/job-workforce-services/job-programs-and-services/submit-a-warn-notice/current-public-notices-of-layoffs-and-closures",
   "records": [
+    {
+      "state": "OH",
+      "company": "Catalight",
+      "notice_date": "2026-12-05",
+      "effective_date": null,
+      "employees": 1,
+      "layoff_type": "Layoff",
+      "county": "Unknown",
+      "city": "Unknown",
+      "address": "",
+      "industry": ""
+    },
     {
       "state": "OH",
       "company": "American Fine Sinter Co, Ltd.",

@@ -1,9 +1,9 @@
 {
-  "total_records": 1559,
-  "total_employees": 253372,
+  "total_records": 1561,
+  "total_employees": 253436,
   "date_range_start": "2004-01-12",
-  "date_range_end": "2026-12-02",
-  "last_updated": "2026-12-07T05:29:03.285024+00:00",
+  "date_range_end": "2026-12-07",
+  "last_updated": "2026-12-08T01:25:26.727788+00:00",
   "source_url": "https://fortress.wa.gov/esd/file/warn/Public/SearchWARN.aspx",
   "records": [
     {
@@ -18711,6 +18711,30 @@
       "layoff_type": "Layoff Temporary",
       "county": "",
       "city": "Seattle",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "WA",
+      "company": "Kontoor Brands_Helly Hansen (U.S.) Inc",
+      "notice_date": "2026-12-07",
+      "effective_date": "2027-03-01",
+      "employees": 61,
+      "layoff_type": "Closure Permanent",
+      "county": "",
+      "city": "Sumner",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "WA",
+      "company": "Catalight Foundation",
+      "notice_date": "2026-12-06",
+      "effective_date": "2026-12-04",
+      "employees": 3,
+      "layoff_type": "Layoff Permanent",
+      "county": "",
+      "city": "Teleworking in State",
       "address": "",
       "industry": ""
     }

@@ -1,9 +1,9 @@
 {
-  "total_records": 4904,
-  "total_employees": 676702,
+  "total_records": 4905,
+  "total_employees": 676819,
   "date_range_start": "1987-09-01",
   "date_range_end": "2026-12-01",
-  "last_updated": "2026-12-07T05:17:35.512754+00:00",
+  "last_updated": "2026-12-08T01:13:57.624053+00:00",
   "source_url": "https://apps.illinoisworknet.com/iebs/api/public/export?search=&layoffTypes=&trade=0&dateReportedStart=Invalid%20Date&dateReportedEnd=Invalid%20Date&statuses=4&reasons=&eventCauses=&naicsCodes=1&naicIndustries=&naics=&unionsInvolved=0&geolocation=1&cities=&counties=&lwias=&includeAdditionalLwias=false&edrs=&lat=0&lng=0&distance=.5&memberType=1&users=&accessList=&bookmarked=false",
   "records": [
     {
@@ -4037,6 +4037,18 @@
       "city": "Chicago",
       "address": "8600 W Bryn Mawr Ave.",
       "industry": "Wholesale Trade"
+    },
+    {
+      "state": "IL",
+      "company": "MMIL Associates LLC",
+      "notice_date": "2026-11-27",
+      "effective_date": null,
+      "employees": 117,
+      "layoff_type": "Plant Closure",
+      "county": "Cook County",
+      "city": "Chicago",
+      "address": "198 E Delaware Pl",
+      "industry": "Accommodation and Food Services"
     },
     {
       "state": "IL",

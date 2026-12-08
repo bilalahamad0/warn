@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-07T05:29:09.292978+00:00",
+  "last_updated": "2026-12-08T01:25:31.600524+00:00",
   "states_live": 47,
-  "total_records": 61252,
-  "total_employees": 6547168,
+  "total_records": 61264,
+  "total_employees": 6547877,
   "states": {
     "AK": {
       "name": "Alaska",
@@ -36,15 +36,15 @@
       "name": "Colorado",
       "agency": "Colorado Department of Labor and Employment",
       "source_url": "https://cdle.colorado.gov/employers/layoff-separations/layoff-warn-list",
-      "total_records": 868,
-      "total_employees": 87645
+      "total_records": 871,
+      "total_employees": 87690
     },
     "CT": {
       "name": "Connecticut",
       "agency": "Connecticut Department of Labor",
       "source_url": "https://dolpublicdocumentlibrary.ct.gov/CsblrCategory?prefix=%2Frapid_response%2Fwarn_documents",
-      "total_records": 35,
-      "total_employees": 3538
+      "total_records": 36,
+      "total_employees": 3539
     },
     "DC": {
       "name": "District of Columbia",
@@ -85,8 +85,8 @@
       "name": "Iowa",
       "agency": "Iowa Workforce Development",
       "source_url": "https://workforce.iowa.gov/employers/business-resources/warn",
-      "total_records": 1035,
-      "total_employees": 31338
+      "total_records": 1036,
+      "total_employees": 31425
     },
     "ID": {
       "name": "Idaho",
@@ -99,8 +99,8 @@
       "name": "Illinois",
       "agency": "Illinois Department of Commerce and Economic Opportunity",
       "source_url": "https://apps.illinoisworknet.com/iebs/api/public/export?search=&layoffTypes=&trade=0&dateReportedStart=Invalid%20Date&dateReportedEnd=Invalid%20Date&statuses=4&reasons=&eventCauses=&naicsCodes=1&naicIndustries=&naics=&unionsInvolved=0&geolocation=1&cities=&counties=&lwias=&includeAdditionalLwias=false&edrs=&lat=0&lng=0&distance=.5&memberType=1&users=&accessList=&bookmarked=false",
-      "total_records": 4900,
-      "total_employees": 676847
+      "total_records": 4901,
+      "total_employees": 676964
     },
     "IN": {
       "name": "Indiana",
@@ -204,8 +204,8 @@
       "name": "New Jersey",
       "agency": "New Jersey Department of Labor and Workforce Development",
       "source_url": "https://www.nj.gov/labor/assets/PDFs/WARN/WARN_Notice_Archive.xlsx",
-      "total_records": 2373,
-      "total_employees": 356072
+      "total_records": 2374,
+      "total_employees": 356279
     },
     "NM": {
       "name": "New Mexico",
@@ -232,8 +232,8 @@
       "name": "Ohio",
       "agency": "Ohio Department of Job and Family Services",
       "source_url": "https://jfs.ohio.gov/job-workforce-services/job-programs-and-services/submit-a-warn-notice/current-public-notices-of-layoffs-and-closures",
-      "total_records": 1278,
-      "total_employees": 173698
+      "total_records": 1279,
+      "total_employees": 173699
     },
     "OK": {
       "name": "Oklahoma",
@@ -253,8 +253,8 @@
       "name": "Pennsylvania",
       "agency": "Pennsylvania Department of Labor & Industry",
       "source_url": "https://www.pa.gov/agencies/dli/programs-services/workforce-development-home/warn-requirements/warn-notices",
-      "total_records": 321,
-      "total_employees": 46857
+      "total_records": 322,
+      "total_employees": 46952
     },
     "RI": {
       "name": "Rhode Island",
@@ -281,8 +281,8 @@
       "name": "Tennessee",
       "agency": "Tennessee Department of Labor and Workforce Development",
       "source_url": "https://www.tn.gov/workforce/general-resources/major-publications0/major-publications-redirect/reports.html",
-      "total_records": 1069,
-      "total_employees": 121983
+      "total_records": 1070,
+      "total_employees": 122075
     },
     "TX": {
       "name": "Texas",
@@ -316,8 +316,8 @@
       "name": "Washington",
       "agency": "Washington Employment Security Department",
       "source_url": "https://fortress.wa.gov/esd/file/warn/Public/SearchWARN.aspx",
-      "total_records": 1559,
-      "total_employees": 253372
+      "total_records": 1561,
+      "total_employees": 253436
     },
     "WI": {
       "name": "Wisconsin",
@@ -200068,6 +200068,42 @@
       "industry": "56,2910: Remediation Services"
     },
     {
+      "state": "CO",
+      "company": "Amentum",
+      "notice_date": "2026-12-01",
+      "effective_date": "2027-01-01",
+      "employees": 41,
+      "layoff_type": "Permanent Facility closure/Completion of Contractual Milestone",
+      "county": "Rural Alliance (Pueblo)",
+      "city": "",
+      "address": "",
+      "industry": "56,2910: Remediation Services"
+    },
+    {
+      "state": "CO",
+      "company": "Catalight",
+      "notice_date": "2026-12-01",
+      "effective_date": "2026-12-04",
+      "employees": 3,
+      "layoff_type": "Permanent mass layoff",
+      "county": "Remote Employees",
+      "city": "",
+      "address": "",
+      "industry": "62,120: Services for Elderly & People with Disabilities"
+    },
+    {
+      "state": "CO",
+      "company": "Battelle",
+      "notice_date": "2026-12-03",
+      "effective_date": "2027-02-01",
+      "employees": 1,
+      "layoff_type": "Permanent Facility closure/Completion of Contractual Milestone",
+      "county": "Rural Alliance (Pueblo)",
+      "city": "",
+      "address": "",
+      "industry": "56,2910: Remediation Services"
+    },
+    {
       "state": "CT",
       "company": "Conduent Commercial Solutions, LLC",
       "notice_date": "2026-06-26",
@@ -200484,6 +200520,18 @@
       "layoff_type": "",
       "county": "",
       "city": "Windsor",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "CT",
+      "company": "Catalight Foundation",
+      "notice_date": "2026-12-01",
+      "effective_date": "2026-12-04",
+      "employees": 1,
+      "layoff_type": "",
+      "county": "",
+      "city": "Remote",
       "address": "",
       "industry": ""
     },
@@ -271896,7 +271944,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Linn",
       "city": "Cedar Rapids",
-      "address": "",
+      "address": "4444 1st Ave NE, Ste. 600",
       "industry": "Information"
     },
     {
@@ -271908,7 +271956,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Polk",
       "city": "Johnston",
-      "address": "",
+      "address": "5404 NW 96th St",
       "industry": "Information"
     },
     {
@@ -271920,7 +271968,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Polk",
       "city": "Altoona",
-      "address": "",
+      "address": "3418 8th St SW, Ste 6",
       "industry": "Information"
     },
     {
@@ -271932,7 +271980,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Story",
       "city": "Ames",
-      "address": "",
+      "address": "400 S. Duff Ave. Ste 102",
       "industry": "Information"
     },
     {
@@ -271944,7 +271992,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Polk",
       "city": "Ankeny",
-      "address": "",
+      "address": "1805 SE Delaware Ave., Ste. 1600",
       "industry": "Information"
     },
     {
@@ -271956,7 +272004,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Pottawattamie",
       "city": "Council Bluffs",
-      "address": "",
+      "address": "3203 Manawa Centre Drive",
       "industry": "Information"
     },
     {
@@ -271968,7 +272016,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Union",
       "city": "Creston",
-      "address": "",
+      "address": "804 Laurel Street",
       "industry": "Information"
     },
     {
@@ -271980,7 +272028,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Polk",
       "city": "Des Moines",
-      "address": "",
+      "address": "3801 Merle Hay Road",
       "industry": "Information"
     },
     {
@@ -271992,7 +272040,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Webster",
       "city": "Fort Dodge",
-      "address": "",
+      "address": "2925 5th Ave South SteA",
       "industry": "Information"
     },
     {
@@ -272004,7 +272052,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Warren",
       "city": "Indianola",
-      "address": "",
+      "address": "1011 North Jefferson Ste 600",
       "industry": "Information"
     },
     {
@@ -272016,7 +272064,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Cerro Gordo",
       "city": "Mason City",
-      "address": "",
+      "address": "402 Indianhead Drive, #3",
       "industry": "Information"
     },
     {
@@ -272028,7 +272076,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Woodbury",
       "city": "Sioux City",
-      "address": "",
+      "address": "5832 Sunnybrook Drive",
       "industry": "Information"
     },
     {
@@ -272040,7 +272088,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Polk",
       "city": "West Des Moines",
-      "address": "",
+      "address": "6305 Mills Civic Pkwy., Ste. 3105",
       "industry": "Information"
     },
     {
@@ -272052,7 +272100,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Black Hawk",
       "city": "Cedar Falls",
-      "address": "",
+      "address": "6205 University Ave",
       "industry": "Information"
     },
     {
@@ -272064,7 +272112,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Clinton",
       "city": "Clinton",
-      "address": "",
+      "address": "1814 Lincoln Way",
       "industry": "Information"
     },
     {
@@ -272076,7 +272124,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Johnson",
       "city": "Coralville",
-      "address": "",
+      "address": "905 25th Ave",
       "industry": "Information"
     },
     {
@@ -272088,7 +272136,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Scott",
       "city": "Davenport",
-      "address": "",
+      "address": "2910 East 53rd St.",
       "industry": "Information"
     },
     {
@@ -272100,7 +272148,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Winneshiek",
       "city": "Decorah",
-      "address": "",
+      "address": "801 Short St.",
       "industry": "Information"
     },
     {
@@ -272112,7 +272160,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Dubuque",
       "city": "Dubuque",
-      "address": "",
+      "address": "806 Wacker Dr. Ste 112",
       "industry": "Information"
     },
     {
@@ -272124,7 +272172,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Johnson",
       "city": "Iowa City",
-      "address": "",
+      "address": "1705 Boyrum St",
       "industry": "Information"
     },
     {
@@ -272136,7 +272184,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Lee",
       "city": "Keokuk",
-      "address": "",
+      "address": "3360 Main Street",
       "industry": "Information"
     },
     {
@@ -272148,7 +272196,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Marion",
       "city": "Knoxville",
-      "address": "",
+      "address": "1008 W Bell Ave Suite 101",
       "industry": "Information"
     },
     {
@@ -272160,7 +272208,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Delaware",
       "city": "Manchester",
-      "address": "",
+      "address": "1206 West Main St.",
       "industry": "Information"
     },
     {
@@ -272172,7 +272220,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Marshall",
       "city": "Marshalltown",
-      "address": "",
+      "address": "901 S. Center St., Ste 1",
       "industry": "Information"
     },
     {
@@ -272184,7 +272232,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Muscatine",
       "city": "Muscatine",
-      "address": "",
+      "address": "3414 North Port Dr., Ste. 3",
       "industry": "Information"
     },
     {
@@ -272196,7 +272244,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Wapello",
       "city": "Ottumwa",
-      "address": "",
+      "address": "1145 N. Quincy Ave.",
       "industry": "Information"
     },
     {
@@ -272208,7 +272256,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Black Hawk",
       "city": "Waterloo",
-      "address": "",
+      "address": "2775 Crossroads Blvd, Suite D",
       "industry": "Information"
     },
     {
@@ -272220,7 +272268,7 @@
       "layoff_type": "Amendment - Change in Date",
       "county": "Des Moines",
       "city": "West Burlington",
-      "address": "",
+      "address": "116 W. Agency Rd., Ste. 1",
       "industry": "Information"
     },
     {
@@ -272265,10 +272313,10 @@
       "notice_date": "2025-11-06",
       "effective_date": "2026-02-20",
       "employees": 0,
-      "layoff_type": "Amendment - Change in Date",
+      "layoff_type": "Amendment - Change in date",
       "county": "Floyd",
       "city": "Charles City",
-      "address": "",
+      "address": "1100 11th St",
       "industry": "Manufacturing"
     },
     {
@@ -277233,7 +277281,7 @@
       "notice_date": "2026-11-30",
       "effective_date": "2026-12-31",
       "employees": 3,
-      "layoff_type": "",
+      "layoff_type": "Mass Layoff",
       "county": "Polk",
       "city": "Johnston",
       "address": "",
@@ -283412,12 +283460,24 @@
       "company": "Ideal Energy, LLC",
       "notice_date": "2026-12-02",
       "effective_date": "2026-12-03",
-      "employees": 0,
+      "employees": 34,
       "layoff_type": "Mass Layoff",
       "county": "Jefferson",
       "city": "Fairfield",
       "address": "",
       "industry": "Utilities"
+    },
+    {
+      "state": "IA",
+      "company": "Andrson Regional Manufacturing, Inc",
+      "notice_date": "2026-12-03",
+      "effective_date": "2027-01-30",
+      "employees": 53,
+      "layoff_type": "Mass Layoff",
+      "county": "Dubuque",
+      "city": "Dubuque",
+      "address": "",
+      "industry": "Manufacturing"
     },
     {
       "state": "ID",
@@ -344618,6 +344678,18 @@
       "city": "Breese",
       "address": "1101 N 4th St",
       "industry": "Manufacturing"
+    },
+    {
+      "state": "IL",
+      "company": "MMIL Associates LLC",
+      "notice_date": "2026-11-27",
+      "effective_date": null,
+      "employees": 117,
+      "layoff_type": "Plant Closure",
+      "county": "Cook County",
+      "city": "Chicago",
+      "address": "198 E Delaware Pl",
+      "industry": "Accommodation and Food Services"
     },
     {
       "state": "IN",
@@ -460327,6 +460399,18 @@
       "industry": ""
     },
     {
+      "state": "NJ",
+      "company": "Communications Test Design Inc.",
+      "notice_date": null,
+      "effective_date": "2027-03-19",
+      "employees": 207,
+      "layoff_type": "",
+      "county": "",
+      "city": "Logan Twp",
+      "address": "",
+      "industry": ""
+    },
+    {
       "state": "NM",
       "company": "Atkore HDPE, LLC",
       "notice_date": "2026-04-27",
@@ -545888,6 +545972,18 @@
     },
     {
       "state": "OH",
+      "company": "Catalight",
+      "notice_date": "2026-12-05",
+      "effective_date": null,
+      "employees": 1,
+      "layoff_type": "Layoff",
+      "county": "Unknown",
+      "city": "Unknown",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "OH",
       "company": "Marc Glassman, Inc.",
       "notice_date": "2023-01-03",
       "effective_date": "2023-03-06",
@@ -572155,6 +572251,18 @@
       "industry": ""
     },
     {
+      "state": "PA",
+      "company": "Expand Completions Services, LLC",
+      "notice_date": null,
+      "effective_date": "2026-12-01",
+      "employees": 95,
+      "layoff_type": "Closure",
+      "county": "Washington",
+      "city": "",
+      "address": "43 Greaves Road, West Alexander, PA  15376",
+      "industry": ""
+    },
+    {
       "state": "RI",
       "company": "Conduent",
       "notice_date": "2026-06-26",
@@ -592888,6 +592996,18 @@
       "employees": 177,
       "layoff_type": "",
       "county": "Monroe",
+      "city": "",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "TN",
+      "company": "Franke Foodservice System, Inc.",
+      "notice_date": "2026-12-07",
+      "effective_date": "2027-02-03",
+      "employees": 92,
+      "layoff_type": "",
+      "county": "Lincoln",
       "city": "",
       "address": "",
       "industry": ""
@@ -655875,7 +655995,7 @@
       "state": "VA",
       "company": "Haynes Furniture Company Inc.",
       "notice_date": "2026-10-30",
-      "effective_date": "2026-12-07",
+      "effective_date": "2026-12-08",
       "employees": 83,
       "layoff_type": "Closure",
       "county": "",
@@ -675056,6 +675176,30 @@
       "layoff_type": "Layoff Temporary",
       "county": "",
       "city": "Seattle",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "WA",
+      "company": "Kontoor Brands_Helly Hansen (U.S.) Inc",
+      "notice_date": "2026-12-07",
+      "effective_date": "2027-03-01",
+      "employees": 61,
+      "layoff_type": "Closure Permanent",
+      "county": "",
+      "city": "Sumner",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "WA",
+      "company": "Catalight Foundation",
+      "notice_date": "2026-12-06",
+      "effective_date": "2026-12-04",
+      "employees": 3,
+      "layoff_type": "Layoff Permanent",
+      "county": "",
+      "city": "Teleworking in State",
       "address": "",
       "industry": ""
     },

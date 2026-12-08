@@ -1,9 +1,9 @@
 {
-  "total_records": 35,
-  "total_employees": 3538,
+  "total_records": 36,
+  "total_employees": 3539,
   "date_range_start": "2025-08-25",
-  "date_range_end": "2026-11-23",
-  "last_updated": "2026-12-06T19:49:42.106238+00:00",
+  "date_range_end": "2026-12-01",
+  "last_updated": "2026-12-08T01:10:28.860874+00:00",
   "source_url": "https://dolpublicdocumentlibrary.ct.gov/CsblrCategory?prefix=%2Frapid_response%2Fwarn_documents",
   "records": [
     {
@@ -423,6 +423,18 @@
       "layoff_type": "",
       "county": "",
       "city": "Windsor",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "CT",
+      "company": "Catalight Foundation",
+      "notice_date": "2026-12-01",
+      "effective_date": "2026-12-04",
+      "employees": 1,
+      "layoff_type": "",
+      "county": "",
+      "city": "Remote",
       "address": "",
       "industry": ""
     }

@@ -1,9 +1,9 @@
 {
-  "total_records": 868,
-  "total_employees": 87645,
+  "total_records": 871,
+  "total_employees": 87690,
   "date_range_start": "2015-01-02",
-  "date_range_end": "2026-11-19",
-  "last_updated": "2026-12-07T05:14:05.839852+00:00",
+  "date_range_end": "2026-12-03",
+  "last_updated": "2026-12-08T01:10:26.044918+00:00",
   "source_url": "https://cdle.colorado.gov/employers/layoff-separations/layoff-warn-list",
   "records": [
     {
@@ -10416,6 +10416,42 @@
       "notice_date": "2026-11-19",
       "effective_date": "2027-01-01",
       "employees": 41,
+      "layoff_type": "Permanent Facility closure/Completion of Contractual Milestone",
+      "county": "Rural Alliance (Pueblo)",
+      "city": "",
+      "address": "",
+      "industry": "56,2910: Remediation Services"
+    },
+    {
+      "state": "CO",
+      "company": "Amentum",
+      "notice_date": "2026-12-01",
+      "effective_date": "2027-01-01",
+      "employees": 41,
+      "layoff_type": "Permanent Facility closure/Completion of Contractual Milestone",
+      "county": "Rural Alliance (Pueblo)",
+      "city": "",
+      "address": "",
+      "industry": "56,2910: Remediation Services"
+    },
+    {
+      "state": "CO",
+      "company": "Catalight",
+      "notice_date": "2026-12-01",
+      "effective_date": "2026-12-04",
+      "employees": 3,
+      "layoff_type": "Permanent mass layoff",
+      "county": "Remote Employees",
+      "city": "",
+      "address": "",
+      "industry": "62,120: Services for Elderly & People with Disabilities"
+    },
+    {
+      "state": "CO",
+      "company": "Battelle",
+      "notice_date": "2026-12-03",
+      "effective_date": "2027-02-01",
+      "employees": 1,
       "layoff_type": "Permanent Facility closure/Completion of Contractual Milestone",
       "county": "Rural Alliance (Pueblo)",
       "city": "",

@@ -1,11 +1,23 @@
 {
-  "total_records": 104,
-  "total_employees": 15761,
+  "total_records": 105,
+  "total_employees": 15853,
   "date_range_start": "2025-01-21",
-  "date_range_end": "2026-12-01",
-  "last_updated": "2026-12-07T05:26:10.941478+00:00",
+  "date_range_end": "2026-12-07",
+  "last_updated": "2026-12-08T01:22:38.973675+00:00",
   "source_url": "https://www.tn.gov/workforce/general-resources/major-publications0/major-publications-redirect/reports.html",
   "records": [
+    {
+      "state": "TN",
+      "company": "Franke Foodservice System, Inc.",
+      "notice_date": "2026-12-07",
+      "effective_date": "2027-02-03",
+      "employees": 92,
+      "layoff_type": "",
+      "county": "Lincoln",
+      "city": "",
+      "address": "",
+      "industry": ""
+    },
     {
       "state": "TN",
       "company": "Genera Energy INC",
