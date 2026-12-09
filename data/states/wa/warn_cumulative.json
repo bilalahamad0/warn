@@ -1,9 +1,9 @@
 {
-  "total_records": 1562,
-  "total_employees": 253584,
+  "total_records": 1563,
+  "total_employees": 253674,
   "date_range_start": "2004-01-12",
-  "date_range_end": "2026-12-07",
-  "last_updated": "2026-12-08T23:12:12.859637+00:00",
+  "date_range_end": "2026-12-08",
+  "last_updated": "2026-12-09T08:50:41.722064+00:00",
   "source_url": "https://fortress.wa.gov/esd/file/warn/Public/SearchWARN.aspx",
   "records": [
     {
@@ -18747,6 +18747,18 @@
       "layoff_type": "Layoff Permanent",
       "county": "",
       "city": "Cashmere",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "WA",
+      "company": "Silgan Unicep Packaging LLC",
+      "notice_date": "2026-12-08",
+      "effective_date": "2027-02-06",
+      "employees": 90,
+      "layoff_type": "Closure Permanent",
+      "county": "",
+      "city": "Spokane",
       "address": "",
       "industry": ""
     }

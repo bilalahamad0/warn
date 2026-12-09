@@ -1,11 +1,23 @@
 {
-  "total_records": 21,
-  "total_employees": 2705,
+  "total_records": 22,
+  "total_employees": 2712,
   "date_range_start": "2026-01-07",
-  "date_range_end": "2026-12-01",
-  "last_updated": "2026-12-08T01:10:28.860351+00:00",
+  "date_range_end": "2026-12-07",
+  "last_updated": "2026-12-08T22:56:43.320802+00:00",
   "source_url": "https://dolpublicdocumentlibrary.ct.gov/CsblrCategory?prefix=%2Frapid_response%2Fwarn_documents",
   "records": [
+    {
+      "state": "CT",
+      "company": "IDEX Health and Science LLC",
+      "notice_date": "2026-12-07",
+      "effective_date": null,
+      "employees": 7,
+      "layoff_type": "",
+      "county": "",
+      "city": "Bristol",
+      "address": "",
+      "industry": ""
+    },
     {
       "state": "CT",
       "company": "Catalight Foundation",

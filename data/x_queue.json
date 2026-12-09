@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T23:13:25.802670+00:00",
+  "updated_at": "2026-12-09T08:51:55.600663+00:00",
   "candidates": [
     {
       "id": "d4dc546c9d0a",
@@ -1742,6 +1742,42 @@
       "warnings": [],
       "keys": [
         "MD:Enterprise Community Partners, Inc.__2027-02-01__292"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "38c57cb4ff4f",
+      "created_at": "2026-12-09T08:51:55.600636+00:00",
+      "status": "pending",
+      "company": "Silgan",
+      "display": "Silgan",
+      "employees": 90,
+      "states": [
+        "WA"
+      ],
+      "per_state": {
+        "WA": 90
+      },
+      "sites": 1,
+      "card": {
+        "place": "Spokane, WA",
+        "effective": "Feb 6, 2027",
+        "employees": 90
+      },
+      "arm": "brand",
+      "reason": "known brand, 90 >= 50",
+      "text": "Silgan filed a WARN notice for 90 job cuts in Spokane, WA.\n\nEffective Feb 6, 2027.\n\n#layoffs #Washington",
+      "thread": [],
+      "weighted_len": 104,
+      "warnings": [],
+      "keys": [
+        "WA:Silgan Unicep Packaging LLC__2027-02-06__90"
       ],
       "approved_by": null,
       "approved_at": null,

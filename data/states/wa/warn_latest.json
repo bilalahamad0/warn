@@ -1,11 +1,23 @@
 {
-  "total_records": 1560,
-  "total_employees": 253293,
+  "total_records": 1561,
+  "total_employees": 253416,
   "date_range_start": "2004-01-12",
-  "date_range_end": "2026-12-07",
-  "last_updated": "2026-12-08T23:12:12.840231+00:00",
+  "date_range_end": "2026-12-08",
+  "last_updated": "2026-12-09T08:50:41.704052+00:00",
   "source_url": "https://fortress.wa.gov/esd/file/warn/Public/SearchWARN.aspx",
   "records": [
+    {
+      "state": "WA",
+      "company": "Silgan Unicep Packaging LLC",
+      "notice_date": "2026-12-08",
+      "effective_date": "2027-02-06",
+      "employees": 90,
+      "layoff_type": "Closure Permanent",
+      "county": "",
+      "city": "Spokane",
+      "address": "",
+      "industry": ""
+    },
     {
       "state": "WA",
       "company": "Kontoor Brands_Helly Hansen (U.S.) Inc",
@@ -1076,13 +1088,13 @@
     },
     {
       "state": "WA",
-      "company": "Expeditors International of Washington, Inc.",
+      "company": "Lavish Roots, Inc.",
       "notice_date": "2026-06-08",
-      "effective_date": "2026-08-08",
-      "employees": 230,
+      "effective_date": "2026-08-09",
+      "employees": 263,
       "layoff_type": "Layoff Permanent",
       "county": "",
-      "city": "Various locations in Washington",
+      "city": "Seattle, Bellevue, Redmond",
       "address": "",
       "industry": ""
     },

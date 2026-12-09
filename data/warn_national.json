@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-08T23:12:18.392657+00:00",
+  "last_updated": "2026-12-09T08:50:47.692058+00:00",
   "states_live": 47,
-  "total_records": 61269,
-  "total_employees": 6548159,
+  "total_records": 61270,
+  "total_employees": 6548249,
   "states": {
     "AK": {
       "name": "Alaska",
@@ -316,8 +316,8 @@
       "name": "Washington",
       "agency": "Washington Employment Security Department",
       "source_url": "https://fortress.wa.gov/esd/file/warn/Public/SearchWARN.aspx",
-      "total_records": 1562,
-      "total_employees": 253584
+      "total_records": 1563,
+      "total_employees": 253674
     },
     "WI": {
       "name": "Wisconsin",
@@ -656043,7 +656043,7 @@
       "state": "VA",
       "company": "Haynes Furniture Company Inc.",
       "notice_date": "2026-10-30",
-      "effective_date": "2026-12-08",
+      "effective_date": "2026-12-09",
       "employees": 83,
       "layoff_type": "Closure",
       "county": "",
@@ -675260,6 +675260,18 @@
       "layoff_type": "Layoff Permanent",
       "county": "",
       "city": "Cashmere",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "WA",
+      "company": "Silgan Unicep Packaging LLC",
+      "notice_date": "2026-12-08",
+      "effective_date": "2027-02-06",
+      "employees": 90,
+      "layoff_type": "Closure Permanent",
+      "county": "",
+      "city": "Spokane",
       "address": "",
       "industry": ""
     },
