@@ -3,7 +3,7 @@
   "total_employees": 133505,
   "date_range_start": "2010-07-29",
   "date_range_end": "2026-12-02",
-  "last_updated": "2026-12-09T08:47:51.315817+00:00",
+  "last_updated": "2026-12-10T02:23:28.950450+00:00",
   "source_url": "https://virginiaworks.gov/im-an-employer/retain-and-grow/warn-notices/",
   "records": [
     {
@@ -13738,7 +13738,7 @@
       "state": "VA",
       "company": "Haynes Furniture Company Inc.",
       "notice_date": "2026-10-30",
-      "effective_date": "2026-12-09",
+      "effective_date": "2026-12-10",
       "employees": 83,
       "layoff_type": "Closure",
       "county": "",

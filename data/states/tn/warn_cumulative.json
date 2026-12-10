@@ -1,9 +1,9 @@
 {
-  "total_records": 1070,
-  "total_employees": 122075,
+  "total_records": 1072,
+  "total_employees": 122429,
   "date_range_start": "2012-01-05",
-  "date_range_end": "2026-12-07",
-  "last_updated": "2026-12-08T01:22:38.977471+00:00",
+  "date_range_end": "2026-12-08",
+  "last_updated": "2026-12-10T02:23:24.893770+00:00",
   "source_url": "https://www.tn.gov/workforce/general-resources/major-publications0/major-publications-redirect/reports.html",
   "records": [
     {
@@ -10912,6 +10912,30 @@
       "employees": 92,
       "layoff_type": "",
       "county": "Lincoln",
+      "city": "",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "TN",
+      "company": "Genera Energy Inc. and Vonore Fiber Products LLC",
+      "notice_date": "2026-12-08",
+      "effective_date": "2026-12-08",
+      "employees": 177,
+      "layoff_type": "",
+      "county": "Monroe",
+      "city": "",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "TN",
+      "company": "Genera Energy Inc.",
+      "notice_date": "2026-12-01",
+      "effective_date": null,
+      "employees": 177,
+      "layoff_type": "",
+      "county": "Monroe",
       "city": "",
       "address": "",
       "industry": ""

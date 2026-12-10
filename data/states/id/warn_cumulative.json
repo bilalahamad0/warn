@@ -1,9 +1,9 @@
 {
-  "total_records": 200,
-  "total_employees": 21919,
+  "total_records": 201,
+  "total_employees": 21950,
   "date_range_start": "2009-01-09",
-  "date_range_end": "2026-09-17",
-  "last_updated": "2026-12-09T08:39:17.777836+00:00",
+  "date_range_end": "2026-12-08",
+  "last_updated": "2026-12-10T02:11:56.309249+00:00",
   "source_url": "https://www.labor.idaho.gov/businesss/layoff-assistance/",
   "records": [
     {
@@ -2404,6 +2404,18 @@
       "county": "",
       "city": "Pocatello",
       "address": "221 Phil Meador Ave",
+      "industry": ""
+    },
+    {
+      "state": "ID",
+      "company": "Silgan Unicep Packaging LLC",
+      "notice_date": "2026-12-08",
+      "effective_date": "2027-02-06",
+      "employees": 31,
+      "layoff_type": "",
+      "county": "",
+      "city": "Sandpoint",
+      "address": "1702 Industrial Drive",
       "industry": ""
     }
   ]

@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-09T08:50:47.692058+00:00",
+  "last_updated": "2026-12-10T02:26:20.581093+00:00",
   "states_live": 47,
-  "total_records": 61270,
-  "total_employees": 6548249,
+  "total_records": 61275,
+  "total_employees": 6546617,
   "states": {
     "AK": {
       "name": "Alaska",
@@ -23,7 +23,7 @@
       "agency": "Arizona Department of Economic Security",
       "source_url": "https://www.azjobconnection.gov/search/warn_lookups",
       "total_records": 495,
-      "total_employees": 72440
+      "total_employees": 70341
     },
     "CA": {
       "name": "California",
@@ -92,15 +92,15 @@
       "name": "Idaho",
       "agency": "Idaho Department of Labor",
       "source_url": "https://www.labor.idaho.gov/businesss/layoff-assistance/",
-      "total_records": 200,
-      "total_employees": 21919
+      "total_records": 201,
+      "total_employees": 21950
     },
     "IL": {
       "name": "Illinois",
       "agency": "Illinois Department of Commerce and Economic Opportunity",
       "source_url": "https://apps.illinoisworknet.com/iebs/api/public/export?search=&layoffTypes=&trade=0&dateReportedStart=Invalid%20Date&dateReportedEnd=Invalid%20Date&statuses=4&reasons=&eventCauses=&naicsCodes=1&naicIndustries=&naics=&unionsInvolved=0&geolocation=1&cities=&counties=&lwias=&includeAdditionalLwias=false&edrs=&lat=0&lng=0&distance=.5&memberType=1&users=&accessList=&bookmarked=false",
-      "total_records": 4901,
-      "total_employees": 676964
+      "total_records": 4902,
+      "total_employees": 676996
     },
     "IN": {
       "name": "Indiana",
@@ -204,8 +204,8 @@
       "name": "New Jersey",
       "agency": "New Jersey Department of Labor and Workforce Development",
       "source_url": "https://www.nj.gov/labor/assets/PDFs/WARN/WARN_Notice_Archive.xlsx",
-      "total_records": 2374,
-      "total_employees": 356279
+      "total_records": 2375,
+      "total_employees": 356329
     },
     "NM": {
       "name": "New Mexico",
@@ -281,8 +281,8 @@
       "name": "Tennessee",
       "agency": "Tennessee Department of Labor and Workforce Development",
       "source_url": "https://www.tn.gov/workforce/general-resources/major-publications0/major-publications-redirect/reports.html",
-      "total_records": 1070,
-      "total_employees": 122075
+      "total_records": 1072,
+      "total_employees": 122429
     },
     "TX": {
       "name": "Texas",
@@ -18685,18 +18685,6 @@
     },
     {
       "state": "AZ",
-      "company": "Denny's (Beshay Enterprises)",
-      "notice_date": "2020-03-23",
-      "effective_date": null,
-      "employees": 63,
-      "layoff_type": "WARN",
-      "county": "",
-      "city": "Casa Grande",
-      "address": "1851 E Florence Blvd; Casa Grande, Arizona 85122",
-      "industry": ""
-    },
-    {
-      "state": "AZ",
       "company": "Passport Health",
       "notice_date": "2020-03-23",
       "effective_date": null,
@@ -18721,162 +18709,6 @@
     },
     {
       "state": "AZ",
-      "company": "Four Seasons Resort",
-      "notice_date": "2020-03-20",
-      "effective_date": null,
-      "employees": 422,
-      "layoff_type": "WARN",
-      "county": "",
-      "city": "Scottsdale",
-      "address": "10600 E. Crescent Moon Dr; Scottsdale, Arizona 85262",
-      "industry": ""
-    },
-    {
-      "state": "AZ",
-      "company": "Ares Collective Restaurants",
-      "notice_date": "2020-03-23",
-      "effective_date": null,
-      "employees": 180,
-      "layoff_type": "WARN",
-      "county": "",
-      "city": "Tucson",
-      "address": "Multiple; Tucson, Arizona 85715",
-      "industry": ""
-    },
-    {
-      "state": "AZ",
-      "company": "KDC Construction",
-      "notice_date": "2020-03-20",
-      "effective_date": null,
-      "employees": 20,
-      "layoff_type": "WARN",
-      "county": "",
-      "city": "Tempe",
-      "address": "1205 South Park Lane Suite 4,5, and 6; Tempe, Arizona 85281",
-      "industry": ""
-    },
-    {
-      "state": "AZ",
-      "company": "Punch Bowl social",
-      "notice_date": "2020-03-18",
-      "effective_date": null,
-      "employees": 123,
-      "layoff_type": "WARN",
-      "county": "",
-      "city": "Phoenix",
-      "address": "903 M. 2nd Street; Phoenix, Arizona 85004",
-      "industry": ""
-    },
-    {
-      "state": "AZ",
-      "company": "Pima Valve",
-      "notice_date": "2020-03-18",
-      "effective_date": null,
-      "employees": 40,
-      "layoff_type": "WARN",
-      "county": "",
-      "city": "Chandler",
-      "address": "6525 W. Allison Rd; Chandler, Arizona 85226",
-      "industry": ""
-    },
-    {
-      "state": "AZ",
-      "company": "Roadhouse cinemas",
-      "notice_date": "2020-03-18",
-      "effective_date": null,
-      "employees": 109,
-      "layoff_type": "WARN",
-      "county": "",
-      "city": "Tucson",
-      "address": "4811 E. Grant Rd. #150; Tucson, Arizona 85712",
-      "industry": ""
-    },
-    {
-      "state": "AZ",
-      "company": "Embassy Suites Tempe",
-      "notice_date": "2020-03-18",
-      "effective_date": null,
-      "employees": 47,
-      "layoff_type": "WARN",
-      "county": "",
-      "city": "Tempe",
-      "address": "4400 S. Rural Rd; Tempe, Arizona 85282",
-      "industry": ""
-    },
-    {
-      "state": "AZ",
-      "company": "Amentum",
-      "notice_date": "2020-03-13",
-      "effective_date": null,
-      "employees": 62,
-      "layoff_type": "WARN",
-      "county": "",
-      "city": "Yuma",
-      "address": "MCAS; Yuma, Arizona 85364",
-      "industry": ""
-    },
-    {
-      "state": "AZ",
-      "company": "Northrop Grumman",
-      "notice_date": "2020-03-09",
-      "effective_date": null,
-      "employees": 240,
-      "layoff_type": "WARN",
-      "county": "",
-      "city": "Sierra Vista",
-      "address": "4067 Enterprise way; Sierra Vista, Arizona 85635",
-      "industry": ""
-    },
-    {
-      "state": "AZ",
-      "company": "HotChalk",
-      "notice_date": "2020-02-25",
-      "effective_date": null,
-      "employees": 75,
-      "layoff_type": "WARN",
-      "county": "",
-      "city": "Phoenix",
-      "address": "3600 E. University Drive, suite D1600; Phoenix, Arizona 85034",
-      "industry": ""
-    },
-    {
-      "state": "AZ",
-      "company": "Transportation Brokerage Specialists Inc (TBS)",
-      "notice_date": "2020-02-20",
-      "effective_date": null,
-      "employees": 110,
-      "layoff_type": "WARN",
-      "county": "",
-      "city": "Phoenix",
-      "address": "500 S. 48th st; Phoenix, Arizona 85034",
-      "industry": ""
-    },
-    {
-      "state": "AZ",
-      "company": "Transportation Brokerage Specialists Inc (TBS)",
-      "notice_date": "2020-02-20",
-      "effective_date": null,
-      "employees": 110,
-      "layoff_type": "WARN",
-      "county": "",
-      "city": "Chandler",
-      "address": "550 E. Elliott Rd; Chandler, Arizona 85225",
-      "industry": ""
-    },
-    {
-      "state": "AZ",
-      "company": "Bella Fresh",
-      "notice_date": "2020-02-05",
-      "effective_date": null,
-      "employees": 125,
-      "layoff_type": "WARN",
-      "county": "",
-      "city": "Phoenix",
-      "address": "420 N. 52nd Avenue, suite 1; Phoenix, Arizona 85043",
-      "industry": ""
-    },
-    {
-      "state": "AZ",
       "company": "Cognizant",
       "notice_date": "2019-12-18",
       "effective_date": null,
@@ -18885,54 +18717,6 @@
       "county": "",
       "city": "Phoenix",
       "address": "2510 W. Dunlap Avenue, 6th floor; Phoenix, Arizona 85021",
-      "industry": ""
-    },
-    {
-      "state": "AZ",
-      "company": "Dyncorp",
-      "notice_date": "2020-01-15",
-      "effective_date": null,
-      "employees": 200,
-      "layoff_type": "WARN",
-      "county": "",
-      "city": "Tuscon",
-      "address": "Monthan AFB; Tuscon, Arizona 85704",
-      "industry": ""
-    },
-    {
-      "state": "AZ",
-      "company": "Aecom",
-      "notice_date": "2020-01-17",
-      "effective_date": null,
-      "employees": 62,
-      "layoff_type": "WARN",
-      "county": "",
-      "city": "Glendale",
-      "address": "Luke Airforce Base; Glendale, Arizona 85310",
-      "industry": ""
-    },
-    {
-      "state": "AZ",
-      "company": "TMI Acquisitions LLC",
-      "notice_date": "2020-01-10",
-      "effective_date": null,
-      "employees": 43,
-      "layoff_type": "WARN",
-      "county": "",
-      "city": "Tucson",
-      "address": "3761 East Technical Drive; Tucson, Arizona 85713",
-      "industry": ""
-    },
-    {
-      "state": "AZ",
-      "company": "MAPFRE Insurance - Enterprise Contact Center",
-      "notice_date": "2020-01-13",
-      "effective_date": null,
-      "employees": 68,
-      "layoff_type": "WARN",
-      "county": "",
-      "city": "Gilbert",
-      "address": "1555 N Fiesta Blvd; Gilbert, Arizona 85234",
       "industry": ""
     },
     {
@@ -20013,6 +19797,222 @@
       "county": "",
       "city": "Phoenix",
       "address": "3235 E. Jackson St; Phoenix, Arizona 85034",
+      "industry": ""
+    },
+    {
+      "state": "AZ",
+      "company": "Denny's (Beshay Enterprises)",
+      "notice_date": "2020-03-23",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "WARN",
+      "county": "",
+      "city": "Casa Grande",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "AZ",
+      "company": "Four Seasons Resort",
+      "notice_date": "2020-03-20",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "WARN",
+      "county": "",
+      "city": "Scottsdale",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "AZ",
+      "company": "Ares Collective Restaurants",
+      "notice_date": "2020-03-23",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "WARN",
+      "county": "",
+      "city": "Tucson",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "AZ",
+      "company": "KDC Construction",
+      "notice_date": "2020-03-20",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "WARN",
+      "county": "",
+      "city": "Tempe",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "AZ",
+      "company": "Punch Bowl social",
+      "notice_date": "2020-03-18",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "WARN",
+      "county": "",
+      "city": "Phoenix",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "AZ",
+      "company": "Pima Valve",
+      "notice_date": "2020-03-18",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "WARN",
+      "county": "",
+      "city": "Chandler",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "AZ",
+      "company": "Roadhouse cinemas",
+      "notice_date": "2020-03-18",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "WARN",
+      "county": "",
+      "city": "Tucson",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "AZ",
+      "company": "Embassy Suites Tempe",
+      "notice_date": "2020-03-18",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "WARN",
+      "county": "",
+      "city": "Tempe",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "AZ",
+      "company": "Amentum",
+      "notice_date": "2020-03-13",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "WARN",
+      "county": "",
+      "city": "Yuma",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "AZ",
+      "company": "Northrop Grumman",
+      "notice_date": "2020-03-09",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "WARN",
+      "county": "",
+      "city": "Sierra Vista",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "AZ",
+      "company": "HotChalk",
+      "notice_date": "2020-02-25",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "WARN",
+      "county": "",
+      "city": "Phoenix",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "AZ",
+      "company": "Transportation Brokerage Specialists Inc (TBS)",
+      "notice_date": "2020-02-20",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "WARN",
+      "county": "",
+      "city": "Phoenix",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "AZ",
+      "company": "Transportation Brokerage Specialists Inc (TBS)",
+      "notice_date": "2020-02-20",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "WARN",
+      "county": "",
+      "city": "Chandler",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "AZ",
+      "company": "Bella Fresh",
+      "notice_date": "2020-02-05",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "WARN",
+      "county": "",
+      "city": "Phoenix",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "AZ",
+      "company": "Dyncorp",
+      "notice_date": "2020-01-15",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "WARN",
+      "county": "",
+      "city": "Tuscon",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "AZ",
+      "company": "Aecom",
+      "notice_date": "2020-01-17",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "WARN",
+      "county": "",
+      "city": "Glendale",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "AZ",
+      "company": "TMI Acquisitions LLC",
+      "notice_date": "2020-01-10",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "WARN",
+      "county": "",
+      "city": "Tucson",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "AZ",
+      "company": "MAPFRE Insurance - Enterprise Contact Center",
+      "notice_date": "2020-01-13",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "WARN",
+      "county": "",
+      "city": "Gilbert",
+      "address": "",
       "industry": ""
     },
     {
@@ -285892,6 +285892,18 @@
       "industry": ""
     },
     {
+      "state": "ID",
+      "company": "Silgan Unicep Packaging LLC",
+      "notice_date": "2026-12-08",
+      "effective_date": "2027-02-06",
+      "employees": 31,
+      "layoff_type": "",
+      "county": "",
+      "city": "Sandpoint",
+      "address": "1702 Industrial Drive",
+      "industry": ""
+    },
+    {
       "state": "IL",
       "company": "Momence Packing Co.",
       "notice_date": "2025-06-02",
@@ -344702,6 +344714,18 @@
       "city": "Chicago",
       "address": "198 E Delaware Pl",
       "industry": "Accommodation and Food Services"
+    },
+    {
+      "state": "IL",
+      "company": "W.E. Hoban Company",
+      "notice_date": "2026-12-09",
+      "effective_date": null,
+      "employees": 32,
+      "layoff_type": "Plant Closure",
+      "county": "Kane County",
+      "city": "Aurora",
+      "address": "138 Pierce Street",
+      "industry": "Manufacturing"
     },
     {
       "state": "IN",
@@ -460431,6 +460455,18 @@
       "layoff_type": "",
       "county": "",
       "city": "Logan Twp",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NJ",
+      "company": "Private National Mortgage Acceptance Co.",
+      "notice_date": null,
+      "effective_date": "2027-03-08",
+      "employees": 50,
+      "layoff_type": "",
+      "county": "",
+      "city": "Ewing Twp.",
       "address": "",
       "industry": ""
     },
@@ -593061,6 +593097,30 @@
       "industry": ""
     },
     {
+      "state": "TN",
+      "company": "Genera Energy Inc. and Vonore Fiber Products LLC",
+      "notice_date": "2026-12-08",
+      "effective_date": "2026-12-08",
+      "employees": 177,
+      "layoff_type": "",
+      "county": "Monroe",
+      "city": "",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "TN",
+      "company": "Genera Energy Inc.",
+      "notice_date": "2026-12-01",
+      "effective_date": null,
+      "employees": 177,
+      "layoff_type": "",
+      "county": "Monroe",
+      "city": "",
+      "address": "",
+      "industry": ""
+    },
+    {
       "company": "Philips Electronics",
       "notice_date": "1999-01-04",
       "effective_date": "1999-03-05",
@@ -656043,7 +656103,7 @@
       "state": "VA",
       "company": "Haynes Furniture Company Inc.",
       "notice_date": "2026-10-30",
-      "effective_date": "2026-12-09",
+      "effective_date": "2026-12-10",
       "employees": 83,
       "layoff_type": "Closure",
       "county": "",

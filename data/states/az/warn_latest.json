@@ -1,9 +1,9 @@
 {
   "total_records": 496,
-  "total_employees": 74682,
+  "total_employees": 72583,
   "date_range_start": "2019-01-04",
   "date_range_end": "2026-12-02",
-  "last_updated": "2026-12-09T08:35:47.651678+00:00",
+  "last_updated": "2026-12-10T02:08:31.079176+00:00",
   "source_url": "https://www.azjobconnection.gov/search/warn_lookups",
   "records": [
     {
@@ -5027,11 +5027,11 @@
       "company": "Denny's (Beshay Enterprises)",
       "notice_date": "2020-03-23",
       "effective_date": null,
-      "employees": 63,
+      "employees": 0,
       "layoff_type": "WARN",
       "county": "",
       "city": "Casa Grande",
-      "address": "1851 E Florence Blvd; Casa Grande, Arizona 85122",
+      "address": "",
       "industry": ""
     },
     {
@@ -5063,11 +5063,11 @@
       "company": "Four Seasons Resort",
       "notice_date": "2020-03-20",
       "effective_date": null,
-      "employees": 422,
+      "employees": 0,
       "layoff_type": "WARN",
       "county": "",
       "city": "Scottsdale",
-      "address": "10600 E. Crescent Moon Dr; Scottsdale, Arizona 85262",
+      "address": "",
       "industry": ""
     },
     {
@@ -5075,11 +5075,11 @@
       "company": "Ares Collective Restaurants",
       "notice_date": "2020-03-23",
       "effective_date": null,
-      "employees": 180,
+      "employees": 0,
       "layoff_type": "WARN",
       "county": "",
       "city": "Tucson",
-      "address": "Multiple; Tucson, Arizona 85715",
+      "address": "",
       "industry": ""
     },
     {
@@ -5087,11 +5087,11 @@
       "company": "KDC Construction",
       "notice_date": "2020-03-20",
       "effective_date": null,
-      "employees": 20,
+      "employees": 0,
       "layoff_type": "WARN",
       "county": "",
       "city": "Tempe",
-      "address": "1205 South Park Lane Suite 4,5, and 6; Tempe, Arizona 85281",
+      "address": "",
       "industry": ""
     },
     {
@@ -5099,11 +5099,11 @@
       "company": "Punch Bowl social",
       "notice_date": "2020-03-18",
       "effective_date": null,
-      "employees": 123,
+      "employees": 0,
       "layoff_type": "WARN",
       "county": "",
       "city": "Phoenix",
-      "address": "903 M. 2nd Street; Phoenix, Arizona 85004",
+      "address": "",
       "industry": ""
     },
     {
@@ -5111,11 +5111,11 @@
       "company": "Pima Valve",
       "notice_date": "2020-03-18",
       "effective_date": null,
-      "employees": 40,
+      "employees": 0,
       "layoff_type": "WARN",
       "county": "",
       "city": "Chandler",
-      "address": "6525 W. Allison Rd; Chandler, Arizona 85226",
+      "address": "",
       "industry": ""
     },
     {
@@ -5123,11 +5123,11 @@
       "company": "Roadhouse cinemas",
       "notice_date": "2020-03-18",
       "effective_date": null,
-      "employees": 109,
+      "employees": 0,
       "layoff_type": "WARN",
       "county": "",
       "city": "Tucson",
-      "address": "4811 E. Grant Rd. #150; Tucson, Arizona 85712",
+      "address": "",
       "industry": ""
     },
     {
@@ -5135,11 +5135,11 @@
       "company": "Embassy Suites Tempe",
       "notice_date": "2020-03-18",
       "effective_date": null,
-      "employees": 47,
+      "employees": 0,
       "layoff_type": "WARN",
       "county": "",
       "city": "Tempe",
-      "address": "4400 S. Rural Rd; Tempe, Arizona 85282",
+      "address": "",
       "industry": ""
     },
     {
@@ -5147,11 +5147,11 @@
       "company": "Amentum",
       "notice_date": "2020-03-13",
       "effective_date": null,
-      "employees": 62,
+      "employees": 0,
       "layoff_type": "WARN",
       "county": "",
       "city": "Yuma",
-      "address": "MCAS; Yuma, Arizona 85364",
+      "address": "",
       "industry": ""
     },
     {
@@ -5159,11 +5159,11 @@
       "company": "Northrop Grumman",
       "notice_date": "2020-03-09",
       "effective_date": null,
-      "employees": 240,
+      "employees": 0,
       "layoff_type": "WARN",
       "county": "",
       "city": "Sierra Vista",
-      "address": "4067 Enterprise way; Sierra Vista, Arizona 85635",
+      "address": "",
       "industry": ""
     },
     {
@@ -5171,11 +5171,11 @@
       "company": "HotChalk",
       "notice_date": "2020-02-25",
       "effective_date": null,
-      "employees": 75,
+      "employees": 0,
       "layoff_type": "WARN",
       "county": "",
       "city": "Phoenix",
-      "address": "3600 E. University Drive, suite D1600; Phoenix, Arizona 85034",
+      "address": "",
       "industry": ""
     },
     {
@@ -5183,11 +5183,11 @@
       "company": "Transportation Brokerage Specialists Inc (TBS)",
       "notice_date": "2020-02-20",
       "effective_date": null,
-      "employees": 110,
+      "employees": 0,
       "layoff_type": "WARN",
       "county": "",
       "city": "Phoenix",
-      "address": "500 S. 48th st; Phoenix, Arizona 85034",
+      "address": "",
       "industry": ""
     },
     {
@@ -5195,11 +5195,11 @@
       "company": "Transportation Brokerage Specialists Inc (TBS)",
       "notice_date": "2020-02-20",
       "effective_date": null,
-      "employees": 110,
+      "employees": 0,
       "layoff_type": "WARN",
       "county": "",
       "city": "Chandler",
-      "address": "550 E. Elliott Rd; Chandler, Arizona 85225",
+      "address": "",
       "industry": ""
     },
     {
@@ -5207,11 +5207,11 @@
       "company": "Bella Fresh",
       "notice_date": "2020-02-05",
       "effective_date": null,
-      "employees": 125,
+      "employees": 0,
       "layoff_type": "WARN",
       "county": "",
       "city": "Phoenix",
-      "address": "420 N. 52nd Avenue, suite 1; Phoenix, Arizona 85043",
+      "address": "",
       "industry": ""
     },
     {
@@ -5231,11 +5231,11 @@
       "company": "Dyncorp",
       "notice_date": "2020-01-15",
       "effective_date": null,
-      "employees": 200,
+      "employees": 0,
       "layoff_type": "WARN",
       "county": "",
       "city": "Tuscon",
-      "address": "Monthan AFB; Tuscon, Arizona 85704",
+      "address": "",
       "industry": ""
     },
     {
@@ -5243,11 +5243,11 @@
       "company": "Aecom",
       "notice_date": "2020-01-17",
       "effective_date": null,
-      "employees": 62,
+      "employees": 0,
       "layoff_type": "WARN",
       "county": "",
       "city": "Glendale",
-      "address": "Luke Airforce Base; Glendale, Arizona 85310",
+      "address": "",
       "industry": ""
     },
     {
@@ -5255,11 +5255,11 @@
       "company": "TMI Acquisitions LLC",
       "notice_date": "2020-01-10",
       "effective_date": null,
-      "employees": 43,
+      "employees": 0,
       "layoff_type": "WARN",
       "county": "",
       "city": "Tucson",
-      "address": "3761 East Technical Drive; Tucson, Arizona 85713",
+      "address": "",
       "industry": ""
     },
     {
@@ -5267,11 +5267,11 @@
       "company": "MAPFRE Insurance - Enterprise Contact Center",
       "notice_date": "2020-01-13",
       "effective_date": null,
-      "employees": 68,
+      "employees": 0,
       "layoff_type": "WARN",
       "county": "",
       "city": "Gilbert",
-      "address": "1555 N Fiesta Blvd; Gilbert, Arizona 85234",
+      "address": "",
       "industry": ""
     },
     {

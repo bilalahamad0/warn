@@ -1,9 +1,9 @@
 {
-  "total_records": 2400,
-  "total_employees": 358790,
+  "total_records": 2401,
+  "total_employees": 358840,
   "date_range_start": NaN,
   "date_range_end": NaN,
-  "last_updated": "2026-12-09T08:47:00.897858+00:00",
+  "last_updated": "2026-12-10T02:19:35.274229+00:00",
   "source_url": "https://www.nj.gov/labor/assets/PDFs/WARN/WARN_Notice_Archive.xlsx",
   "records": [
     {
@@ -1563,6 +1563,18 @@
       "layoff_type": "",
       "county": "",
       "city": "Logan Twp",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NJ",
+      "company": "Private National Mortgage Acceptance Co.",
+      "notice_date": null,
+      "effective_date": "2027-03-08",
+      "employees": 50,
+      "layoff_type": "",
+      "county": "",
+      "city": "Ewing Twp.",
       "address": "",
       "industry": ""
     },
