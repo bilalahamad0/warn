@@ -1,11 +1,23 @@
 {
-  "total_records": 131,
-  "total_employees": 17326,
+  "total_records": 132,
+  "total_employees": 17397,
   "date_range_start": NaN,
   "date_range_end": NaN,
-  "last_updated": "2026-12-10T02:17:37.462242+00:00",
+  "last_updated": "2026-12-11T05:19:51.283344+00:00",
   "source_url": "https://www.michigan.gov/leo/bureaus-agencies/wd/data-public-notices/warn-notices",
   "records": [
+    {
+      "state": "MI",
+      "company": "Eurofins Professional Scientific Services Midwest, LLC",
+      "notice_date": null,
+      "effective_date": null,
+      "employees": 71,
+      "layoff_type": "Permanent layoff",
+      "county": "Kalamazoo",
+      "city": "",
+      "address": "333 Portage St. #300, Kalamazoo, MI 49007",
+      "industry": ""
+    },
     {
       "state": "MI",
       "company": "AUTOKINITON (Euclid Manufacturing Co.)",

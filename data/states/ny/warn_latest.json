@@ -3,7 +3,7 @@
   "total_employees": 15214,
   "date_range_start": "2026-01-06",
   "date_range_end": "2026-11-06",
-  "last_updated": "2026-12-10T02:19:53.238480+00:00",
+  "last_updated": "2026-12-11T05:22:24.747245+00:00",
   "source_url": "https://public.tableau.com/views/WorkerAdjustmentRetrainingNotificationWARN/WARN.csv?%3Adisplay_static_image=y&%3AbootstrapWhenNotified=true&%3Aembed=true&%3Alanguage=en-US&:embed=y&:showVizHome=n&:apiID=host0",
   "records": [
     {
@@ -1023,7 +1023,7 @@
       "layoff_type": "Closure Permanent",
       "county": "Erie",
       "city": "",
-      "address": "Elm & Carlton Sts Buffalo, NY, 14263",
+      "address": "Elm & Carlton Sts Buffalo, NY, 14203",
       "industry": ""
     },
     {
@@ -1875,7 +1875,7 @@
       "layoff_type": "Closure Permanent",
       "county": "Erie",
       "city": "",
-      "address": "2700 North America Avenue West Seneca, NY, 14224",
+      "address": "2700 North America Drive West Seneca, NY, 14224",
       "industry": ""
     },
     {

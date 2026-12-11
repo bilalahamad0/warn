@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-10T02:26:20.581093+00:00",
+  "last_updated": "2026-12-11T05:25:44.791079+00:00",
   "states_live": 47,
-  "total_records": 61275,
-  "total_employees": 6546617,
+  "total_records": 61279,
+  "total_employees": 6546912,
   "states": {
     "AK": {
       "name": "Alaska",
@@ -15,8 +15,8 @@
       "name": "Alabama",
       "agency": "Alabama Department of Workforce",
       "source_url": "https://workforce.alabama.gov/warn-list/",
-      "total_records": 1079,
-      "total_employees": 183978
+      "total_records": 1077,
+      "total_employees": 183897
     },
     "AZ": {
       "name": "Arizona",
@@ -36,8 +36,8 @@
       "name": "Colorado",
       "agency": "Colorado Department of Labor and Employment",
       "source_url": "https://cdle.colorado.gov/employers/layoff-separations/layoff-warn-list",
-      "total_records": 871,
-      "total_employees": 87690
+      "total_records": 872,
+      "total_employees": 87775
     },
     "CT": {
       "name": "Connecticut",
@@ -99,8 +99,8 @@
       "name": "Illinois",
       "agency": "Illinois Department of Commerce and Economic Opportunity",
       "source_url": "https://apps.illinoisworknet.com/iebs/api/public/export?search=&layoffTypes=&trade=0&dateReportedStart=Invalid%20Date&dateReportedEnd=Invalid%20Date&statuses=4&reasons=&eventCauses=&naicsCodes=1&naicIndustries=&naics=&unionsInvolved=0&geolocation=1&cities=&counties=&lwias=&includeAdditionalLwias=false&edrs=&lat=0&lng=0&distance=.5&memberType=1&users=&accessList=&bookmarked=false",
-      "total_records": 4902,
-      "total_employees": 676996
+      "total_records": 4905,
+      "total_employees": 677118
     },
     "IN": {
       "name": "Indiana",
@@ -155,8 +155,8 @@
       "name": "Michigan",
       "agency": "Michigan Department of Labor and Economic Opportunity",
       "source_url": "https://www.michigan.gov/leo/bureaus-agencies/wd/data-public-notices/warn-notices",
-      "total_records": 805,
-      "total_employees": 124354
+      "total_records": 806,
+      "total_employees": 124425
     },
     "MN": {
       "name": "Minnesota",
@@ -253,8 +253,8 @@
       "name": "Pennsylvania",
       "agency": "Pennsylvania Department of Labor & Industry",
       "source_url": "https://www.pa.gov/agencies/dli/programs-services/workforce-development-home/warn-requirements/warn-notices",
-      "total_records": 323,
-      "total_employees": 47025
+      "total_records": 324,
+      "total_employees": 47123
     },
     "RI": {
       "name": "Rhode Island",
@@ -14029,42 +14029,6 @@
     },
     {
       "state": "AL",
-      "company": "CORIZON HEALTH",
-      "notice_date": "2018-02-05",
-      "effective_date": "2026-11-11",
-      "employees": 648,
-      "layoff_type": "Closing *",
-      "county": "",
-      "city": "State Wide",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "AL",
-      "company": "SEARS HOLDINGS",
-      "notice_date": "2009-02-28",
-      "effective_date": "2026-11-11",
-      "employees": 15,
-      "layoff_type": "Closing *",
-      "county": "",
-      "city": "Birmingham",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "AL",
-      "company": "URS CORPORATION",
-      "notice_date": "2010-01-22",
-      "effective_date": "2026-11-11",
-      "employees": 134,
-      "layoff_type": "Layoff *",
-      "county": "",
-      "city": "Birmingham",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "AL",
       "company": "S:0x200}",
       "notice_date": null,
       "effective_date": null,
@@ -14072,6 +14036,18 @@
       "layoff_type": "V){var a0Q={H:0x214",
       "county": "",
       "city": "r=a0S",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "AL",
+      "company": "BEST Crowd Management  Inc.",
+      "notice_date": "2026-12-08",
+      "effective_date": "2027-01-02",
+      "employees": 716,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Birmingham",
       "address": "",
       "industry": ""
     },
@@ -200104,6 +200080,18 @@
       "industry": "56,2910: Remediation Services"
     },
     {
+      "state": "CO",
+      "company": "Amentum",
+      "notice_date": "2026-12-08",
+      "effective_date": "2027-02-08",
+      "employees": 85,
+      "layoff_type": "Closure / Loss of Contract Award (Amentum was not awarded new Task Orders 8002, 8500, 8600, and 8900 supporting the Missile Defense Agency; work will transition to a successor contractor)",
+      "county": "Pikes Peak/El Pasco",
+      "city": "",
+      "address": "",
+      "industry": "541330 \u2013 Engineering Services (also 541512 \u2013 Computer Systems Design Services)"
+    },
+    {
       "state": "CT",
       "company": "Conduent Commercial Solutions, LLC",
       "notice_date": "2026-06-26",
@@ -344728,6 +344716,42 @@
       "industry": "Manufacturing"
     },
     {
+      "state": "IL",
+      "company": "Ideal Energy, LLC",
+      "notice_date": "2026-12-08",
+      "effective_date": null,
+      "employees": 34,
+      "layoff_type": "Mass Layoff",
+      "county": "Adams County",
+      "city": "Ursa",
+      "address": "789 Highway 61",
+      "industry": "Utilities"
+    },
+    {
+      "state": "IL",
+      "company": "Ideal Energy, LLC",
+      "notice_date": "2026-12-08",
+      "effective_date": null,
+      "employees": 56,
+      "layoff_type": "Mass Layoff",
+      "county": "Champaign County",
+      "city": "Champaign",
+      "address": "698-696 County Road 2175 N",
+      "industry": "Utilities"
+    },
+    {
+      "state": "IL",
+      "company": "Ideal Energy, LLC",
+      "notice_date": "2026-12-08",
+      "effective_date": null,
+      "employees": 32,
+      "layoff_type": "Mass Layoff",
+      "county": "White County",
+      "city": "Crossville",
+      "address": "1506 County Road 1900 N",
+      "industry": "Utilities"
+    },
+    {
       "state": "IN",
       "company": "Thyssenkrupp Presta North America",
       "notice_date": "2026-06-30",
@@ -403576,6 +403600,18 @@
       "county": "Oakland",
       "city": "",
       "address": "815 Opdyke Road, Suite 500, Auburn Hills, MI 48326; 1370 Pacific Drive, Auburn Hills, MI, 48326",
+      "industry": ""
+    },
+    {
+      "state": "MI",
+      "company": "Eurofins Professional Scientific Services Midwest, LLC",
+      "notice_date": null,
+      "effective_date": null,
+      "employees": 71,
+      "layoff_type": "Permanent layoff",
+      "county": "Kalamazoo",
+      "city": "",
+      "address": "333 Portage St. #300, Kalamazoo, MI 49007",
       "industry": ""
     },
     {
@@ -470571,7 +470607,7 @@
       "layoff_type": "Closure Permanent",
       "county": "Erie",
       "city": "",
-      "address": "2700 North America Avenue West Seneca, NY, 14224",
+      "address": "2700 North America Drive West Seneca, NY, 14224",
       "industry": ""
     },
     {
@@ -527595,7 +527631,7 @@
       "layoff_type": "Closure Permanent",
       "county": "Erie",
       "city": "",
-      "address": "Elm & Carlton Sts Buffalo, NY, 14263",
+      "address": "Elm & Carlton Sts Buffalo, NY, 14203",
       "industry": ""
     },
     {
@@ -572344,6 +572380,18 @@
       "county": "Philadelphia",
       "city": "",
       "address": "2709 Commerce Way, Philadelphia, PA  19154",
+      "industry": ""
+    },
+    {
+      "state": "PA",
+      "company": "Mountain Laurel Recovery Center",
+      "notice_date": null,
+      "effective_date": "2026-12-31",
+      "employees": 98,
+      "layoff_type": "Closure",
+      "county": "Tioga",
+      "city": "",
+      "address": "355 Church Street, Westfield, PA  16950",
       "industry": ""
     },
     {
@@ -656103,7 +656151,7 @@
       "state": "VA",
       "company": "Haynes Furniture Company Inc.",
       "notice_date": "2026-10-30",
-      "effective_date": "2026-12-10",
+      "effective_date": "2026-12-11",
       "employees": 83,
       "layoff_type": "Closure",
       "county": "",

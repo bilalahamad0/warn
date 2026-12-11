@@ -1,21 +1,21 @@
 {
   "count": 11,
-  "last_updated": "2026-12-10T02:27:06.477710+00:00",
+  "last_updated": "2026-12-11T05:26:25.471010+00:00",
   "amendments": [
     {
       "company": "Haynes Furniture Company Inc.",
       "county": "",
       "city": "Virginia Beach",
       "notice_date": "2026-10-30",
-      "effective_date": "2026-12-10",
+      "effective_date": "2026-12-11",
       "employees": 83,
       "old_effective_date": "2026-12-03",
-      "new_effective_date": "2026-12-10",
+      "new_effective_date": "2026-12-11",
       "old_employees": 83,
       "new_employees": 83,
-      "key": "Haynes Furniture Company Inc.__2026-12-10__83",
+      "key": "Haynes Furniture Company Inc.__2026-12-11__83",
       "held_since": "2026-12-04T12:22:50.814984+00:00",
-      "revisions": 7
+      "revisions": 8
     },
     {
       "company": "James River Insurance",

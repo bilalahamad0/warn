@@ -1,9 +1,9 @@
 {
-  "total_records": 1079,
-  "total_employees": 183978,
+  "total_records": 1077,
+  "total_employees": 183897,
   "date_range_start": "1998-07-14",
-  "date_range_end": "2026-11-06",
-  "last_updated": "2026-12-10T01:55:33.093297+00:00",
+  "date_range_end": "2026-12-08",
+  "last_updated": "2026-12-11T04:58:19.170191+00:00",
   "source_url": "https://workforce.alabama.gov/warn-list/",
   "records": [
     {
@@ -12908,42 +12908,6 @@
     },
     {
       "state": "AL",
-      "company": "CORIZON HEALTH",
-      "notice_date": "2018-02-05",
-      "effective_date": "2026-11-11",
-      "employees": 648,
-      "layoff_type": "Closing *",
-      "county": "",
-      "city": "State Wide",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "AL",
-      "company": "SEARS HOLDINGS",
-      "notice_date": "2009-02-28",
-      "effective_date": "2026-11-11",
-      "employees": 15,
-      "layoff_type": "Closing *",
-      "county": "",
-      "city": "Birmingham",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "AL",
-      "company": "URS CORPORATION",
-      "notice_date": "2010-01-22",
-      "effective_date": "2026-11-11",
-      "employees": 134,
-      "layoff_type": "Layoff *",
-      "county": "",
-      "city": "Birmingham",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "AL",
       "company": "S:0x200}",
       "notice_date": null,
       "effective_date": null,
@@ -12951,6 +12915,18 @@
       "layoff_type": "V){var a0Q={H:0x214",
       "county": "",
       "city": "r=a0S",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "AL",
+      "company": "BEST Crowd Management  Inc.",
+      "notice_date": "2026-12-08",
+      "effective_date": "2027-01-02",
+      "employees": 716,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "Birmingham",
       "address": "",
       "industry": ""
     }

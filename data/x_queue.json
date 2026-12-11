@@ -1,151 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T02:27:06.516038+00:00",
+  "updated_at": "2026-12-11T05:26:25.508084+00:00",
   "candidates": [
-    {
-      "id": "d4dc546c9d0a",
-      "created_at": "2026-11-10T05:29:56.643570+00:00",
-      "status": "expired",
-      "company": "Ferrara Candy",
-      "display": "Ferrara Candy",
-      "employees": 154,
-      "states": [
-        "IL"
-      ],
-      "per_state": {
-        "IL": 154
-      },
-      "sites": 1,
-      "card": {
-        "place": "Chicago, Cook County, IL",
-        "effective": null,
-        "employees": 154
-      },
-      "arm": "brand",
-      "reason": "known brand, 154 >= 50",
-      "text": "Ferrara Candy filed a WARN notice for 154 job cuts in Chicago, Cook County, IL.\n\nEffective date not reported.\n\n#layoffs #Illinois",
-      "thread": [],
-      "weighted_len": 129,
-      "warnings": [],
-      "keys": [
-        "IL:Ferrara Candy Company__None__154"
-      ],
-      "approved_by": null,
-      "approved_at": null,
-      "rejected_reason": null,
-      "tweet_id": null,
-      "posted_at": null,
-      "attempts": 0,
-      "last_error": null
-    },
-    {
-      "id": "95a1d38a24cb",
-      "created_at": "2026-11-10T19:32:13.207920+00:00",
-      "status": "expired",
-      "company": "ojai valley inn",
-      "display": "Ojai Valley Inn",
-      "employees": 751,
-      "states": [
-        "CA"
-      ],
-      "per_state": {
-        "CA": 751
-      },
-      "sites": 1,
-      "card": {
-        "place": "Ventura County, CA",
-        "effective": "Jan 4, 2027",
-        "employees": 751
-      },
-      "arm": "size",
-      "reason": "751 >= 250",
-      "text": "Ojai Valley Inn filed a WARN notice for 751 job cuts in Ventura County, CA.\n\nEffective Jan 4, 2027.\n\n#layoffs #California",
-      "thread": [],
-      "weighted_len": 121,
-      "warnings": [],
-      "keys": [
-        "CA:Ojai Valley Inn__2027-01-04__751"
-      ],
-      "approved_by": null,
-      "approved_at": null,
-      "rejected_reason": null,
-      "tweet_id": null,
-      "posted_at": null,
-      "attempts": 0,
-      "last_error": null
-    },
-    {
-      "id": "2dac9b74d29d",
-      "created_at": "2026-11-10T19:32:13.207956+00:00",
-      "status": "expired",
-      "company": "AT&T",
-      "display": "AT&T",
-      "employees": 50,
-      "states": [
-        "NJ"
-      ],
-      "per_state": {
-        "NJ": 50
-      },
-      "sites": 1,
-      "card": {
-        "place": "Monmouth and Somerset Counties, NJ",
-        "effective": "Jan 31, 2027",
-        "employees": 50
-      },
-      "arm": "brand",
-      "reason": "known brand, 50 >= 50",
-      "text": "AT&T filed a WARN notice for 50 job cuts in Monmouth and Somerset Counties, NJ.\n\nEffective Jan 31, 2027.\n\n#layoffs #NewJersey",
-      "thread": [],
-      "weighted_len": 125,
-      "warnings": [],
-      "keys": [
-        "NJ:AT&T__2027-01-31__50"
-      ],
-      "approved_by": null,
-      "approved_at": null,
-      "rejected_reason": null,
-      "tweet_id": null,
-      "posted_at": null,
-      "attempts": 0,
-      "last_error": null
-    },
-    {
-      "id": "4c01fcde0c6e",
-      "created_at": "2026-11-11T04:04:25.837167+00:00",
-      "status": "expired",
-      "company": "health research",
-      "display": "Health Research Inc.",
-      "employees": 760,
-      "states": [
-        "NY"
-      ],
-      "per_state": {
-        "NY": 760
-      },
-      "sites": 1,
-      "card": {
-        "place": "Erie, NY",
-        "effective": "Dec 24, 2026",
-        "employees": 760
-      },
-      "arm": "size",
-      "reason": "760 >= 250",
-      "text": "Health Research Inc. filed a WARN notice for 760 job cuts in Erie, NY.\n\nEffective Dec 24, 2026.\n\n#layoffs #NewYork",
-      "thread": [],
-      "weighted_len": 114,
-      "warnings": [],
-      "keys": [
-        "NY:Health Research Inc.__2026-12-24__760"
-      ],
-      "approved_by": null,
-      "approved_at": null,
-      "rejected_reason": null,
-      "tweet_id": null,
-      "posted_at": null,
-      "attempts": 0,
-      "last_error": null
-    },
     {
       "id": "faebba0e2be6",
       "created_at": "2026-11-11T19:26:01.261108+00:00",
@@ -1239,7 +1095,7 @@
     {
       "id": "13f74f0e4600",
       "created_at": "2026-12-03T14:32:15.162833+00:00",
-      "status": "pending",
+      "status": "expired",
       "company": "owens and minor",
       "display": "Owens & Minor",
       "employees": 419,
@@ -1275,7 +1131,7 @@
     {
       "id": "8c2e7f40cf89",
       "created_at": "2026-12-03T14:32:15.162865+00:00",
-      "status": "pending",
+      "status": "expired",
       "company": "Wells Fargo",
       "display": "Wells Fargo",
       "employees": 88,
@@ -1311,7 +1167,7 @@
     {
       "id": "9ee9586c1adf",
       "created_at": "2026-12-03T14:32:15.162891+00:00",
-      "status": "pending",
+      "status": "expired",
       "company": "Leidos",
       "display": "Leidos",
       "employees": 84,
@@ -1778,6 +1634,78 @@
       "warnings": [],
       "keys": [
         "WA:Silgan Unicep Packaging LLC__2027-02-06__90"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "aef21f67e31b",
+      "created_at": "2026-12-11T05:26:25.508039+00:00",
+      "status": "pending",
+      "company": "best crowd management",
+      "display": "BEST Crowd Management Inc.",
+      "employees": 716,
+      "states": [
+        "AL"
+      ],
+      "per_state": {
+        "AL": 716
+      },
+      "sites": 1,
+      "card": {
+        "place": "Birmingham, AL",
+        "effective": "Jan 2, 2027",
+        "employees": 716
+      },
+      "arm": "size",
+      "reason": "716 >= 250",
+      "text": "BEST Crowd Management Inc. filed a WARN notice for 716 job cuts in Birmingham, AL.\n\nEffective Jan 2, 2027.\n\n#layoffs #Alabama",
+      "thread": [],
+      "weighted_len": 125,
+      "warnings": [],
+      "keys": [
+        "AL:BEST Crowd Management  Inc.__2027-01-02__716"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "8be9a0770bb6",
+      "created_at": "2026-12-11T05:26:25.508076+00:00",
+      "status": "pending",
+      "company": "Amentum",
+      "display": "Amentum",
+      "employees": 85,
+      "states": [
+        "CO"
+      ],
+      "per_state": {
+        "CO": 85
+      },
+      "sites": 1,
+      "card": {
+        "place": "Pikes Peak/El Pasco, CO",
+        "effective": "Feb 8, 2027",
+        "employees": 85
+      },
+      "arm": "brand",
+      "reason": "known brand, 85 >= 50",
+      "text": "Amentum filed a WARN notice for 85 job cuts in Pikes Peak/El Pasco, CO.\n\nEffective Feb 8, 2027.\n\n#layoffs #Colorado",
+      "thread": [],
+      "weighted_len": 115,
+      "warnings": [],
+      "keys": [
+        "CO:Amentum__2027-02-08__85"
       ],
       "approved_by": null,
       "approved_at": null,

@@ -1,9 +1,9 @@
 {
-  "total_records": 871,
-  "total_employees": 87690,
+  "total_records": 872,
+  "total_employees": 87775,
   "date_range_start": "2015-01-02",
-  "date_range_end": "2026-12-03",
-  "last_updated": "2026-12-10T02:08:52.988458+00:00",
+  "date_range_end": "2026-12-08",
+  "last_updated": "2026-12-11T05:10:08.348053+00:00",
   "source_url": "https://cdle.colorado.gov/employers/layoff-separations/layoff-warn-list",
   "records": [
     {
@@ -10457,6 +10457,18 @@
       "city": "",
       "address": "",
       "industry": "56,2910: Remediation Services"
+    },
+    {
+      "state": "CO",
+      "company": "Amentum",
+      "notice_date": "2026-12-08",
+      "effective_date": "2027-02-08",
+      "employees": 85,
+      "layoff_type": "Closure / Loss of Contract Award (Amentum was not awarded new Task Orders 8002, 8500, 8600, and 8900 supporting the Missile Defense Agency; work will transition to a successor contractor)",
+      "county": "Pikes Peak/El Pasco",
+      "city": "",
+      "address": "",
+      "industry": "541330 \u2013 Engineering Services (also 541512 \u2013 Computer Systems Design Services)"
     }
   ]
 }

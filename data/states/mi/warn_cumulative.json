@@ -1,9 +1,9 @@
 {
-  "total_records": 805,
-  "total_employees": 124354,
+  "total_records": 806,
+  "total_employees": 124425,
   "date_range_start": "2016-01-07",
   "date_range_end": "2024-11-15",
-  "last_updated": "2026-12-10T02:17:37.465832+00:00",
+  "last_updated": "2026-12-11T05:19:51.286815+00:00",
   "source_url": "https://www.michigan.gov/leo/bureaus-agencies/wd/data-public-notices/warn-notices",
   "records": [
     {
@@ -7669,6 +7669,18 @@
       "county": "Oakland",
       "city": "",
       "address": "815 Opdyke Road, Suite 500, Auburn Hills, MI 48326; 1370 Pacific Drive, Auburn Hills, MI, 48326",
+      "industry": ""
+    },
+    {
+      "state": "MI",
+      "company": "Eurofins Professional Scientific Services Midwest, LLC",
+      "notice_date": null,
+      "effective_date": null,
+      "employees": 71,
+      "layoff_type": "Permanent layoff",
+      "county": "Kalamazoo",
+      "city": "",
+      "address": "333 Portage St. #300, Kalamazoo, MI 49007",
       "industry": ""
     }
   ]
