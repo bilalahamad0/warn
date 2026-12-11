@@ -1,17 +1,18 @@
 {
   "projectId": "warn",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-10",
   "aiContribution": 88,
   "agents": [
     {
       "name": "Antigravity",
       "provider": "Google DeepMind",
-      "period": "Apr 2026",
+      "period": "Apr – Oct 2026",
       "models": [
         "Gemini 2.5 Flash",
-        "Gemini 2.5 Pro"
+        "Gemini 2.5 Pro",
+        "Gemini 3.8 Flash"
       ],
-      "tokens": 100000,
+      "tokens": 18877701,
       "role": "Foundation & pipeline architecture"
     },
     {
@@ -27,19 +28,20 @@
     {
       "name": "Claude Code",
       "provider": "Anthropic",
-      "period": "Jul 2026 – Present",
+      "period": "Jul – Oct 2026",
       "models": [
         "Claude Opus 5",
         "Claude Fable 5",
         "Claude Fable 5.1",
-        "Claude Opus 4.8"
+        "Claude Opus 4.8",
+        "Claude Opus 5.5"
       ],
-      "tokens": 291411151,
+      "tokens": 687767881,
       "role": "50-state expansion, national dataset & US dashboard"
     }
   ],
-  "totalTokens": 291611151,
-  "totalCommits": 662,
+  "totalTokens": 706745582,
+  "totalCommits": 669,
   "linesOfCode": 56154,
   "devCycleDays": 31,
   "manualEstimateDays": 93,
@@ -48,5 +50,8 @@
   "beforeAI": "Manual Excel download, no monitoring",
   "afterAI": "Fully automated pipeline, runs twice daily",
   "tests": 1299,
-  "testSuites": 65
+  "testSuites": 65,
+  "tokensLastUpdated": "2026-12-10",
+  "mergedPRs": 27,
+  "totalPRs": 27
 }
