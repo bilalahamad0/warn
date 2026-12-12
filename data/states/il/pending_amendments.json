@@ -1,0 +1,21 @@
+{
+  "count": 1,
+  "last_updated": "2026-12-12T05:11:27.558220+00:00",
+  "amendments": [
+    {
+      "company": "BFG Supply Company, LLC",
+      "county": "Vermilion County",
+      "city": "Danville",
+      "notice_date": "2026-08-24",
+      "effective_date": null,
+      "employees": 5,
+      "old_effective_date": null,
+      "new_effective_date": null,
+      "old_employees": 35,
+      "new_employees": 5,
+      "key": "BFG Supply Company, LLC__None__5",
+      "held_since": "2026-12-12T05:11:27.558185+00:00",
+      "revisions": 1
+    }
+  ]
+}

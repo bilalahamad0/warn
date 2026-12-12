@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-11T05:25:44.791079+00:00",
+  "last_updated": "2026-12-12T05:10:44.261831+00:00",
   "states_live": 47,
-  "total_records": 61279,
-  "total_employees": 6546912,
+  "total_records": 61290,
+  "total_employees": 6548627,
   "states": {
     "AK": {
       "name": "Alaska",
@@ -15,8 +15,8 @@
       "name": "Alabama",
       "agency": "Alabama Department of Workforce",
       "source_url": "https://workforce.alabama.gov/warn-list/",
-      "total_records": 1077,
-      "total_employees": 183897
+      "total_records": 1080,
+      "total_employees": 184694
     },
     "AZ": {
       "name": "Arizona",
@@ -100,7 +100,7 @@
       "agency": "Illinois Department of Commerce and Economic Opportunity",
       "source_url": "https://apps.illinoisworknet.com/iebs/api/public/export?search=&layoffTypes=&trade=0&dateReportedStart=Invalid%20Date&dateReportedEnd=Invalid%20Date&statuses=4&reasons=&eventCauses=&naicsCodes=1&naicIndustries=&naics=&unionsInvolved=0&geolocation=1&cities=&counties=&lwias=&includeAdditionalLwias=false&edrs=&lat=0&lng=0&distance=.5&memberType=1&users=&accessList=&bookmarked=false",
       "total_records": 4905,
-      "total_employees": 677118
+      "total_employees": 677088
     },
     "IN": {
       "name": "Indiana",
@@ -134,8 +134,8 @@
       "name": "Massachusetts",
       "agency": "Massachusetts Executive Office of Labor and Workforce Development",
       "source_url": "https://www.mass.gov/info-details/worker-adjustment-and-retraining-notification-act-warn",
-      "total_records": 398,
-      "total_employees": 35578
+      "total_records": 401,
+      "total_employees": 35865
     },
     "MD": {
       "name": "Maryland",
@@ -155,8 +155,8 @@
       "name": "Michigan",
       "agency": "Michigan Department of Labor and Economic Opportunity",
       "source_url": "https://www.michigan.gov/leo/bureaus-agencies/wd/data-public-notices/warn-notices",
-      "total_records": 806,
-      "total_employees": 124425
+      "total_records": 807,
+      "total_employees": 124426
     },
     "MN": {
       "name": "Minnesota",
@@ -183,8 +183,8 @@
       "name": "North Carolina",
       "agency": "North Carolina Department of Commerce",
       "source_url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports",
-      "total_records": 386,
-      "total_employees": 35938
+      "total_records": 387,
+      "total_employees": 36474
     },
     "ND": {
       "name": "North Dakota",
@@ -232,8 +232,8 @@
       "name": "Ohio",
       "agency": "Ohio Department of Job and Family Services",
       "source_url": "https://jfs.ohio.gov/job-workforce-services/job-programs-and-services/submit-a-warn-notice/current-public-notices-of-layoffs-and-closures",
-      "total_records": 1279,
-      "total_employees": 173699
+      "total_records": 1280,
+      "total_employees": 173705
     },
     "OK": {
       "name": "Oklahoma",
@@ -267,8 +267,8 @@
       "name": "South Carolina",
       "agency": "South Carolina Department of Employment and Workforce",
       "source_url": "https://scworks.org/employer/employer-programs/risk-closing/layoff-notification-reports",
-      "total_records": 612,
-      "total_employees": 81919
+      "total_records": 613,
+      "total_employees": 81968
     },
     "SD": {
       "name": "South Dakota",
@@ -281,8 +281,8 @@
       "name": "Tennessee",
       "agency": "Tennessee Department of Labor and Workforce Development",
       "source_url": "https://www.tn.gov/workforce/general-resources/major-publications0/major-publications-redirect/reports.html",
-      "total_records": 1072,
-      "total_employees": 122429
+      "total_records": 1073,
+      "total_employees": 122498
     },
     "TX": {
       "name": "Texas",
@@ -14046,6 +14046,42 @@
       "effective_date": "2027-01-02",
       "employees": 716,
       "layoff_type": "Closure",
+      "county": "",
+      "city": "Birmingham",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "AL",
+      "company": "CORIZON HEALTH",
+      "notice_date": "2018-02-05",
+      "effective_date": "2026-12-10",
+      "employees": 648,
+      "layoff_type": "Closing *",
+      "county": "",
+      "city": "State Wide",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "AL",
+      "company": "SEARS HOLDINGS",
+      "notice_date": "2009-02-28",
+      "effective_date": "2026-12-10",
+      "employees": 15,
+      "layoff_type": "Closing *",
+      "county": "",
+      "city": "Birmingham",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "AL",
+      "company": "URS CORPORATION",
+      "notice_date": "2010-01-22",
+      "effective_date": "2026-12-10",
+      "employees": 134,
+      "layoff_type": "Layoff *",
       "county": "",
       "city": "Birmingham",
       "address": "",
@@ -344345,18 +344381,6 @@
     },
     {
       "state": "IL",
-      "company": "BFG Supply Company, LLC",
-      "notice_date": "2026-08-24",
-      "effective_date": null,
-      "employees": 35,
-      "layoff_type": "Plant Closure",
-      "county": "Vermilion County",
-      "city": "Danville",
-      "address": "70 Eastgate Dr.",
-      "industry": "Wholesale Trade"
-    },
-    {
-      "state": "IL",
       "company": "Sumitomo Mitsui Banking Corporation",
       "notice_date": "2026-01-08",
       "effective_date": null,
@@ -344750,6 +344774,18 @@
       "city": "Crossville",
       "address": "1506 County Road 1900 N",
       "industry": "Utilities"
+    },
+    {
+      "state": "IL",
+      "company": "BFG Supply Company, LLC",
+      "notice_date": "2026-08-24",
+      "effective_date": null,
+      "employees": 5,
+      "layoff_type": "Plant Closure",
+      "county": "Vermilion County",
+      "city": "Danville",
+      "address": "70 Eastgate Dr.",
+      "industry": "Wholesale Trade"
     },
     {
       "state": "IN",
@@ -378358,6 +378394,42 @@
       "industry": ""
     },
     {
+      "state": "MA",
+      "company": "Merlin Labs, Inc.",
+      "notice_date": "2026-12-09",
+      "effective_date": "2027-02-06",
+      "employees": 87,
+      "layoff_type": "",
+      "county": "Boston",
+      "city": "Boston",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "MA",
+      "company": "RecSol Recovery Solutions, LLC - Massachusetts Alcohol and Substance Abuse Center",
+      "notice_date": "2026-12-07",
+      "effective_date": "2027-02-07",
+      "employees": 198,
+      "layoff_type": "",
+      "county": "Southeast",
+      "city": "Plymouth",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "MA",
+      "company": "The Catalight (\"Catalight\")",
+      "notice_date": "2026-12-05",
+      "effective_date": "2026-12-04",
+      "employees": 2,
+      "layoff_type": "",
+      "county": "Statewide",
+      "city": "Statewide",
+      "address": "",
+      "industry": ""
+    },
+    {
       "state": "MD",
       "company": "Taft Broadcasting, LLC",
       "notice_date": "2026-07-20",
@@ -403615,6 +403687,18 @@
       "industry": ""
     },
     {
+      "state": "MI",
+      "company": "The Catalight Foundation (Catalight)",
+      "notice_date": null,
+      "effective_date": null,
+      "employees": 1,
+      "layoff_type": "Permanent layoff",
+      "county": "Contra Costa",
+      "city": "",
+      "address": "2730 Shadelands Drive, Walnut Creek, CA 94598",
+      "industry": ""
+    },
+    {
       "state": "MN",
       "company": "Godiva Chocolatier Inc-Minnetonka",
       "notice_date": null,
@@ -418876,6 +418960,18 @@
       "county": "Wake",
       "city": "Cary",
       "address": "25 Fenton Main Street",
+      "industry": ""
+    },
+    {
+      "state": "NC",
+      "company": "iQor Holdings US LLC",
+      "notice_date": "2026-12-10",
+      "effective_date": "2027-02-28",
+      "employees": 536,
+      "layoff_type": "Layoff Permanent",
+      "county": "Mecklenburg",
+      "city": "Charlotte",
+      "address": "14401 Carowinds Blvd",
       "industry": ""
     },
     {
@@ -546080,6 +546176,18 @@
     },
     {
       "state": "OH",
+      "company": "Kroger Company",
+      "notice_date": "2026-12-10",
+      "effective_date": null,
+      "employees": 6,
+      "layoff_type": "Layoff",
+      "county": "Hamilton",
+      "city": "Blue Ash",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "OH",
       "company": "Marc Glassman, Inc.",
       "notice_date": "2023-01-03",
       "effective_date": "2023-03-06",
@@ -581275,6 +581383,18 @@
       "industry": ""
     },
     {
+      "state": "SC",
+      "company": "Dillard's",
+      "notice_date": "2026-12-09",
+      "effective_date": "2027-02-09",
+      "employees": 49,
+      "layoff_type": "Permanent Closure",
+      "county": "Charleston",
+      "city": "",
+      "address": "2066 Sam Rittenburg Rd., Charleston, SC 29407",
+      "industry": ""
+    },
+    {
       "state": "SD",
       "company": "Conduent",
       "notice_date": "2026-06-29",
@@ -593164,6 +593284,18 @@
       "employees": 177,
       "layoff_type": "",
       "county": "Monroe",
+      "city": "",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "TN",
+      "company": "AerCap Materials Inc.",
+      "notice_date": "2026-12-10",
+      "effective_date": "2027-02-07",
+      "employees": 69,
+      "layoff_type": "",
+      "county": "Shelby",
       "city": "",
       "address": "",
       "industry": ""
@@ -656151,7 +656283,7 @@
       "state": "VA",
       "company": "Haynes Furniture Company Inc.",
       "notice_date": "2026-10-30",
-      "effective_date": "2026-12-11",
+      "effective_date": "2026-12-12",
       "employees": 83,
       "layoff_type": "Closure",
       "county": "",

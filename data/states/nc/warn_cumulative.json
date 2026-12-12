@@ -1,9 +1,9 @@
 {
-  "total_records": 386,
-  "total_employees": 35938,
+  "total_records": 387,
+  "total_employees": 36474,
   "date_range_start": "2022-01-25",
-  "date_range_end": "2026-12-01",
-  "last_updated": "2026-12-11T05:21:27.039959+00:00",
+  "date_range_end": "2026-12-10",
+  "last_updated": "2026-12-12T05:06:31.716850+00:00",
   "source_url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports",
   "records": [
     {
@@ -4636,6 +4636,18 @@
       "county": "Wake",
       "city": "Cary",
       "address": "25 Fenton Main Street",
+      "industry": ""
+    },
+    {
+      "state": "NC",
+      "company": "iQor Holdings US LLC",
+      "notice_date": "2026-12-10",
+      "effective_date": "2027-02-28",
+      "employees": 536,
+      "layoff_type": "Layoff Permanent",
+      "county": "Mecklenburg",
+      "city": "Charlotte",
+      "address": "14401 Carowinds Blvd",
       "industry": ""
     }
   ]

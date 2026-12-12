@@ -1,9 +1,9 @@
 {
-  "total_records": 806,
-  "total_employees": 124425,
+  "total_records": 807,
+  "total_employees": 124426,
   "date_range_start": "2016-01-07",
   "date_range_end": "2024-11-15",
-  "last_updated": "2026-12-11T05:19:51.286815+00:00",
+  "last_updated": "2026-12-12T05:05:17.760761+00:00",
   "source_url": "https://www.michigan.gov/leo/bureaus-agencies/wd/data-public-notices/warn-notices",
   "records": [
     {
@@ -7681,6 +7681,18 @@
       "county": "Kalamazoo",
       "city": "",
       "address": "333 Portage St. #300, Kalamazoo, MI 49007",
+      "industry": ""
+    },
+    {
+      "state": "MI",
+      "company": "The Catalight Foundation (Catalight)",
+      "notice_date": null,
+      "effective_date": null,
+      "employees": 1,
+      "layoff_type": "Permanent layoff",
+      "county": "Contra Costa",
+      "city": "",
+      "address": "2730 Shadelands Drive, Walnut Creek, CA 94598",
       "industry": ""
     }
   ]

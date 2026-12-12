@@ -1,11 +1,23 @@
 {
-  "total_records": 105,
-  "total_employees": 15853,
+  "total_records": 106,
+  "total_employees": 16030,
   "date_range_start": "2025-01-21",
-  "date_range_end": "2026-12-07",
-  "last_updated": "2026-12-08T01:22:38.973675+00:00",
+  "date_range_end": "2026-12-08",
+  "last_updated": "2026-12-10T02:23:24.890451+00:00",
   "source_url": "https://www.tn.gov/workforce/general-resources/major-publications0/major-publications-redirect/reports.html",
   "records": [
+    {
+      "state": "TN",
+      "company": "Genera Energy Inc. and Vonore Fiber Products LLC",
+      "notice_date": "2026-12-08",
+      "effective_date": "2026-12-08",
+      "employees": 177,
+      "layoff_type": "",
+      "county": "Monroe",
+      "city": "",
+      "address": "",
+      "industry": ""
+    },
     {
       "state": "TN",
       "company": "Franke Foodservice System, Inc.",
@@ -20,7 +32,7 @@
     },
     {
       "state": "TN",
-      "company": "Genera Energy INC",
+      "company": "Genera Energy Inc.",
       "notice_date": "2026-12-01",
       "effective_date": null,
       "employees": 177,

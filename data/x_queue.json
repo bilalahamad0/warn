@@ -1,43 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T05:26:25.508084+00:00",
+  "updated_at": "2026-12-12T05:11:33.100892+00:00",
   "candidates": [
-    {
-      "id": "faebba0e2be6",
-      "created_at": "2026-11-11T19:26:01.261108+00:00",
-      "status": "expired",
-      "company": "childrens place distribution",
-      "display": "Children's Place Distribution",
-      "employees": 593,
-      "states": [
-        "AL"
-      ],
-      "per_state": {
-        "AL": 593
-      },
-      "sites": 1,
-      "card": {
-        "place": "Fort Payne, AL",
-        "effective": "Jan 5, 2027",
-        "employees": 593
-      },
-      "arm": "size",
-      "reason": "593 >= 250",
-      "text": "Children's Place Distribution filed a WARN notice for 593 job cuts in Fort Payne, AL.\n\nEffective Jan 5, 2027.\n\n#layoffs #Alabama",
-      "thread": [],
-      "weighted_len": 128,
-      "warnings": [],
-      "keys": [
-        "AL:Children's Place Distribution__2027-01-05__593"
-      ],
-      "approved_by": null,
-      "approved_at": null,
-      "rejected_reason": null,
-      "tweet_id": null,
-      "posted_at": null,
-      "attempts": 0,
-      "last_error": null
-    },
     {
       "id": "af236b50e1f7",
       "created_at": "2026-11-13T04:25:22.708662+00:00",
@@ -1203,7 +1167,7 @@
     {
       "id": "9f35132f1b55",
       "created_at": "2026-12-04T12:22:54.260726+00:00",
-      "status": "pending",
+      "status": "expired",
       "company": "FedEx",
       "display": "FedEx",
       "employees": 693,
@@ -1246,7 +1210,7 @@
     {
       "id": "e225ca918c48",
       "created_at": "2026-12-04T12:22:54.260761+00:00",
-      "status": "pending",
+      "status": "expired",
       "company": "CNH Industrial",
       "display": "CNH Industrial",
       "employees": 0,
@@ -1297,7 +1261,7 @@
     {
       "id": "694919cdf70c",
       "created_at": "2026-12-04T12:22:54.260784+00:00",
-      "status": "pending",
+      "status": "expired",
       "company": "General Mills",
       "display": "General Mills",
       "employees": 0,
@@ -1334,7 +1298,7 @@
     {
       "id": "4dd5a0a34e46",
       "created_at": "2026-12-04T12:22:54.260802+00:00",
-      "status": "pending",
+      "status": "expired",
       "company": "John Deere",
       "display": "John Deere",
       "employees": 0,
@@ -1380,7 +1344,7 @@
     {
       "id": "4a59e092b7e1",
       "created_at": "2026-12-04T12:22:54.260819+00:00",
-      "status": "pending",
+      "status": "expired",
       "company": "Principal Financial Group",
       "display": "Principal Financial Group",
       "employees": 0,
@@ -1416,7 +1380,7 @@
     {
       "id": "feeaf5e83dcc",
       "created_at": "2026-12-04T12:22:54.260838+00:00",
-      "status": "pending",
+      "status": "expired",
       "company": "Siemens",
       "display": "Siemens",
       "employees": 0,
@@ -1452,7 +1416,7 @@
     {
       "id": "a1f0ce8d8aeb",
       "created_at": "2026-12-04T12:22:54.260854+00:00",
-      "status": "pending",
+      "status": "expired",
       "company": "Transamerica",
       "display": "Transamerica",
       "employees": 0,
@@ -1488,7 +1452,7 @@
     {
       "id": "142ff82db5ce",
       "created_at": "2026-12-04T12:22:54.260871+00:00",
-      "status": "pending",
+      "status": "expired",
       "company": "Tyson Foods",
       "display": "Tyson Foods",
       "employees": 0,
@@ -1527,7 +1491,7 @@
     {
       "id": "f8dd1611b535",
       "created_at": "2026-12-04T12:22:54.260889+00:00",
-      "status": "pending",
+      "status": "expired",
       "company": "Wells Fargo",
       "display": "Wells Fargo",
       "employees": 0,
@@ -1574,7 +1538,7 @@
     {
       "id": "435510023972",
       "created_at": "2026-12-04T20:35:31.415251+00:00",
-      "status": "pending",
+      "status": "expired",
       "company": "enterprise community partners",
       "display": "Enterprise Community Partners, Inc.",
       "employees": 292,
@@ -1706,6 +1670,42 @@
       "warnings": [],
       "keys": [
         "CO:Amentum__2027-02-08__85"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "ea18551f26fa",
+      "created_at": "2026-12-12T05:11:33.100870+00:00",
+      "status": "pending",
+      "company": "iqor holdings us",
+      "display": "iQor Holdings US LLC",
+      "employees": 536,
+      "states": [
+        "NC"
+      ],
+      "per_state": {
+        "NC": 536
+      },
+      "sites": 1,
+      "card": {
+        "place": "Charlotte, Mecklenburg, NC",
+        "effective": "Feb 28, 2027",
+        "employees": 536
+      },
+      "arm": "size",
+      "reason": "536 >= 250",
+      "text": "iQor Holdings US LLC filed a WARN notice for 536 job cuts in Charlotte, Mecklenburg, NC.\n\nEffective Feb 28, 2027.\n\n#layoffs #NorthCarolina",
+      "thread": [],
+      "weighted_len": 138,
+      "warnings": [],
+      "keys": [
+        "NC:iQor Holdings US LLC__2027-02-28__536"
       ],
       "approved_by": null,
       "approved_at": null,
