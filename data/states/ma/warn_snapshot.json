@@ -1,9 +1,9 @@
 {
-  "total_records": 398,
-  "total_employees": 35578,
+  "total_records": 401,
+  "total_employees": 35865,
   "date_range_start": "2021-04-19",
-  "date_range_end": "2026-11-10",
-  "last_updated": "2026-12-11T05:17:50.183301+00:00",
+  "date_range_end": "2026-12-09",
+  "last_updated": "2026-12-12T05:03:14.821266+00:00",
   "source_url": "https://www.mass.gov/info-details/worker-adjustment-and-retraining-notification-act-warn",
   "records": [
     {
@@ -4479,6 +4479,42 @@
       "layoff_type": "",
       "county": "Southeast",
       "city": "Bridgewater",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "MA",
+      "company": "Merlin Labs, Inc.",
+      "notice_date": "2026-12-09",
+      "effective_date": "2027-02-06",
+      "employees": 87,
+      "layoff_type": "",
+      "county": "Boston",
+      "city": "Boston",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "MA",
+      "company": "RecSol Recovery Solutions, LLC - Massachusetts Alcohol and Substance Abuse Center",
+      "notice_date": "2026-12-07",
+      "effective_date": "2027-02-07",
+      "employees": 198,
+      "layoff_type": "",
+      "county": "Southeast",
+      "city": "Plymouth",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "MA",
+      "company": "The Catalight (\"Catalight\")",
+      "notice_date": "2026-12-05",
+      "effective_date": "2026-12-04",
+      "employees": 2,
+      "layoff_type": "",
+      "county": "Statewide",
+      "city": "Statewide",
       "address": "",
       "industry": ""
     },

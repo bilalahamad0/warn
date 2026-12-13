@@ -1,11 +1,23 @@
 {
-  "total_records": 823,
-  "total_employees": 120647,
+  "total_records": 824,
+  "total_employees": 120653,
   "date_range_start": "2017-01-09",
-  "date_range_end": "2026-12-05",
-  "last_updated": "2026-12-11T05:22:26.623476+00:00",
+  "date_range_end": "2026-12-10",
+  "last_updated": "2026-12-12T05:07:30.016095+00:00",
   "source_url": "https://jfs.ohio.gov/job-workforce-services/job-programs-and-services/submit-a-warn-notice/current-public-notices-of-layoffs-and-closures",
   "records": [
+    {
+      "state": "OH",
+      "company": "Kroger Company",
+      "notice_date": "2026-12-10",
+      "effective_date": null,
+      "employees": 6,
+      "layoff_type": "Layoff",
+      "county": "Hamilton",
+      "city": "Blue Ash",
+      "address": "",
+      "industry": ""
+    },
     {
       "state": "OH",
       "company": "Catalight",

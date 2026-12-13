@@ -1,11 +1,23 @@
 {
-  "total_records": 132,
-  "total_employees": 17397,
+  "total_records": 133,
+  "total_employees": 17398,
   "date_range_start": NaN,
   "date_range_end": NaN,
-  "last_updated": "2026-12-11T05:19:51.283344+00:00",
+  "last_updated": "2026-12-12T05:05:17.757055+00:00",
   "source_url": "https://www.michigan.gov/leo/bureaus-agencies/wd/data-public-notices/warn-notices",
   "records": [
+    {
+      "state": "MI",
+      "company": "The Catalight Foundation (Catalight)",
+      "notice_date": null,
+      "effective_date": null,
+      "employees": 1,
+      "layoff_type": "Permanent layoff",
+      "county": "Contra Costa",
+      "city": "",
+      "address": "2730 Shadelands Drive, Walnut Creek, CA 94598",
+      "industry": ""
+    },
     {
       "state": "MI",
       "company": "Eurofins Professional Scientific Services Midwest, LLC",
@@ -28,30 +40,6 @@
       "county": "Wayne",
       "city": "",
       "address": "1500 Euclid Ave., Detroit, MI 48211",
-      "industry": ""
-    },
-    {
-      "state": "MI",
-      "company": "Detroit Chassis, LLC",
-      "notice_date": null,
-      "effective_date": "2026-12-31",
-      "employees": 175,
-      "layoff_type": "Temporary layoff",
-      "county": "Wayne",
-      "city": "",
-      "address": "6501 Lynch Road, Detroit, MI 48234",
-      "industry": ""
-    },
-    {
-      "state": "MI",
-      "company": "ADAC Automotive",
-      "notice_date": null,
-      "effective_date": "2026-12-18",
-      "employees": 98,
-      "layoff_type": "Facility closure",
-      "county": "Ionia",
-      "city": "",
-      "address": "6138 Riverside Drive, Saranac, MI 48881",
       "industry": ""
     },
     {
@@ -80,6 +68,30 @@
     },
     {
       "state": "MI",
+      "company": "ADAC Automotive",
+      "notice_date": null,
+      "effective_date": "2026-12-18",
+      "employees": 98,
+      "layoff_type": "Facility closure",
+      "county": "Ionia",
+      "city": "",
+      "address": "6138 Riverside Drive, Saranac, MI 48881",
+      "industry": ""
+    },
+    {
+      "state": "MI",
+      "company": "Detroit Chassis, LLC",
+      "notice_date": null,
+      "effective_date": "2026-12-31",
+      "employees": 175,
+      "layoff_type": "Temporary layoff",
+      "county": "Wayne",
+      "city": "",
+      "address": "6501 Lynch Road, Detroit, MI 48234",
+      "industry": ""
+    },
+    {
+      "state": "MI",
       "company": "Sodexo, SDH Services West, LLC",
       "notice_date": null,
       "effective_date": "2026-12-31",
@@ -88,18 +100,6 @@
       "county": "Gratiot",
       "city": "",
       "address": "300 E. Warwick Drive, Alma, MI 48801",
-      "industry": ""
-    },
-    {
-      "state": "MI",
-      "company": "FKA Distributing Co., LLC",
-      "notice_date": null,
-      "effective_date": "2026-10-16",
-      "employees": 55,
-      "layoff_type": "Layoff",
-      "county": "Oakland",
-      "city": "",
-      "address": "3000 N. Pontiac Trail, Walled Lake, MI 48390",
       "industry": ""
     },
     {
@@ -116,14 +116,14 @@
     },
     {
       "state": "MI",
-      "company": "Mariella of Lake Orion",
+      "company": "FKA Distributing Co., LLC",
       "notice_date": null,
-      "effective_date": "2026-11-20",
+      "effective_date": "2026-10-16",
       "employees": 55,
-      "layoff_type": "Closure",
+      "layoff_type": "Layoff",
       "county": "Oakland",
       "city": "",
-      "address": "985 N. Lapeer Road, Lake Orion, MI 48362",
+      "address": "3000 N. Pontiac Trail, Walled Lake, MI 48390",
       "industry": ""
     },
     {
@@ -136,6 +136,18 @@
       "county": "Macomb",
       "city": "",
       "address": "29891 23 Mile Road, New Baltimore, MI 48047",
+      "industry": ""
+    },
+    {
+      "state": "MI",
+      "company": "Mariella of Lake Orion",
+      "notice_date": null,
+      "effective_date": "2026-11-20",
+      "employees": 55,
+      "layoff_type": "Closure",
+      "county": "Oakland",
+      "city": "",
+      "address": "985 N. Lapeer Road, Lake Orion, MI 48362",
       "industry": ""
     },
     {
@@ -176,18 +188,6 @@
     },
     {
       "state": "MI",
-      "company": "HealthEdge, d/b/a as UST HealthProof",
-      "notice_date": null,
-      "effective_date": "2026-12-01",
-      "employees": 53,
-      "layoff_type": "Permanent layoff",
-      "county": "Wayne",
-      "city": "",
-      "address": "160 West Fort St., 5th Floor, Detroit, MI 48226",
-      "industry": ""
-    },
-    {
-      "state": "MI",
       "company": "Lear Corporation",
       "notice_date": null,
       "effective_date": "2026-11-09",
@@ -196,6 +196,18 @@
       "county": "Macomb",
       "city": "",
       "address": "6450 Dobry Drive, Sterling Heights, MI 48314",
+      "industry": ""
+    },
+    {
+      "state": "MI",
+      "company": "HealthEdge, d/b/a as UST HealthProof",
+      "notice_date": null,
+      "effective_date": "2026-12-01",
+      "employees": 53,
+      "layoff_type": "Permanent layoff",
+      "county": "Wayne",
+      "city": "",
+      "address": "160 West Fort St., 5th Floor, Detroit, MI 48226",
       "industry": ""
     },
     {
@@ -380,18 +392,6 @@
     },
     {
       "state": "MI",
-      "company": "Navitas Systems, Inc.",
-      "notice_date": null,
-      "effective_date": "2026-07-11",
-      "employees": 82,
-      "layoff_type": "Facility closure",
-      "county": "Washtenaw",
-      "city": "",
-      "address": "4880 Venture Drive #100, Ann Arbor, MI 48108; 5451 Jackson Road, Ann Arbor, MI 48108; 5949 Jackson Road, Ann Arbor, MI 48108",
-      "industry": ""
-    },
-    {
-      "state": "MI",
       "company": "Menard Inc., d/b/a Menards",
       "notice_date": null,
       "effective_date": "2026-05-13",
@@ -400,6 +400,18 @@
       "county": "St. Joseph",
       "city": "",
       "address": "1001 Warner Drive, Three Rivers, MI 49093",
+      "industry": ""
+    },
+    {
+      "state": "MI",
+      "company": "Navitas Systems, Inc.",
+      "notice_date": null,
+      "effective_date": "2026-07-11",
+      "employees": 82,
+      "layoff_type": "Facility closure",
+      "county": "Washtenaw",
+      "city": "",
+      "address": "4880 Venture Drive #100, Ann Arbor, MI 48108; 5451 Jackson Road, Ann Arbor, MI 48108; 5949 Jackson Road, Ann Arbor, MI 48108",
       "industry": ""
     },
     {
@@ -500,18 +512,6 @@
     },
     {
       "state": "MI",
-      "company": "Siena Heights University",
-      "notice_date": null,
-      "effective_date": "2026-05-09",
-      "employees": 132,
-      "layoff_type": "Closure",
-      "county": "Lenawee",
-      "city": "Adrian",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "MI",
       "company": "Compass Group USA, Inc.",
       "notice_date": null,
       "effective_date": "2026-07-01",
@@ -519,6 +519,18 @@
       "layoff_type": "Layoff",
       "county": "",
       "city": "",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "MI",
+      "company": "Siena Heights University",
+      "notice_date": null,
+      "effective_date": "2026-05-09",
+      "employees": 132,
+      "layoff_type": "Closure",
+      "county": "Lenawee",
+      "city": "Adrian",
       "address": "",
       "industry": ""
     },

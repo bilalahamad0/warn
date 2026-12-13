@@ -1,11 +1,23 @@
 {
-  "total_records": 106,
-  "total_employees": 16030,
+  "total_records": 107,
+  "total_employees": 16099,
   "date_range_start": "2025-01-21",
-  "date_range_end": "2026-12-08",
-  "last_updated": "2026-12-10T02:23:24.890451+00:00",
+  "date_range_end": "2026-12-10",
+  "last_updated": "2026-12-12T05:07:49.170330+00:00",
   "source_url": "https://www.tn.gov/workforce/general-resources/major-publications0/major-publications-redirect/reports.html",
   "records": [
+    {
+      "state": "TN",
+      "company": "AerCap Materials Inc.",
+      "notice_date": "2026-12-10",
+      "effective_date": "2027-02-07",
+      "employees": 69,
+      "layoff_type": "",
+      "county": "Shelby",
+      "city": "",
+      "address": "",
+      "industry": ""
+    },
     {
       "state": "TN",
       "company": "Genera Energy Inc. and Vonore Fiber Products LLC",
