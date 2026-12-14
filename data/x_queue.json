@@ -1,43 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T03:56:03.145470+00:00",
+  "updated_at": "2026-12-14T03:24:11.478466+00:00",
   "candidates": [
-    {
-      "id": "af236b50e1f7",
-      "created_at": "2026-11-13T04:25:22.708662+00:00",
-      "status": "expired",
-      "company": "General Motors",
-      "display": "General Motors",
-      "employees": 506,
-      "states": [
-        "KS"
-      ],
-      "per_state": {
-        "KS": 506
-      },
-      "sites": 1,
-      "card": {
-        "place": "Kansas City, KS",
-        "effective": null,
-        "employees": 506
-      },
-      "arm": "size",
-      "reason": "506 >= 250",
-      "text": "General Motors filed a WARN notice for 506 job cuts in Kansas City, KS.\n\nEffective date not reported.\n\n#layoffs #Kansas",
-      "thread": [],
-      "weighted_len": 119,
-      "warnings": [],
-      "keys": [
-        "KS:General Motors__None__506"
-      ],
-      "approved_by": null,
-      "approved_at": null,
-      "rejected_reason": null,
-      "tweet_id": null,
-      "posted_at": null,
-      "attempts": 0,
-      "last_error": null
-    },
     {
       "id": "eb1c37dd5346",
       "created_at": "2026-11-16T21:50:20.331562+00:00",
@@ -1706,6 +1670,114 @@
       "warnings": [],
       "keys": [
         "NC:iQor Holdings US LLC__2027-02-28__536"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "86cabc3d1b12",
+      "created_at": "2026-12-14T03:24:11.478394+00:00",
+      "status": "pending",
+      "company": "wisk aero",
+      "display": "Wisk Aero LLC",
+      "employees": 477,
+      "states": [
+        "CA"
+      ],
+      "per_state": {
+        "CA": 477
+      },
+      "sites": 1,
+      "card": {
+        "place": "Santa Clara County, CA",
+        "effective": "Feb 2, 2027",
+        "employees": 477
+      },
+      "arm": "size",
+      "reason": "477 >= 250",
+      "text": "Wisk Aero LLC filed a WARN notice for 477 job cuts in Santa Clara County, CA.\n\nEffective Feb 2, 2027.\n\n#layoffs #California",
+      "thread": [],
+      "weighted_len": 123,
+      "warnings": [],
+      "keys": [
+        "CA:Wisk Aero LLC__2027-02-02__477"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "b10368e58de7",
+      "created_at": "2026-12-14T03:24:11.478432+00:00",
+      "status": "pending",
+      "company": "hv randall foods",
+      "display": "HV Randall Foods, LLC",
+      "employees": 317,
+      "states": [
+        "CA"
+      ],
+      "per_state": {
+        "CA": 317
+      },
+      "sites": 1,
+      "card": {
+        "place": "Los Angeles County, CA",
+        "effective": "Dec 2, 2026",
+        "employees": 317
+      },
+      "arm": "size",
+      "reason": "317 >= 250",
+      "text": "HV Randall Foods, LLC filed a WARN notice for 317 job cuts in Los Angeles County, CA.\n\nEffective Dec 2, 2026.\n\n#layoffs #California",
+      "thread": [],
+      "weighted_len": 131,
+      "warnings": [],
+      "keys": [
+        "CA:HV Randall Foods, LLC__2026-12-02__317"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "1af2a1dc96d9",
+      "created_at": "2026-12-14T03:24:11.478458+00:00",
+      "status": "pending",
+      "company": "Broadcom",
+      "display": "Broadcom",
+      "employees": 122,
+      "states": [
+        "CA"
+      ],
+      "per_state": {
+        "CA": 122
+      },
+      "sites": 1,
+      "card": {
+        "place": "Santa Clara County, CA",
+        "effective": "Feb 12, 2027",
+        "employees": 122
+      },
+      "arm": "tech",
+      "reason": "tech brand, 122 >= 25",
+      "text": "Broadcom filed a WARN notice for 122 job cuts in Santa Clara County, CA.\n\nEffective Feb 12, 2027.\n\n#layoffs #California",
+      "thread": [],
+      "weighted_len": 119,
+      "warnings": [],
+      "keys": [
+        "CA:Broadcom Inc.__2027-02-12__122"
       ],
       "approved_by": null,
       "approved_at": null,

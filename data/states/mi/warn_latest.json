@@ -3,7 +3,7 @@
   "total_employees": 17398,
   "date_range_start": NaN,
   "date_range_end": NaN,
-  "last_updated": "2026-12-13T03:49:26.531159+00:00",
+  "last_updated": "2026-12-14T03:14:50.693892+00:00",
   "source_url": "https://www.michigan.gov/leo/bureaus-agencies/wd/data-public-notices/warn-notices",
   "records": [
     {
@@ -44,6 +44,30 @@
     },
     {
       "state": "MI",
+      "company": "Detroit Chassis, LLC",
+      "notice_date": null,
+      "effective_date": "2026-12-31",
+      "employees": 175,
+      "layoff_type": "Temporary layoff",
+      "county": "Wayne",
+      "city": "",
+      "address": "6501 Lynch Road, Detroit, MI 48234",
+      "industry": ""
+    },
+    {
+      "state": "MI",
+      "company": "ADAC Automotive",
+      "notice_date": null,
+      "effective_date": "2026-12-18",
+      "employees": 98,
+      "layoff_type": "Facility closure",
+      "county": "Ionia",
+      "city": "",
+      "address": "6138 Riverside Drive, Saranac, MI 48881",
+      "industry": ""
+    },
+    {
+      "state": "MI",
       "company": "Family Endeavors, Inc.",
       "notice_date": null,
       "effective_date": "2026-12-31",
@@ -68,30 +92,6 @@
     },
     {
       "state": "MI",
-      "company": "ADAC Automotive",
-      "notice_date": null,
-      "effective_date": "2026-12-18",
-      "employees": 98,
-      "layoff_type": "Facility closure",
-      "county": "Ionia",
-      "city": "",
-      "address": "6138 Riverside Drive, Saranac, MI 48881",
-      "industry": ""
-    },
-    {
-      "state": "MI",
-      "company": "Detroit Chassis, LLC",
-      "notice_date": null,
-      "effective_date": "2026-12-31",
-      "employees": 175,
-      "layoff_type": "Temporary layoff",
-      "county": "Wayne",
-      "city": "",
-      "address": "6501 Lynch Road, Detroit, MI 48234",
-      "industry": ""
-    },
-    {
-      "state": "MI",
       "company": "Sodexo, SDH Services West, LLC",
       "notice_date": null,
       "effective_date": "2026-12-31",
@@ -100,18 +100,6 @@
       "county": "Gratiot",
       "city": "",
       "address": "300 E. Warwick Drive, Alma, MI 48801",
-      "industry": ""
-    },
-    {
-      "state": "MI",
-      "company": "Woodbridge Group -- Lansing",
-      "notice_date": null,
-      "effective_date": "2026-12-18",
-      "employees": 100,
-      "layoff_type": "Temporary layoff",
-      "county": "Eaton",
-      "city": "",
-      "address": "5640 Pierson Highway, Lansing, MI 48917",
       "industry": ""
     },
     {
@@ -128,14 +116,14 @@
     },
     {
       "state": "MI",
-      "company": "Salterra at Chesterfield",
+      "company": "Woodbridge Group -- Lansing",
       "notice_date": null,
-      "effective_date": "2026-11-20",
-      "employees": 46,
-      "layoff_type": "Closure",
-      "county": "Macomb",
+      "effective_date": "2026-12-18",
+      "employees": 100,
+      "layoff_type": "Temporary layoff",
+      "county": "Eaton",
       "city": "",
-      "address": "29891 23 Mile Road, New Baltimore, MI 48047",
+      "address": "5640 Pierson Highway, Lansing, MI 48917",
       "industry": ""
     },
     {
@@ -148,6 +136,18 @@
       "county": "Oakland",
       "city": "",
       "address": "985 N. Lapeer Road, Lake Orion, MI 48362",
+      "industry": ""
+    },
+    {
+      "state": "MI",
+      "company": "Salterra at Chesterfield",
+      "notice_date": null,
+      "effective_date": "2026-11-20",
+      "employees": 46,
+      "layoff_type": "Closure",
+      "county": "Macomb",
+      "city": "",
+      "address": "29891 23 Mile Road, New Baltimore, MI 48047",
       "industry": ""
     },
     {
@@ -188,18 +188,6 @@
     },
     {
       "state": "MI",
-      "company": "Lear Corporation",
-      "notice_date": null,
-      "effective_date": "2026-11-09",
-      "employees": 67,
-      "layoff_type": "Facility closure",
-      "county": "Macomb",
-      "city": "",
-      "address": "6450 Dobry Drive, Sterling Heights, MI 48314",
-      "industry": ""
-    },
-    {
-      "state": "MI",
       "company": "HealthEdge, d/b/a as UST HealthProof",
       "notice_date": null,
       "effective_date": "2026-12-01",
@@ -208,6 +196,18 @@
       "county": "Wayne",
       "city": "",
       "address": "160 West Fort St., 5th Floor, Detroit, MI 48226",
+      "industry": ""
+    },
+    {
+      "state": "MI",
+      "company": "Lear Corporation",
+      "notice_date": null,
+      "effective_date": "2026-11-09",
+      "employees": 67,
+      "layoff_type": "Facility closure",
+      "county": "Macomb",
+      "city": "",
+      "address": "6450 Dobry Drive, Sterling Heights, MI 48314",
       "industry": ""
     },
     {
@@ -392,18 +392,6 @@
     },
     {
       "state": "MI",
-      "company": "Menard Inc., d/b/a Menards",
-      "notice_date": null,
-      "effective_date": "2026-05-13",
-      "employees": 68,
-      "layoff_type": "Temporary layoff",
-      "county": "St. Joseph",
-      "city": "",
-      "address": "1001 Warner Drive, Three Rivers, MI 49093",
-      "industry": ""
-    },
-    {
-      "state": "MI",
       "company": "Navitas Systems, Inc.",
       "notice_date": null,
       "effective_date": "2026-07-11",
@@ -412,6 +400,18 @@
       "county": "Washtenaw",
       "city": "",
       "address": "4880 Venture Drive #100, Ann Arbor, MI 48108; 5451 Jackson Road, Ann Arbor, MI 48108; 5949 Jackson Road, Ann Arbor, MI 48108",
+      "industry": ""
+    },
+    {
+      "state": "MI",
+      "company": "Menard Inc., d/b/a Menards",
+      "notice_date": null,
+      "effective_date": "2026-05-13",
+      "employees": 68,
+      "layoff_type": "Temporary layoff",
+      "county": "St. Joseph",
+      "city": "",
+      "address": "1001 Warner Drive, Three Rivers, MI 49093",
       "industry": ""
     },
     {
@@ -512,18 +512,6 @@
     },
     {
       "state": "MI",
-      "company": "Compass Group USA, Inc.",
-      "notice_date": null,
-      "effective_date": "2026-07-01",
-      "employees": 262,
-      "layoff_type": "Layoff",
-      "county": "",
-      "city": "",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "MI",
       "company": "Siena Heights University",
       "notice_date": null,
       "effective_date": "2026-05-09",
@@ -531,6 +519,18 @@
       "layoff_type": "Closure",
       "county": "Lenawee",
       "city": "Adrian",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "MI",
+      "company": "Compass Group USA, Inc.",
+      "notice_date": null,
+      "effective_date": "2026-07-01",
+      "employees": 262,
+      "layoff_type": "Layoff",
+      "county": "",
+      "city": "",
       "address": "",
       "industry": ""
     },
@@ -596,18 +596,6 @@
     },
     {
       "state": "MI",
-      "company": "Grouper Acquisition Company, Inc.",
-      "notice_date": null,
-      "effective_date": "2026-03-31",
-      "employees": 160,
-      "layoff_type": "Company closure",
-      "county": "Kalamazoo",
-      "city": "Galesburg",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "MI",
       "company": "GMRI, Inc., d/b/a Bahama Breeze",
       "notice_date": null,
       "effective_date": "2026-04-05",
@@ -615,6 +603,18 @@
       "layoff_type": "Company closure",
       "county": "Wayne",
       "city": "Livonia",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "MI",
+      "company": "Grouper Acquisition Company, Inc.",
+      "notice_date": null,
+      "effective_date": "2026-03-31",
+      "employees": 160,
+      "layoff_type": "Company closure",
+      "county": "Kalamazoo",
+      "city": "Galesburg",
       "address": "",
       "industry": ""
     },
@@ -704,6 +704,18 @@
     },
     {
       "state": "MI",
+      "company": "Oakland Stamping LLC, d/b/a AUTOKINITON",
+      "notice_date": null,
+      "effective_date": "2025-12-05",
+      "employees": 201,
+      "layoff_type": "Facility closure",
+      "county": "Wayne",
+      "city": "Detroit",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "MI",
       "company": "Factory ZERO Detroit-Hamtramck Assembly Center",
       "notice_date": null,
       "effective_date": "2026-01-05",
@@ -723,18 +735,6 @@
       "layoff_type": "Layoff",
       "county": "Kent",
       "city": "Wyoming",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "MI",
-      "company": "Oakland Stamping LLC, d/b/a AUTOKINITON",
-      "notice_date": null,
-      "effective_date": "2025-12-05",
-      "employees": 201,
-      "layoff_type": "Facility closure",
-      "county": "Wayne",
-      "city": "Detroit",
       "address": "",
       "industry": ""
     },
@@ -803,30 +803,6 @@
       "company": "Freudenberg Battery Power Systems, LLC",
       "notice_date": null,
       "effective_date": "2025-12-29",
-      "employees": 83,
-      "layoff_type": "Company closure",
-      "county": "Oakland",
-      "city": "Auburn Hills",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "MI",
-      "company": "XALT Energy MI, LLC",
-      "notice_date": null,
-      "effective_date": "2025-12-29",
-      "employees": 11,
-      "layoff_type": "Company closure",
-      "county": "Oakland",
-      "city": "Auburn Hills",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "MI",
-      "company": "Freudenberg Battery Power Systems, LLC",
-      "notice_date": null,
-      "effective_date": "2025-12-29",
       "employees": 107,
       "layoff_type": "Permanent closure",
       "county": "Midland",
@@ -844,6 +820,30 @@
       "county": "Midland",
       "city": "",
       "address": "2700 South Saginaw Road, Midland, MI 48640",
+      "industry": ""
+    },
+    {
+      "state": "MI",
+      "company": "Freudenberg Battery Power Systems, LLC",
+      "notice_date": null,
+      "effective_date": "2025-12-29",
+      "employees": 83,
+      "layoff_type": "Company closure",
+      "county": "Oakland",
+      "city": "Auburn Hills",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "MI",
+      "company": "XALT Energy MI, LLC",
+      "notice_date": null,
+      "effective_date": "2025-12-29",
+      "employees": 11,
+      "layoff_type": "Company closure",
+      "county": "Oakland",
+      "city": "Auburn Hills",
+      "address": "",
       "industry": ""
     },
     {

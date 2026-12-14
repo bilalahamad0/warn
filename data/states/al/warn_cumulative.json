@@ -1,9 +1,9 @@
 {
-  "total_records": 1080,
+  "total_records": 1081,
   "total_employees": 184694,
   "date_range_start": "1998-07-14",
   "date_range_end": "2026-12-08",
-  "last_updated": "2026-12-13T03:29:35.676704+00:00",
+  "last_updated": "2026-12-14T02:51:50.131435+00:00",
   "source_url": "https://workforce.alabama.gov/warn-list/",
   "records": [
     {
@@ -12963,6 +12963,18 @@
       "layoff_type": "Layoff *",
       "county": "",
       "city": "Birmingham",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "AL",
+      "company": "'navigator'",
+      "notice_date": null,
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "'296289SxEOiX'",
+      "county": "",
+      "city": "'1880312dSAaKC'",
       "address": "",
       "industry": ""
     }
