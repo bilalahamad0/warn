@@ -1,51 +1,52 @@
 # WARN Layoff Monitor — Diff Report
 
-**Generated:** 2026-12-14 03:23:25 UTC
+**Generated:** 2026-12-15 09:32:07 UTC
 
 ---
 ## 📊 Data Comparison (Latest vs Snapshot)
 
 | Metric | Snapshot | Latest | Δ |
 |--------|----------|--------|---|
-| Total records | 36 | 634 | +595/+0 |
-| Total employees | 2,560 | 35,702 | +33,142 |
+| Total records | 634 | 36 | +0/+595 |
+| Total employees | 35,702 | 2,560 | -33,142 |
 
-### ✅ New Entries (595 records)
+### ✅ No new entries.
 
-| Company | Employees | Effective Date | County |
-|---------|-----------|----------------|--------|
-| AEG Management Oakland LLC | 1,605 | 2026-12-31 | Alameda County |
-| Covenant Aviation Security, LLC | 1,279 | 2026-11-30 | San Francisco County |
-| Dreyer's Grand Ice Cream | 1,095 | 2026-12-19 | Kern County |
-| 24Hr Homecare | 875 | 2026-12-17 | Los Angeles County |
-| Ojai Valley Inn | 751 | 2027-01-04 | Ventura County |
-| 24Hr Homecare, LLC | 738 | 2026-09-15 | Los Angeles County |
-| Fender Musical Instruments Corporation | 533 | 2026-12-14 | Riverside County |
-| Wisk Aero LLC | 477 | 2027-02-02 | Santa Clara County |
-| Dreyer's Grand Ice Cream | 448 | 2026-12-19 | Tulare County |
-| Qualcomm Incorporated | 442 | 2027-01-12 | San Diego County |
-| Randstad Inhouse Services, LLC (Dreyer's) | 426 | 2026-11-19 | Kern County |
-| Dole Packaged Foods LLC | 404 | 2027-01-20 | Merced County |
-| Jabil Inc. | 382 | 2026-11-23 | Santa Clara County |
-| Straub Distributing Company | 329 | 2026-01-22 | Orange County |
-| CANUS Services LLC | 326 | 2027-01-25 | Orange County |
-| Visa | 320 | 2026-10-01 | San Mateo County |
-| HV Randall Foods, LLC | 317 | 2026-12-02 | Los Angeles County |
-| Oracle America, Inc. | 279 | 2026-11-13 | San Mateo County |
-| Netflix, Inc. | 267 | 2026-09-14 | Los Angeles County |
-| PayPal | 251 | 2026-10-30 | Santa Clara County |
+### ❌ Removed Entries (595 records)
+
+| Company | Employees | Effective Date |
+|---------|-----------|----------------|
+| AEG Management Oakland LLC | 1,605 | 2026-12-31 |
+| Covenant Aviation Security, LLC | 1,279 | 2026-11-30 |
+| Dreyer's Grand Ice Cream | 1,095 | 2026-12-19 |
+| 24Hr Homecare | 875 | 2026-12-17 |
+| Ojai Valley Inn | 751 | 2027-01-04 |
+| 24Hr Homecare, LLC | 738 | 2026-09-15 |
+| Fender Musical Instruments Corporation | 533 | 2026-12-14 |
+| Wisk Aero LLC | 477 | 2027-02-02 |
+| Dreyer's Grand Ice Cream | 448 | 2026-12-19 |
+| Qualcomm Incorporated | 442 | 2027-01-12 |
+| Randstad Inhouse Services, LLC (Dreyer's) | 426 | 2026-11-19 |
+| Dole Packaged Foods LLC | 404 | 2027-01-20 |
+| Jabil Inc. | 382 | 2026-11-23 |
+| Straub Distributing Company | 329 | 2026-01-22 |
+| CANUS Services LLC | 326 | 2027-01-25 |
+| Visa | 320 | 2026-10-01 |
+| HV Randall Foods, LLC | 317 | 2026-12-02 |
+| Oracle America, Inc. | 279 | 2026-11-13 |
+| Netflix, Inc. | 267 | 2026-09-14 |
+| PayPal | 251 | 2026-10-30 |
 
 ---
 ## 📁 File vs Git Comparison
 
-- **Local `file.xlsx` hash:** `85dc4a1596f62fe3c9edf3cf643cbae8`
+- **Local `file.xlsx` hash:** `2c73db1b759812982a57b17b77afa3c5`
 - **Committed hash:**          `2c73db1b759812982a57b17b77afa3c5`
-- 🔴 **Local file differs from committed version**
+- ✅ Local file matches committed version
 
 **Git status:**
 ```
 M data/changelog.jsonl
- M data/meta.json
  M data/states/ak/changelog.jsonl
  M data/states/ak/warn_cumulative.json
  M data/states/ak/warn_latest.json
@@ -65,6 +66,11 @@ M data/changelog.jsonl
  M data/states/co/warn_cumulative.json
  M data/states/co/warn_latest.json
  M data/states/co/warn_snapshot.json
+ M data/states/ct/changelog.jsonl
+ M data/states/ct/meta.json
+ M data/states/ct/warn_cumulative.json
+ M data/states/ct/warn_latest.json
+ M data/states/ct/warn_snapshot.json
  M data/states/de/changelog.jsonl
  M data/states/de/meta.json
  M data/states/de/warn_cumulative.json
@@ -98,6 +104,12 @@ M data/changelog.jsonl
  M data/states/ks/warn_cumulative.json
  M data/states/ks/warn_latest.json
  M data/states/ks/warn_snapshot.json
+ M data/states/ky/changelog.jsonl
+ M data/states/ky/meta.json
+ M data/states/ky/raw_download
+ M data/states/ky/warn_cumulative.json
+ M data/states/ky/warn_latest.json
+ M data/states/ky/warn_snapshot.json
  M data/states/la/changelog.jsonl
  M data/states/la/meta.json
  M data/states/la/warn_cumulative.json
@@ -105,6 +117,7 @@ M data/changelog.jsonl
  M data/states/la/warn_snapshot.json
  M data/states/ma/changelog.jsonl
  M data/states/ma/meta.json
+ M data/states/ma/raw_download.csv
  M data/states/ma/warn_cumulative.json
  M data/states/ma/warn_latest.json
  M data/states/ma/warn_snapshot.json
@@ -115,12 +128,12 @@ M data/changelog.jsonl
  M data/states/md/warn_snapshot.json
  M data/states/me/changelog.jsonl
  M data/states/me/meta.json
+ M data/states/me/raw_download
  M data/states/me/warn_cumulative.json
  M data/states/me/warn_latest.json
  M data/states/me/warn_snapshot.json
  M data/states/mi/changelog.jsonl
  M data/states/mi/meta.json
- M data/states/mi/raw_download
  M data/states/mi/warn_cumulative.json
  M data/states/mi/warn_latest.json
  M data/states/mi/warn_snapshot.json
@@ -129,10 +142,10 @@ M data/changelog.jsonl
  M data/states/mn/warn_cumulative.json
  M data/states/mn/warn_latest.json
  M data/states/mn/warn_snapshot.json
- M data/states/ms/changelog.jsonl
- M data/states/ms/warn_cumulative.json
- M data/states/ms/warn_latest.json
- M data/states/ms/warn_snapshot.json
+ M data/states/mt/changelog.jsonl
+ M data/states/mt/warn_cumulative.json
+ M data/states/mt/warn_latest.json
+ M data/states/mt/warn_snapshot.json
  M data/states/nc/changelog.jsonl
  M data/states/nc/meta.json
  M data/states/nc/warn_cumulative.json
@@ -153,6 +166,11 @@ M data/changelog.jsonl
  M data/states/nj/warn_cumulative.json
  M data/states/nj/warn_latest.json
  M data/states/nj/warn_snapshot.json
+ M data/states/nm/changelog.jsonl
+ M data/states/nm/meta.json
+ M data/states/nm/warn_cumulative.json
+ M data/states/nm/warn_latest.json
+ M data/states/nm/warn_snapshot.json
  M data/states/ny/changelog.jsonl
  M data/states/ny/meta.json
  M data/states/ny/warn_cumulative.json
@@ -202,12 +220,6 @@ M data/changelog.jsonl
  M data/states/ut/warn_cumulative.json
  M data/states/ut/warn_latest.json
  M data/states/ut/warn_snapshot.json
- M data/states/va/changelog.jsonl
- M data/states/va/meta.json
- M data/states/va/raw_download
- M data/states/va/warn_cumulative.json
- M data/states/va/warn_latest.json
- M data/states/va/warn_snapshot.json
  M data/states/vt/changelog.jsonl
  M data/states/vt/meta.json
  M data/states/vt/warn_cumulative.json
@@ -215,6 +227,7 @@ M data/changelog.jsonl
  M data/states/vt/warn_snapshot.json
  M data/states/wa/changelog.jsonl
  M data/states/wa/meta.json
+ M data/states/wa/raw_download
  M data/states/wa/warn_cumulative.json
  M data/states/wa/warn_latest.json
  M data/states/wa/warn_snapshot.json
@@ -231,21 +244,21 @@ M data/changelog.jsonl
  M data/warn_cumulative.json
  M data/warn_latest.json
  M data/warn_snapshot.json
- M file.xlsx
 ```
 
 **Recent commits:**
 ```
+019776d2b auto: WARN data update [skip ci]
 37e68501a chore: weekly AI metrics update [skip actions]
 4f66a5466 auto: WARN data update [skip ci]
 89ce07ce5 auto: WARN data update [skip ci]
 6e543abaf auto: WARN data update [skip ci]
-98c18ea96 chore(ai): refresh measured AI tokens, PR data & derived metrics (2026-12-10) [skip actions]
 ```
 
 ---
 ## 📋 Recent Changelog (last 10 runs)
 
+- `2026-12-15T09:16:46.964172+00:00` — +0 added, -598 removed, 0 employees (new)
 - `2026-12-14T03:01:20.125902+00:00` — +16 added, -0 removed, 1,340 employees (new)
 - `2026-12-08T01:10:03.860105+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-12-07T05:13:44.123500+00:00` — +0 added, -0 removed, 0 employees (new)
@@ -255,4 +268,3 @@ M data/changelog.jsonl
 - `2026-12-05T05:14:44.744582+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-12-04T20:18:51.694418+00:00` — +0 added, -583 removed, 0 employees (new)
 - `2026-12-04T12:07:14.770853+00:00` — +17 added, -0 removed, 1,483 employees (new)
-- `2026-12-03T14:15:36.601844+00:00` — +0 added, -567 removed, 0 employees (new)

@@ -1,9 +1,9 @@
 {
-  "total_records": 1245,
-  "total_employees": 157459,
+  "total_records": 1246,
+  "total_employees": 157528,
   "date_range_start": "1998-10-02",
-  "date_range_end": "2026-11-13",
-  "last_updated": "2026-12-09T08:42:46.726191+00:00",
+  "date_range_end": "2026-12-03",
+  "last_updated": "2026-12-15T09:24:07.436443+00:00",
   "source_url": "https://kyworks.ky.gov/Services/Pages/Rapid-Response-Layoffs-and-Closures.aspx",
   "records": [
     {
@@ -14159,6 +14159,18 @@
       "city": "",
       "address": "",
       "industry": "622110"
+    },
+    {
+      "state": "KY",
+      "company": "Amentum Services, Inc.",
+      "notice_date": "2026-12-03",
+      "effective_date": "2027-03-01",
+      "employees": 69,
+      "layoff_type": "Layoff",
+      "county": "Christian",
+      "city": "",
+      "address": "",
+      "industry": ""
     }
   ]
 }

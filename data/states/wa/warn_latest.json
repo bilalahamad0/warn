@@ -1,11 +1,23 @@
 {
-  "total_records": 1561,
-  "total_employees": 253416,
+  "total_records": 1562,
+  "total_employees": 254251,
   "date_range_start": "2004-01-12",
-  "date_range_end": "2026-12-08",
-  "last_updated": "2026-12-14T03:23:20.974583+00:00",
+  "date_range_end": "2026-12-10",
+  "last_updated": "2026-12-15T09:32:02.449698+00:00",
   "source_url": "https://fortress.wa.gov/esd/file/warn/Public/SearchWARN.aspx",
   "records": [
+    {
+      "state": "WA",
+      "company": "Boeing",
+      "notice_date": "2026-12-10",
+      "effective_date": "2027-01-22",
+      "employees": 835,
+      "layoff_type": "Layoff Permanent",
+      "county": "",
+      "city": "Puget Sound",
+      "address": "",
+      "industry": ""
+    },
     {
       "state": "WA",
       "company": "Silgan Unicep Packaging LLC",

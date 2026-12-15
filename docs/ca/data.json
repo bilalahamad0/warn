@@ -2,7 +2,7 @@
   "scope": "ca",
   "state": "CA",
   "coverage_start": "2025-01-01",
-  "last_updated": "2026-12-14T03:23:25.541434+00:00",
+  "last_updated": "2026-12-15T09:32:07.882421+00:00",
   "source_url": "https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn_report1.xlsx",
   "total_records": 2236,
   "total_employees": 125406,
@@ -20,7 +20,7 @@
       "address": "4115 Spencer Street  Torrance CA 90503",
       "industry": "48-49 Transportation and Warehousing",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "Sapporo U.S.A.",
@@ -33,7 +33,7 @@
       "address": "2005 Harmony Grove Rd.  Escondido CA 92029",
       "industry": "42 Wholesale Trade",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "Vevo, LLC",
@@ -46,7 +46,7 @@
       "address": "13160 Mindanao Way, Ste. 100B  Marina Del Rey CA 90292",
       "industry": "51 Information",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "Wisk Aero LLC",
@@ -59,7 +59,7 @@
       "address": "2700 Broderick Way  Mountain View CA 94043",
       "industry": "31-33 Manufacturing",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "Archer Aviation Inc. (190 W. Tasman Drive)",
@@ -72,7 +72,7 @@
       "address": "190 W. Tasman Drive  San Jose CA 95134",
       "industry": "31-33 Manufacturing",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "Archer Aviation Inc. (210 W. Tasman Drive)",
@@ -85,7 +85,7 @@
       "address": "210 W. Tasman Drive  San Jose CA 95134",
       "industry": "31-33 Manufacturing",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "Archer Aviation Inc. (77 Rio Robles Rd.)",
@@ -98,7 +98,7 @@
       "address": "77 Rio Robles Rd.  San Jose CA 95134",
       "industry": "31-33 Manufacturing",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "Archer Aviation Inc. (Remote)",
@@ -111,7 +111,7 @@
       "address": "77 Rio Robles Rd. (Remote)  San Jose CA 95134",
       "industry": "31-33 Manufacturing",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "Archer Aviation Inc. (10 Tasman Drive)",
@@ -124,7 +124,7 @@
       "address": "10 Tasman Drive  San Jose CA 95134",
       "industry": "31-33 Manufacturing",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "FlatironDragados",
@@ -137,7 +137,7 @@
       "address": "1775 Park St. building 75  Selma CA 93662",
       "industry": "23 Construction",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "Newark Group, Inc. (Greif)",
@@ -150,7 +150,7 @@
       "address": "800B W Church St  Stockton CA 95203",
       "industry": "31-33 Manufacturing",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "Broadcom Inc.",
@@ -163,7 +163,7 @@
       "address": "3421 Hillview Ave.  Palo Alto CA 94304",
       "industry": "31-33 Manufacturing",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "Roseville Facial Plastic Surgery",
@@ -215,7 +215,7 @@
       "address": "777 South Santa Fe Avenue  Los Angeles CA 90021",
       "industry": "51 Information",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "Securitas",
@@ -228,7 +228,7 @@
       "address": "2945 Townsgate Road, Suite 200  Thousand Oaks CA 91362",
       "industry": "56 Administrative and Support and Waste Management and Remediation",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "National Distbribution Centers, LLC",
@@ -267,7 +267,7 @@
       "address": "1000 W. 190th Street  Torrance CA 90502",
       "industry": "48-49 Transportation and Warehousing",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "Psychemedics Corporation",
@@ -449,7 +449,7 @@
       "address": "2905 East 50th Street  Vernon CA 90058",
       "industry": "31-33 Manufacturing",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "DesigneRx Pharmaceuticals, Inc.",

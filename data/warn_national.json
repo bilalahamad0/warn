@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-14T03:23:25.541434+00:00",
+  "last_updated": "2026-12-15T09:32:07.882421+00:00",
   "states_live": 47,
-  "total_records": 61307,
-  "total_employees": 6549967,
+  "total_records": 61311,
+  "total_employees": 6551137,
   "states": {
     "AK": {
       "name": "Alaska",
@@ -100,7 +100,7 @@
       "agency": "Illinois Department of Commerce and Economic Opportunity",
       "source_url": "https://apps.illinoisworknet.com/iebs/api/public/export?search=&layoffTypes=&trade=0&dateReportedStart=Invalid%20Date&dateReportedEnd=Invalid%20Date&statuses=4&reasons=&eventCauses=&naicsCodes=1&naicIndustries=&naics=&unionsInvolved=0&geolocation=1&cities=&counties=&lwias=&includeAdditionalLwias=false&edrs=&lat=0&lng=0&distance=.5&memberType=1&users=&accessList=&bookmarked=false",
       "total_records": 4905,
-      "total_employees": 677088
+      "total_employees": 677051
     },
     "IN": {
       "name": "Indiana",
@@ -120,8 +120,8 @@
       "name": "Kentucky",
       "agency": "Kentucky Career Center (Education & Labor Cabinet)",
       "source_url": "https://kyworks.ky.gov/Services/Pages/Rapid-Response-Layoffs-and-Closures.aspx",
-      "total_records": 1245,
-      "total_employees": 157459
+      "total_records": 1246,
+      "total_employees": 157528
     },
     "LA": {
       "name": "Louisiana",
@@ -134,8 +134,8 @@
       "name": "Massachusetts",
       "agency": "Massachusetts Executive Office of Labor and Workforce Development",
       "source_url": "https://www.mass.gov/info-details/worker-adjustment-and-retraining-notification-act-warn",
-      "total_records": 401,
-      "total_employees": 35865
+      "total_records": 402,
+      "total_employees": 36162
     },
     "MD": {
       "name": "Maryland",
@@ -197,8 +197,8 @@
       "name": "Nebraska",
       "agency": "Nebraska Department of Labor",
       "source_url": "https://dol.nebraska.gov/ReemploymentServices/LayoffServices/LayoffsAndDownsizingWARN",
-      "total_records": 1040,
-      "total_employees": 45814
+      "total_records": 1041,
+      "total_employees": 45820
     },
     "NJ": {
       "name": "New Jersey",
@@ -316,8 +316,8 @@
       "name": "Washington",
       "agency": "Washington Employment Security Department",
       "source_url": "https://fortress.wa.gov/esd/file/warn/Public/SearchWARN.aspx",
-      "total_records": 1563,
-      "total_employees": 253674
+      "total_records": 1564,
+      "total_employees": 254509
     },
     "WI": {
       "name": "Wisconsin",
@@ -344573,18 +344573,6 @@
     },
     {
       "state": "IL",
-      "company": "MAT HOLDINGS INC.",
-      "notice_date": "2026-08-25",
-      "effective_date": null,
-      "employees": 97,
-      "layoff_type": "Plant Closure",
-      "county": "Will County",
-      "city": "Romeoville",
-      "address": "821 W Bluff Rd",
-      "industry": "Management of Companies and Enterprises"
-    },
-    {
-      "state": "IL",
       "company": "Sumitomo Mitsui Banking Corporation",
       "notice_date": "2026-01-08",
       "effective_date": null,
@@ -344726,18 +344714,6 @@
       "city": "Schaumburg",
       "address": "1750 East Golf Rd., Suite 240",
       "industry": "Finance and Insurance"
-    },
-    {
-      "state": "IL",
-      "company": "T-Mobile USA, Inc.",
-      "notice_date": "2026-01-30",
-      "effective_date": null,
-      "employees": 342,
-      "layoff_type": "Mass Layoff",
-      "county": "Cook County",
-      "city": "Schaumburg",
-      "address": "50 Commerce Dr., Suite 130",
-      "industry": "Information"
     },
     {
       "state": "IL",
@@ -344990,6 +344966,30 @@
       "city": "Danville",
       "address": "70 Eastgate Dr.",
       "industry": "Wholesale Trade"
+    },
+    {
+      "state": "IL",
+      "company": "T-Mobile USA, Inc.",
+      "notice_date": "2026-01-30",
+      "effective_date": null,
+      "employees": 358,
+      "layoff_type": "Mass Layoff",
+      "county": "Cook County",
+      "city": "Schaumburg",
+      "address": "50 Commerce Dr., Suite 130",
+      "industry": "Information"
+    },
+    {
+      "state": "IL",
+      "company": "MAT HOLDINGS INC.",
+      "notice_date": "2026-08-25",
+      "effective_date": null,
+      "employees": 44,
+      "layoff_type": "Plant Closure",
+      "county": "Will County",
+      "city": "Romeoville",
+      "address": "821 W Bluff Rd",
+      "industry": "Management of Companies and Enterprises"
     },
     {
       "state": "IN",
@@ -373282,6 +373282,18 @@
       "industry": "622110"
     },
     {
+      "state": "KY",
+      "company": "Amentum Services, Inc.",
+      "notice_date": "2026-12-03",
+      "effective_date": "2027-03-01",
+      "employees": 69,
+      "layoff_type": "Layoff",
+      "county": "Christian",
+      "city": "",
+      "address": "",
+      "industry": ""
+    },
+    {
       "state": "LA",
       "company": "Dr. Reddy\u2019s Laboratories",
       "notice_date": "2025-01-07",
@@ -378630,6 +378642,18 @@
       "layoff_type": "",
       "county": "Statewide",
       "city": "Statewide",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "MA",
+      "company": "Commowealth Equity Services, LLC (Commonwealth)",
+      "notice_date": "2026-12-11",
+      "effective_date": "2026-02-12",
+      "employees": 297,
+      "layoff_type": "",
+      "county": "Metro Southwest",
+      "city": "Waltham",
       "address": "",
       "industry": ""
     },
@@ -432303,6 +432327,18 @@
       "layoff_type": "",
       "county": "",
       "city": "Remote",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NE",
+      "company": "Eurofins",
+      "notice_date": "2026-12-04",
+      "effective_date": null,
+      "employees": 6,
+      "layoff_type": "",
+      "county": "",
+      "city": "Lincoln",
       "address": "",
       "industry": ""
     },
@@ -675716,6 +675752,18 @@
       "layoff_type": "Closure Permanent",
       "county": "",
       "city": "Spokane",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "WA",
+      "company": "Boeing",
+      "notice_date": "2026-12-10",
+      "effective_date": "2027-01-22",
+      "employees": 835,
+      "layoff_type": "Layoff Permanent",
+      "county": "",
+      "city": "Puget Sound",
       "address": "",
       "industry": ""
     },

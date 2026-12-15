@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T03:24:11.478466+00:00",
+  "updated_at": "2026-12-15T09:33:05.003120+00:00",
   "candidates": [
     {
       "id": "eb1c37dd5346",
@@ -1778,6 +1778,114 @@
       "warnings": [],
       "keys": [
         "CA:Broadcom Inc.__2027-02-12__122"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "89f0a3de89fd",
+      "created_at": "2026-12-15T09:33:05.003019+00:00",
+      "status": "pending",
+      "company": "Boeing",
+      "display": "Boeing",
+      "employees": 835,
+      "states": [
+        "WA"
+      ],
+      "per_state": {
+        "WA": 835
+      },
+      "sites": 1,
+      "card": {
+        "place": "Puget Sound, WA",
+        "effective": "Jan 22, 2027",
+        "employees": 835
+      },
+      "arm": "size",
+      "reason": "835 >= 250",
+      "text": "Boeing filed a WARN notice for 835 job cuts in Puget Sound, WA.\n\nEffective Jan 22, 2027.\n\n#layoffs #Washington",
+      "thread": [],
+      "weighted_len": 110,
+      "warnings": [],
+      "keys": [
+        "WA:Boeing__2027-01-22__835"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2670118069da",
+      "created_at": "2026-12-15T09:33:05.003061+00:00",
+      "status": "pending",
+      "company": "commowealth equity services",
+      "display": "Commowealth Equity Services, LLC",
+      "employees": 297,
+      "states": [
+        "MA"
+      ],
+      "per_state": {
+        "MA": 297
+      },
+      "sites": 1,
+      "card": {
+        "place": "Waltham, Metro Southwest, MA",
+        "effective": "Feb 12, 2026",
+        "employees": 297
+      },
+      "arm": "size",
+      "reason": "297 >= 250",
+      "text": "Commowealth Equity Services, LLC filed a WARN notice for 297 job cuts in Waltham, Metro Southwest, MA.\n\nEffective Feb 12, 2026.\n\n#layoffs #Massachusetts",
+      "thread": [],
+      "weighted_len": 152,
+      "warnings": [],
+      "keys": [
+        "MA:Commowealth Equity Services, LLC (Commonwealth)__2026-02-12__297"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "d711dd9f74fb",
+      "created_at": "2026-12-15T09:33:05.003111+00:00",
+      "status": "pending",
+      "company": "Amentum",
+      "display": "Amentum",
+      "employees": 69,
+      "states": [
+        "KY"
+      ],
+      "per_state": {
+        "KY": 69
+      },
+      "sites": 1,
+      "card": {
+        "place": "Christian, KY",
+        "effective": "Mar 1, 2027",
+        "employees": 69
+      },
+      "arm": "brand",
+      "reason": "known brand, 69 >= 50",
+      "text": "Amentum filed a WARN notice for 69 job cuts in Christian, KY.\n\nEffective Mar 1, 2027.\n\n#layoffs #Kentucky",
+      "thread": [],
+      "weighted_len": 105,
+      "warnings": [],
+      "keys": [
+        "KY:Amentum Services, Inc.__2027-03-01__69"
       ],
       "approved_by": null,
       "approved_at": null,

@@ -1,9 +1,9 @@
 {
-  "total_records": 1563,
-  "total_employees": 253674,
+  "total_records": 1564,
+  "total_employees": 254509,
   "date_range_start": "2004-01-12",
-  "date_range_end": "2026-12-08",
-  "last_updated": "2026-12-14T03:23:20.987925+00:00",
+  "date_range_end": "2026-12-10",
+  "last_updated": "2026-12-15T09:32:02.462591+00:00",
   "source_url": "https://fortress.wa.gov/esd/file/warn/Public/SearchWARN.aspx",
   "records": [
     {
@@ -18759,6 +18759,18 @@
       "layoff_type": "Closure Permanent",
       "county": "",
       "city": "Spokane",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "WA",
+      "company": "Boeing",
+      "notice_date": "2026-12-10",
+      "effective_date": "2027-01-22",
+      "employees": 835,
+      "layoff_type": "Layoff Permanent",
+      "county": "",
+      "city": "Puget Sound",
       "address": "",
       "industry": ""
     }

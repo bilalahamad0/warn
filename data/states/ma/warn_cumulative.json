@@ -1,9 +1,9 @@
 {
-  "total_records": 401,
-  "total_employees": 35865,
+  "total_records": 402,
+  "total_employees": 36162,
   "date_range_start": "2021-04-19",
-  "date_range_end": "2026-12-09",
-  "last_updated": "2026-12-14T03:12:57.712513+00:00",
+  "date_range_end": "2026-12-11",
+  "last_updated": "2026-12-15T09:24:18.163935+00:00",
   "source_url": "https://www.mass.gov/info-details/worker-adjustment-and-retraining-notification-act-warn",
   "records": [
     {
@@ -4815,6 +4815,18 @@
       "layoff_type": "",
       "county": "Statewide",
       "city": "Statewide",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "MA",
+      "company": "Commowealth Equity Services, LLC (Commonwealth)",
+      "notice_date": "2026-12-11",
+      "effective_date": "2026-02-12",
+      "employees": 297,
+      "layoff_type": "",
+      "county": "Metro Southwest",
+      "city": "Waltham",
       "address": "",
       "industry": ""
     }
