@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-15T09:32:07.882421+00:00",
+  "last_updated": "2026-12-16T05:49:31.243449+00:00",
   "states_live": 47,
-  "total_records": 61311,
-  "total_employees": 6551137,
+  "total_records": 61313,
+  "total_employees": 6551174,
   "states": {
     "AK": {
       "name": "Alaska",
@@ -253,8 +253,8 @@
       "name": "Pennsylvania",
       "agency": "Pennsylvania Department of Labor & Industry",
       "source_url": "https://www.pa.gov/agencies/dli/programs-services/workforce-development-home/warn-requirements/warn-notices",
-      "total_records": 324,
-      "total_employees": 47123
+      "total_records": 326,
+      "total_employees": 47160
     },
     "RI": {
       "name": "Rhode Island",
@@ -572740,6 +572740,30 @@
       "county": "Tioga",
       "city": "",
       "address": "355 Church Street, Westfield, PA  16950",
+      "industry": ""
+    },
+    {
+      "state": "PA",
+      "company": "Gap, LLC",
+      "notice_date": null,
+      "effective_date": "2027-01-31",
+      "employees": 12,
+      "layoff_type": "Closing",
+      "county": "Philadelphia",
+      "city": "",
+      "address": "1875 Franklin Mills Circle, Philadelphia, PA  19154",
+      "industry": ""
+    },
+    {
+      "state": "PA",
+      "company": "Old Navy, LLC",
+      "notice_date": null,
+      "effective_date": "2027-02-06",
+      "employees": 25,
+      "layoff_type": "Closing",
+      "county": "Philadelphia",
+      "city": "",
+      "address": "1618-22 Chestnut Street, Philadelphia, PA  19103, 1207 Franklin Mills Circle, Philadelphia, PA  19154",
       "industry": ""
     },
     {

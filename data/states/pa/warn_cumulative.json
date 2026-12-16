@@ -1,9 +1,9 @@
 {
-  "total_records": 324,
-  "total_employees": 47123,
+  "total_records": 326,
+  "total_employees": 47160,
   "date_range_start": "2023-01-09",
   "date_range_end": "2027-03-01",
-  "last_updated": "2026-12-15T09:28:59.875484+00:00",
+  "last_updated": "2026-12-16T05:46:22.081289+00:00",
   "source_url": "https://www.pa.gov/agencies/dli/programs-services/workforce-development-home/warn-requirements/warn-notices",
   "records": [
     {
@@ -3892,6 +3892,30 @@
       "county": "Tioga",
       "city": "",
       "address": "355 Church Street, Westfield, PA  16950",
+      "industry": ""
+    },
+    {
+      "state": "PA",
+      "company": "Gap, LLC",
+      "notice_date": null,
+      "effective_date": "2027-01-31",
+      "employees": 12,
+      "layoff_type": "Closing",
+      "county": "Philadelphia",
+      "city": "",
+      "address": "1875 Franklin Mills Circle, Philadelphia, PA  19154",
+      "industry": ""
+    },
+    {
+      "state": "PA",
+      "company": "Old Navy, LLC",
+      "notice_date": null,
+      "effective_date": "2027-02-06",
+      "employees": 25,
+      "layoff_type": "Closing",
+      "county": "Philadelphia",
+      "city": "",
+      "address": "1618-22 Chestnut Street, Philadelphia, PA  19103, 1207 Franklin Mills Circle, Philadelphia, PA  19154",
       "industry": ""
     }
   ]
