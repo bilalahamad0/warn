@@ -1,9 +1,9 @@
 {
-  "total_records": 245,
-  "total_employees": 15214,
+  "total_records": 244,
+  "total_employees": 15143,
   "date_range_start": "2026-01-06",
   "date_range_end": "2026-11-06",
-  "last_updated": "2026-12-15T09:28:50.684737+00:00",
+  "last_updated": "2026-12-16T05:46:12.309890+00:00",
   "source_url": "https://public.tableau.com/views/WorkerAdjustmentRetrainingNotificationWARN/WARN.csv?%3Adisplay_static_image=y&%3AbootstrapWhenNotified=true&%3Aembed=true&%3Alanguage=en-US&:embed=y&:showVizHome=n&:apiID=host0",
   "records": [
     {
@@ -1924,18 +1924,6 @@
       "county": "New York",
       "city": "",
       "address": "770 Broadway New York, NY, 10003",
-      "industry": ""
-    },
-    {
-      "state": "NY",
-      "company": "Mezz57th, LLC",
-      "notice_date": "2026-09-08",
-      "effective_date": "2026-12-23",
-      "employees": 71,
-      "layoff_type": "Closure Permanent",
-      "county": "New York",
-      "city": "",
-      "address": "36 East 57th Street Floor 1 M New York, NY, 10022",
       "industry": ""
     },
     {

@@ -1,9 +1,9 @@
 {
-  "total_records": 4905,
-  "total_employees": 677051,
+  "total_records": 4906,
+  "total_employees": 677100,
   "date_range_start": "1987-09-01",
-  "date_range_end": "2026-12-09",
-  "last_updated": "2026-12-16T05:37:44.309140+00:00",
+  "date_range_end": "2026-12-15",
+  "last_updated": "2026-12-16T20:47:07.443417+00:00",
   "source_url": "https://apps.illinoisworknet.com/iebs/api/public/export?search=&layoffTypes=&trade=0&dateReportedStart=Invalid%20Date&dateReportedEnd=Invalid%20Date&statuses=4&reasons=&eventCauses=&naicsCodes=1&naicIndustries=&naics=&unionsInvolved=0&geolocation=1&cities=&counties=&lwias=&includeAdditionalLwias=false&edrs=&lat=0&lng=0&distance=.5&memberType=1&users=&accessList=&bookmarked=false",
   "records": [
     {
@@ -58865,6 +58865,18 @@
       "city": "Romeoville",
       "address": "821 W Bluff Rd",
       "industry": "Management of Companies and Enterprises"
+    },
+    {
+      "state": "IL",
+      "company": "SCIS Air Security Corp. (at O'Hare Airport)",
+      "notice_date": "2026-12-15",
+      "effective_date": null,
+      "employees": 49,
+      "layoff_type": "Mass Layoff",
+      "county": "Cook County",
+      "city": "Schiller Park",
+      "address": "4347 United Pkwy",
+      "industry": "Transportation and Warehousing"
     }
   ]
 }

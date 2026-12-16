@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-16T05:49:31.243449+00:00",
+  "last_updated": "2026-12-16T20:58:41.360665+00:00",
   "states_live": 47,
-  "total_records": 61313,
-  "total_employees": 6551174,
+  "total_records": 61316,
+  "total_employees": 6551295,
   "states": {
     "AK": {
       "name": "Alaska",
@@ -64,8 +64,8 @@
       "name": "Florida",
       "agency": "Florida Department of Commerce (FloridaCommerce)",
       "source_url": "https://reactwarn.floridajobs.org/WarnList/Records",
-      "total_records": 488,
-      "total_employees": 37273
+      "total_records": 489,
+      "total_employees": 37281
     },
     "GA": {
       "name": "Georgia",
@@ -99,8 +99,8 @@
       "name": "Illinois",
       "agency": "Illinois Department of Commerce and Economic Opportunity",
       "source_url": "https://apps.illinoisworknet.com/iebs/api/public/export?search=&layoffTypes=&trade=0&dateReportedStart=Invalid%20Date&dateReportedEnd=Invalid%20Date&statuses=4&reasons=&eventCauses=&naicsCodes=1&naicIndustries=&naics=&unionsInvolved=0&geolocation=1&cities=&counties=&lwias=&includeAdditionalLwias=false&edrs=&lat=0&lng=0&distance=.5&memberType=1&users=&accessList=&bookmarked=false",
-      "total_records": 4905,
-      "total_employees": 677051
+      "total_records": 4906,
+      "total_employees": 677100
     },
     "IN": {
       "name": "Indiana",
@@ -225,8 +225,8 @@
       "name": "New York",
       "agency": "New York State Department of Labor",
       "source_url": "https://public.tableau.com/views/WorkerAdjustmentRetrainingNotificationWARN/WARN.csv?%3Adisplay_static_image=y&%3AbootstrapWhenNotified=true&%3Aembed=true&%3Alanguage=en-US&:embed=y&:showVizHome=n&:apiID=host0",
-      "total_records": 5395,
-      "total_employees": 437690
+      "total_records": 5396,
+      "total_employees": 437754
     },
     "OH": {
       "name": "Ohio",
@@ -208888,6 +208888,18 @@
       "industry": "Manufacturing"
     },
     {
+      "state": "FL",
+      "company": "Stryker Employment Company, LLC",
+      "notice_date": "2026-12-16",
+      "effective_date": "2027-02-19",
+      "employees": 8,
+      "layoff_type": "",
+      "county": "",
+      "city": "LAKELAND",
+      "address": "5307 Great Oak Drive",
+      "industry": "Manufacturing"
+    },
+    {
       "state": "GA",
       "company": "Dexter Axle Company",
       "notice_date": null,
@@ -344990,6 +345002,18 @@
       "city": "Romeoville",
       "address": "821 W Bluff Rd",
       "industry": "Management of Companies and Enterprises"
+    },
+    {
+      "state": "IL",
+      "company": "SCIS Air Security Corp. (at O'Hare Airport)",
+      "notice_date": "2026-12-15",
+      "effective_date": null,
+      "employees": 49,
+      "layoff_type": "Mass Layoff",
+      "county": "Cook County",
+      "city": "Schiller Park",
+      "address": "4347 United Pkwy",
+      "industry": "Transportation and Warehousing"
     },
     {
       "state": "IN",
@@ -528196,6 +528220,18 @@
       "county": "New York",
       "city": "",
       "address": "767 5th Avenue New York, NY, 10153",
+      "industry": ""
+    },
+    {
+      "state": "NY",
+      "company": "San Vincente de Paul Skilled Nursing and Rehabilitation Center",
+      "notice_date": "2026-11-30",
+      "effective_date": "2027-03-05",
+      "employees": 64,
+      "layoff_type": "Closure Permanent",
+      "county": "Bronx",
+      "city": "",
+      "address": "900 Intervale Avenue Bronx, NY, 10459",
       "industry": ""
     },
     {
