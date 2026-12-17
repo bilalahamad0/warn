@@ -1,11 +1,23 @@
 {
-  "total_records": 133,
-  "total_employees": 17398,
+  "total_records": 134,
+  "total_employees": 17409,
   "date_range_start": NaN,
   "date_range_end": NaN,
-  "last_updated": "2026-12-16T20:52:27.585086+00:00",
+  "last_updated": "2026-12-17T04:13:03.702218+00:00",
   "source_url": "https://www.michigan.gov/leo/bureaus-agencies/wd/data-public-notices/warn-notices",
   "records": [
+    {
+      "state": "MI",
+      "company": "HealthEdge, d/b/a UST HealthProof",
+      "notice_date": null,
+      "effective_date": "2027-01-04",
+      "employees": 11,
+      "layoff_type": "Permanent layoff",
+      "county": "Wayne",
+      "city": "",
+      "address": "160 West Fort St., 5th Floor, Detroit, MI 48226",
+      "industry": ""
+    },
     {
       "state": "MI",
       "company": "The Catalight Foundation (Catalight)",
@@ -188,18 +200,6 @@
     },
     {
       "state": "MI",
-      "company": "HealthEdge, d/b/a as UST HealthProof",
-      "notice_date": null,
-      "effective_date": "2026-12-01",
-      "employees": 53,
-      "layoff_type": "Permanent layoff",
-      "county": "Wayne",
-      "city": "",
-      "address": "160 West Fort St., 5th Floor, Detroit, MI 48226",
-      "industry": ""
-    },
-    {
-      "state": "MI",
       "company": "Lear Corporation",
       "notice_date": null,
       "effective_date": "2026-11-09",
@@ -208,6 +208,18 @@
       "county": "Macomb",
       "city": "",
       "address": "6450 Dobry Drive, Sterling Heights, MI 48314",
+      "industry": ""
+    },
+    {
+      "state": "MI",
+      "company": "HealthEdge, d/b/a UST HealthProof",
+      "notice_date": null,
+      "effective_date": "2026-12-01",
+      "employees": 53,
+      "layoff_type": "Permanent layoff",
+      "county": "Wayne",
+      "city": "",
+      "address": "160 West Fort St., 5th Floor, Detroit, MI 48226",
       "industry": ""
     },
     {

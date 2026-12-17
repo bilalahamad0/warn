@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T04:19:50.517833+00:00",
+  "updated_at": "2026-12-17T17:50:57.248774+00:00",
   "candidates": [
     {
       "id": "fecd795d2bca",
@@ -1736,6 +1736,42 @@
       "warnings": [],
       "keys": [
         "KY:Amentum Services, Inc.__2027-03-01__69"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "82f396b79bdd",
+      "created_at": "2026-12-17T17:50:57.248758+00:00",
+      "status": "pending",
+      "company": "high grade beverage",
+      "display": "High Grade Beverage",
+      "employees": 303,
+      "states": [
+        "NJ"
+      ],
+      "per_state": {
+        "NJ": 303
+      },
+      "sites": 1,
+      "card": {
+        "place": "Monmouth Junction, NJ",
+        "effective": "Mar 19, 2027",
+        "employees": 303
+      },
+      "arm": "size",
+      "reason": "303 >= 250",
+      "text": "High Grade Beverage filed a WARN notice for 303 job cuts in Monmouth Junction, NJ.\n\nEffective Mar 19, 2027.\n\n#layoffs #NewJersey",
+      "thread": [],
+      "weighted_len": 128,
+      "warnings": [],
+      "keys": [
+        "NJ:High Grade Beverage__2027-03-19__303"
       ],
       "approved_by": null,
       "approved_at": null,

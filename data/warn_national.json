@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-17T04:18:52.506720+00:00",
+  "last_updated": "2026-12-17T17:50:23.852334+00:00",
   "states_live": 47,
-  "total_records": 61318,
-  "total_employees": 6551359,
+  "total_records": 61320,
+  "total_employees": 6551769,
   "states": {
     "AK": {
       "name": "Alaska",
@@ -204,8 +204,8 @@
       "name": "New Jersey",
       "agency": "New Jersey Department of Labor and Workforce Development",
       "source_url": "https://www.nj.gov/labor/assets/PDFs/WARN/WARN_Notice_Archive.xlsx",
-      "total_records": 2375,
-      "total_employees": 356329
+      "total_records": 2376,
+      "total_employees": 356632
     },
     "NM": {
       "name": "New Mexico",
@@ -253,8 +253,8 @@
       "name": "Pennsylvania",
       "agency": "Pennsylvania Department of Labor & Industry",
       "source_url": "https://www.pa.gov/agencies/dli/programs-services/workforce-development-home/warn-requirements/warn-notices",
-      "total_records": 326,
-      "total_employees": 47160
+      "total_records": 327,
+      "total_employees": 47267
     },
     "RI": {
       "name": "Rhode Island",
@@ -460891,6 +460891,18 @@
       "industry": ""
     },
     {
+      "state": "NJ",
+      "company": "High Grade Beverage",
+      "notice_date": null,
+      "effective_date": "2027-03-19",
+      "employees": 303,
+      "layoff_type": "",
+      "county": "",
+      "city": "Monmouth Junction",
+      "address": "",
+      "industry": ""
+    },
+    {
       "state": "NM",
       "company": "Atkore HDPE, LLC",
       "notice_date": "2026-04-27",
@@ -572824,6 +572836,18 @@
       "county": "Philadelphia",
       "city": "",
       "address": "1618-22 Chestnut Street, Philadelphia, PA  19103, 1207 Franklin Mills Circle, Philadelphia, PA  19154",
+      "industry": ""
+    },
+    {
+      "state": "PA",
+      "company": "Paxon NA, Inc.",
+      "notice_date": null,
+      "effective_date": "2027-02-14",
+      "employees": 107,
+      "layoff_type": "Layoff",
+      "county": "Montgomery",
+      "city": "",
+      "address": "935 First Avenue, King of Prussia, PA  19406",
       "industry": ""
     },
     {

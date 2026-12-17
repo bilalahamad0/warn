@@ -1,9 +1,9 @@
 {
-  "total_records": 326,
-  "total_employees": 47160,
+  "total_records": 327,
+  "total_employees": 47267,
   "date_range_start": "2023-01-09",
   "date_range_end": "2027-03-01",
-  "last_updated": "2026-12-17T04:15:34.784913+00:00",
+  "last_updated": "2026-12-17T17:47:09.738527+00:00",
   "source_url": "https://www.pa.gov/agencies/dli/programs-services/workforce-development-home/warn-requirements/warn-notices",
   "records": [
     {
@@ -3916,6 +3916,18 @@
       "county": "Philadelphia",
       "city": "",
       "address": "1618-22 Chestnut Street, Philadelphia, PA  19103, 1207 Franklin Mills Circle, Philadelphia, PA  19154",
+      "industry": ""
+    },
+    {
+      "state": "PA",
+      "company": "Paxon NA, Inc.",
+      "notice_date": null,
+      "effective_date": "2027-02-14",
+      "employees": 107,
+      "layoff_type": "Layoff",
+      "county": "Montgomery",
+      "city": "",
+      "address": "935 First Avenue, King of Prussia, PA  19406",
       "industry": ""
     }
   ]

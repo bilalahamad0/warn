@@ -1,9 +1,9 @@
 {
-  "total_records": 2401,
-  "total_employees": 358840,
+  "total_records": 2402,
+  "total_employees": 359143,
   "date_range_start": NaN,
   "date_range_end": NaN,
-  "last_updated": "2026-12-17T04:15:09.189490+00:00",
+  "last_updated": "2026-12-17T17:46:44.401532+00:00",
   "source_url": "https://www.nj.gov/labor/assets/PDFs/WARN/WARN_Notice_Archive.xlsx",
   "records": [
     {
@@ -1575,6 +1575,18 @@
       "layoff_type": "",
       "county": "",
       "city": "Ewing Twp.",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "NJ",
+      "company": "High Grade Beverage",
+      "notice_date": null,
+      "effective_date": "2027-03-19",
+      "employees": 303,
+      "layoff_type": "",
+      "county": "",
+      "city": "Monmouth Junction",
       "address": "",
       "industry": ""
     },
