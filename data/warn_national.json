@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-16T20:58:41.360665+00:00",
+  "last_updated": "2026-12-17T04:18:52.506720+00:00",
   "states_live": 47,
-  "total_records": 61316,
-  "total_employees": 6551295,
+  "total_records": 61318,
+  "total_employees": 6551359,
   "states": {
     "AK": {
       "name": "Alaska",
@@ -155,8 +155,8 @@
       "name": "Michigan",
       "agency": "Michigan Department of Labor and Economic Opportunity",
       "source_url": "https://www.michigan.gov/leo/bureaus-agencies/wd/data-public-notices/warn-notices",
-      "total_records": 807,
-      "total_employees": 124426
+      "total_records": 809,
+      "total_employees": 124490
     },
     "MN": {
       "name": "Minnesota",
@@ -403948,6 +403948,30 @@
       "county": "Contra Costa",
       "city": "",
       "address": "2730 Shadelands Drive, Walnut Creek, CA 94598",
+      "industry": ""
+    },
+    {
+      "state": "MI",
+      "company": "HealthEdge, d/b/a UST HealthProof",
+      "notice_date": null,
+      "effective_date": "2027-01-04",
+      "employees": 11,
+      "layoff_type": "Permanent layoff",
+      "county": "Wayne",
+      "city": "",
+      "address": "160 West Fort St., 5th Floor, Detroit, MI 48226",
+      "industry": ""
+    },
+    {
+      "state": "MI",
+      "company": "HealthEdge, d/b/a UST HealthProof",
+      "notice_date": null,
+      "effective_date": "2026-12-01",
+      "employees": 53,
+      "layoff_type": "Permanent layoff",
+      "county": "Wayne",
+      "city": "",
+      "address": "160 West Fort St., 5th Floor, Detroit, MI 48226",
       "industry": ""
     },
     {

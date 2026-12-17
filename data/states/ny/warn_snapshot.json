@@ -1,9 +1,9 @@
 {
-  "total_records": 244,
-  "total_employees": 15143,
+  "total_records": 245,
+  "total_employees": 15207,
   "date_range_start": "2026-01-06",
-  "date_range_end": "2026-11-06",
-  "last_updated": "2026-12-16T05:46:12.309890+00:00",
+  "date_range_end": "2026-11-30",
+  "last_updated": "2026-12-16T20:55:03.040881+00:00",
   "source_url": "https://public.tableau.com/views/WorkerAdjustmentRetrainingNotificationWARN/WARN.csv?%3Adisplay_static_image=y&%3AbootstrapWhenNotified=true&%3Aembed=true&%3Alanguage=en-US&:embed=y&:showVizHome=n&:apiID=host0",
   "records": [
     {
@@ -2512,6 +2512,18 @@
       "county": "New York",
       "city": "",
       "address": "754 5th Ave New York, NY, 10019",
+      "industry": ""
+    },
+    {
+      "state": "NY",
+      "company": "San Vincente de Paul Skilled Nursing and Rehabilitation Center",
+      "notice_date": "2026-11-30",
+      "effective_date": "2027-03-05",
+      "employees": 64,
+      "layoff_type": "Closure Permanent",
+      "county": "Bronx",
+      "city": "",
+      "address": "900 Intervale Avenue Bronx, NY, 10459",
       "industry": ""
     },
     {
