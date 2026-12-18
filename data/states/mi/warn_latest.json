@@ -3,7 +3,7 @@
   "total_employees": 17409,
   "date_range_start": NaN,
   "date_range_end": NaN,
-  "last_updated": "2026-12-17T17:44:33.232282+00:00",
+  "last_updated": "2026-12-18T03:23:02.441600+00:00",
   "source_url": "https://www.michigan.gov/leo/bureaus-agencies/wd/data-public-notices/warn-notices",
   "records": [
     {
@@ -68,6 +68,18 @@
     },
     {
       "state": "MI",
+      "company": "ADAC Automotive",
+      "notice_date": null,
+      "effective_date": "2026-12-18",
+      "employees": 98,
+      "layoff_type": "Facility closure",
+      "county": "Ionia",
+      "city": "",
+      "address": "6138 Riverside Drive, Saranac, MI 48881",
+      "industry": ""
+    },
+    {
+      "state": "MI",
       "company": "Family Endeavors, Inc.",
       "notice_date": null,
       "effective_date": "2026-12-31",
@@ -92,18 +104,6 @@
     },
     {
       "state": "MI",
-      "company": "ADAC Automotive",
-      "notice_date": null,
-      "effective_date": "2026-12-18",
-      "employees": 98,
-      "layoff_type": "Facility closure",
-      "county": "Ionia",
-      "city": "",
-      "address": "6138 Riverside Drive, Saranac, MI 48881",
-      "industry": ""
-    },
-    {
-      "state": "MI",
       "company": "Sodexo, SDH Services West, LLC",
       "notice_date": null,
       "effective_date": "2026-12-31",
@@ -112,6 +112,18 @@
       "county": "Gratiot",
       "city": "",
       "address": "300 E. Warwick Drive, Alma, MI 48801",
+      "industry": ""
+    },
+    {
+      "state": "MI",
+      "company": "FKA Distributing Co., LLC",
+      "notice_date": null,
+      "effective_date": "2026-10-16",
+      "employees": 55,
+      "layoff_type": "Layoff",
+      "county": "Oakland",
+      "city": "",
+      "address": "3000 N. Pontiac Trail, Walled Lake, MI 48390",
       "industry": ""
     },
     {
@@ -148,18 +160,6 @@
       "county": "Macomb",
       "city": "",
       "address": "29891 23 Mile Road, New Baltimore, MI 48047",
-      "industry": ""
-    },
-    {
-      "state": "MI",
-      "company": "FKA Distributing Co., LLC",
-      "notice_date": null,
-      "effective_date": "2026-10-16",
-      "employees": 55,
-      "layoff_type": "Layoff",
-      "county": "Oakland",
-      "city": "",
-      "address": "3000 N. Pontiac Trail, Walled Lake, MI 48390",
       "industry": ""
     },
     {
@@ -572,18 +572,6 @@
     },
     {
       "state": "MI",
-      "company": "First Brands Group, LLC",
-      "notice_date": null,
-      "effective_date": "2026-02-23",
-      "employees": 41,
-      "layoff_type": "Permanent layoff",
-      "county": "Oakland",
-      "city": "",
-      "address": "3255 West Hamlin Road, Rochester Hills, MI 48309",
-      "industry": ""
-    },
-    {
-      "state": "MI",
       "company": "General Shale, d/b/a Michigan Brick",
       "notice_date": null,
       "effective_date": "2026-04-27",
@@ -592,6 +580,18 @@
       "county": "Shiawassee",
       "city": "Corunna",
       "address": "",
+      "industry": ""
+    },
+    {
+      "state": "MI",
+      "company": "First Brands Group, LLC",
+      "notice_date": null,
+      "effective_date": "2026-02-23",
+      "employees": 41,
+      "layoff_type": "Permanent layoff",
+      "county": "Oakland",
+      "city": "",
+      "address": "3255 West Hamlin Road, Rochester Hills, MI 48309",
       "industry": ""
     },
     {
@@ -608,18 +608,6 @@
     },
     {
       "state": "MI",
-      "company": "Grouper Acquisition Company, Inc.",
-      "notice_date": null,
-      "effective_date": "2026-03-31",
-      "employees": 160,
-      "layoff_type": "Company closure",
-      "county": "Kalamazoo",
-      "city": "Galesburg",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "MI",
       "company": "GMRI, Inc., d/b/a Bahama Breeze",
       "notice_date": null,
       "effective_date": "2026-04-05",
@@ -627,6 +615,18 @@
       "layoff_type": "Company closure",
       "county": "Wayne",
       "city": "Livonia",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "MI",
+      "company": "Grouper Acquisition Company, Inc.",
+      "notice_date": null,
+      "effective_date": "2026-03-31",
+      "employees": 160,
+      "layoff_type": "Company closure",
+      "county": "Kalamazoo",
+      "city": "Galesburg",
       "address": "",
       "industry": ""
     },
@@ -716,6 +716,18 @@
     },
     {
       "state": "MI",
+      "company": "Oakland Stamping LLC, d/b/a AUTOKINITON",
+      "notice_date": null,
+      "effective_date": "2025-12-05",
+      "employees": 201,
+      "layoff_type": "Facility closure",
+      "county": "Wayne",
+      "city": "Detroit",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "MI",
       "company": "Factory ZERO Detroit-Hamtramck Assembly Center",
       "notice_date": null,
       "effective_date": "2026-01-05",
@@ -735,18 +747,6 @@
       "layoff_type": "Layoff",
       "county": "Kent",
       "city": "Wyoming",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "MI",
-      "company": "Oakland Stamping LLC, d/b/a AUTOKINITON",
-      "notice_date": null,
-      "effective_date": "2025-12-05",
-      "employees": 201,
-      "layoff_type": "Facility closure",
-      "county": "Wayne",
-      "city": "Detroit",
       "address": "",
       "industry": ""
     },
@@ -776,6 +776,18 @@
     },
     {
       "state": "MI",
+      "company": "Avancez",
+      "notice_date": null,
+      "effective_date": "2025-12-05",
+      "employees": 143,
+      "layoff_type": "Layoff",
+      "county": "Oakland",
+      "city": "Hazel Park",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "MI",
       "company": "The Taubman Company LLC",
       "notice_date": null,
       "effective_date": "2026-01-09",
@@ -795,42 +807,6 @@
       "layoff_type": "Facility closure",
       "county": "Gladwin",
       "city": "Gladwin",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "MI",
-      "company": "Avancez",
-      "notice_date": null,
-      "effective_date": "2025-12-05",
-      "employees": 143,
-      "layoff_type": "Layoff",
-      "county": "Oakland",
-      "city": "Hazel Park",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "MI",
-      "company": "Freudenberg Battery Power Systems, LLC",
-      "notice_date": null,
-      "effective_date": "2025-12-29",
-      "employees": 83,
-      "layoff_type": "Company closure",
-      "county": "Oakland",
-      "city": "Auburn Hills",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "MI",
-      "company": "XALT Energy MI, LLC",
-      "notice_date": null,
-      "effective_date": "2025-12-29",
-      "employees": 11,
-      "layoff_type": "Company closure",
-      "county": "Oakland",
-      "city": "Auburn Hills",
       "address": "",
       "industry": ""
     },
@@ -856,6 +832,30 @@
       "county": "Midland",
       "city": "",
       "address": "2700 South Saginaw Road, Midland, MI 48640",
+      "industry": ""
+    },
+    {
+      "state": "MI",
+      "company": "Freudenberg Battery Power Systems, LLC",
+      "notice_date": null,
+      "effective_date": "2025-12-29",
+      "employees": 83,
+      "layoff_type": "Company closure",
+      "county": "Oakland",
+      "city": "Auburn Hills",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "MI",
+      "company": "XALT Energy MI, LLC",
+      "notice_date": null,
+      "effective_date": "2025-12-29",
+      "employees": 11,
+      "layoff_type": "Company closure",
+      "county": "Oakland",
+      "city": "Auburn Hills",
+      "address": "",
       "industry": ""
     },
     {
@@ -1028,18 +1028,6 @@
     },
     {
       "state": "MI",
-      "company": "NPR of America, Inc.",
-      "notice_date": null,
-      "effective_date": "2025-10-12",
-      "employees": 64,
-      "layoff_type": "Company closure",
-      "county": "Ottawa",
-      "city": "Grand Haven",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "MI",
       "company": "Davalor Mold Company, LLC",
       "notice_date": null,
       "effective_date": "2025-10-03",
@@ -1047,6 +1035,18 @@
       "layoff_type": "Layoff",
       "county": "Macomb",
       "city": "New Baltimore",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "MI",
+      "company": "NPR of America, Inc.",
+      "notice_date": null,
+      "effective_date": "2025-10-12",
+      "employees": 64,
+      "layoff_type": "Company closure",
+      "county": "Ottawa",
+      "city": "Grand Haven",
       "address": "",
       "industry": ""
     },
@@ -1136,6 +1136,18 @@
     },
     {
       "state": "MI",
+      "company": "Lansing Entertainment and Public Facilities Authority (LEPFA)",
+      "notice_date": null,
+      "effective_date": "2025-08-30",
+      "employees": 181,
+      "layoff_type": "Layoff",
+      "county": "Ingham",
+      "city": "Lansing",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "MI",
       "company": "Plasan North America, Inc.",
       "notice_date": null,
       "effective_date": "2025-07-02",
@@ -1179,18 +1191,6 @@
       "layoff_type": "Layoff",
       "county": "Statewide",
       "city": "Statewide",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "MI",
-      "company": "Lansing Entertainment and Public Facilities Authority (LEPFA)",
-      "notice_date": null,
-      "effective_date": "2025-08-30",
-      "employees": 181,
-      "layoff_type": "Layoff",
-      "county": "Ingham",
-      "city": "Lansing",
       "address": "",
       "industry": ""
     },
@@ -1316,6 +1316,18 @@
     },
     {
       "state": "MI",
+      "company": "Aramark Campus, LLC",
+      "notice_date": null,
+      "effective_date": "2025-06-30",
+      "employees": 137,
+      "layoff_type": "Layoff",
+      "county": "Wayne",
+      "city": "Detroit",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "MI",
       "company": "Conagra Brands, Inc.",
       "notice_date": null,
       "effective_date": "2025-06-27",
@@ -1335,18 +1347,6 @@
       "layoff_type": "Layoff",
       "county": "Statewide",
       "city": "Statewide",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "MI",
-      "company": "Aramark Campus, LLC",
-      "notice_date": null,
-      "effective_date": "2025-06-30",
-      "employees": 137,
-      "layoff_type": "Layoff",
-      "county": "Wayne",
-      "city": "Detroit",
       "address": "",
       "industry": ""
     },
@@ -1460,18 +1460,6 @@
     },
     {
       "state": "MI",
-      "company": "Akasol, Inc.",
-      "notice_date": null,
-      "effective_date": "2025-04-14",
-      "employees": 188,
-      "layoff_type": "Closure",
-      "county": "",
-      "city": "",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "MI",
       "company": "Jack Cooper LLC",
       "notice_date": null,
       "effective_date": "2025-02-08",
@@ -1479,6 +1467,18 @@
       "layoff_type": "Closure",
       "county": "Eaton",
       "city": "Dimondale",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "MI",
+      "company": "Akasol, Inc.",
+      "notice_date": null,
+      "effective_date": "2025-04-14",
+      "employees": 188,
+      "layoff_type": "Closure",
+      "county": "",
+      "city": "",
       "address": "",
       "industry": ""
     },

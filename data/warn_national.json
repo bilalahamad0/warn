@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-17T17:50:23.852334+00:00",
+  "last_updated": "2026-12-18T03:29:18.444178+00:00",
   "states_live": 47,
-  "total_records": 61320,
-  "total_employees": 6551769,
+  "total_records": 61321,
+  "total_employees": 6551844,
   "states": {
     "AK": {
       "name": "Alaska",
@@ -253,8 +253,8 @@
       "name": "Pennsylvania",
       "agency": "Pennsylvania Department of Labor & Industry",
       "source_url": "https://www.pa.gov/agencies/dli/programs-services/workforce-development-home/warn-requirements/warn-notices",
-      "total_records": 327,
-      "total_employees": 47267
+      "total_records": 328,
+      "total_employees": 47342
     },
     "RI": {
       "name": "Rhode Island",
@@ -572848,6 +572848,18 @@
       "county": "Montgomery",
       "city": "",
       "address": "935 First Avenue, King of Prussia, PA  19406",
+      "industry": ""
+    },
+    {
+      "state": "PA",
+      "company": "J. L. Clark, LLC",
+      "notice_date": null,
+      "effective_date": "2027-02-15",
+      "employees": 75,
+      "layoff_type": "Closing",
+      "county": "Lancaster",
+      "city": "",
+      "address": "1303 North Plum Street, Lancaster, PA  17602",
       "industry": ""
     },
     {
