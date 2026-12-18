@@ -1,11 +1,23 @@
 {
-  "total_records": 327,
-  "total_employees": 47267,
+  "total_records": 328,
+  "total_employees": 47342,
   "date_range_start": NaN,
   "date_range_end": NaN,
-  "last_updated": "2026-12-17T17:47:09.735053+00:00",
+  "last_updated": "2026-12-18T03:26:13.479186+00:00",
   "source_url": "https://www.pa.gov/agencies/dli/programs-services/workforce-development-home/warn-requirements/warn-notices",
   "records": [
+    {
+      "state": "PA",
+      "company": "J. L. Clark, LLC",
+      "notice_date": null,
+      "effective_date": "2027-02-15",
+      "employees": 75,
+      "layoff_type": "Closing",
+      "county": "Lancaster",
+      "city": "",
+      "address": "1303 North Plum Street, Lancaster, PA  17602",
+      "industry": ""
+    },
     {
       "state": "PA",
       "company": "Paxon NA, Inc.",

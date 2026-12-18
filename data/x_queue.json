@@ -1,43 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T03:30:07.110660+00:00",
+  "updated_at": "2026-12-18T17:32:45.009919+00:00",
   "candidates": [
-    {
-      "id": "29b07db17b56",
-      "created_at": "2026-11-18T05:28:42.524759+00:00",
-      "status": "expired",
-      "company": "full steam staffing",
-      "display": "Full Steam Staffing, LLC",
-      "employees": 357,
-      "states": [
-        "MD"
-      ],
-      "per_state": {
-        "MD": 357
-      },
-      "sites": 1,
-      "card": {
-        "place": "Howard County, MD",
-        "effective": "Dec 20, 2026",
-        "employees": 357
-      },
-      "arm": "size",
-      "reason": "357 >= 250",
-      "text": "Full Steam Staffing, LLC filed a WARN notice for 357 job cuts in Howard County, MD.\n\nEffective Dec 20, 2026.\n\n#layoffs #Maryland",
-      "thread": [],
-      "weighted_len": 128,
-      "warnings": [],
-      "keys": [
-        "MD:Full Steam Staffing, LLC__2026-12-20__357"
-      ],
-      "approved_by": null,
-      "approved_at": null,
-      "rejected_reason": null,
-      "tweet_id": null,
-      "posted_at": null,
-      "attempts": 0,
-      "last_error": null
-    },
     {
       "id": "b3fb1d6b4648",
       "created_at": "2026-11-18T20:09:30.286542+00:00",
@@ -1137,7 +1101,7 @@
     {
       "id": "aef21f67e31b",
       "created_at": "2026-12-11T05:26:25.508039+00:00",
-      "status": "pending",
+      "status": "expired",
       "company": "best crowd management",
       "display": "BEST Crowd Management Inc.",
       "employees": 716,
@@ -1173,7 +1137,7 @@
     {
       "id": "8be9a0770bb6",
       "created_at": "2026-12-11T05:26:25.508076+00:00",
-      "status": "pending",
+      "status": "expired",
       "company": "Amentum",
       "display": "Amentum",
       "employees": 85,
