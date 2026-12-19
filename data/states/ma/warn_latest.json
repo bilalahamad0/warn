@@ -1,9 +1,9 @@
 {
-  "total_records": 402,
-  "total_employees": 36162,
+  "total_records": 403,
+  "total_employees": 36215,
   "date_range_start": "2021-04-19",
-  "date_range_end": "2026-12-11",
-  "last_updated": "2026-12-18T17:22:52.663602+00:00",
+  "date_range_end": "2026-12-16",
+  "last_updated": "2026-12-19T03:16:26.598743+00:00",
   "source_url": "https://www.mass.gov/info-details/worker-adjustment-and-retraining-notification-act-warn",
   "records": [
     {
@@ -4479,6 +4479,18 @@
       "layoff_type": "",
       "county": "Southeast",
       "city": "Bridgewater",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "MA",
+      "company": "*Updated* EyePoint US Inc.",
+      "notice_date": "2026-12-16",
+      "effective_date": "2027-02-15",
+      "employees": 53,
+      "layoff_type": "",
+      "county": "Central and Boston",
+      "city": "Northbridge and Watertown",
       "address": "",
       "industry": ""
     },

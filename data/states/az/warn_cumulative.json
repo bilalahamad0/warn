@@ -1,9 +1,9 @@
 {
-  "total_records": 495,
-  "total_employees": 70341,
+  "total_records": 496,
+  "total_employees": 70447,
   "date_range_start": "2019-01-04",
-  "date_range_end": "2026-12-02",
-  "last_updated": "2026-12-18T17:15:19.442766+00:00",
+  "date_range_end": "2026-12-18",
+  "last_updated": "2026-12-19T03:09:47.056104+00:00",
   "source_url": "https://www.azjobconnection.gov/search/warn_lookups",
   "records": [
     {
@@ -5944,6 +5944,18 @@
       "county": "",
       "city": "Gilbert",
       "address": "",
+      "industry": ""
+    },
+    {
+      "state": "AZ",
+      "company": "ASARCO L.L.C",
+      "notice_date": "2026-12-18",
+      "effective_date": null,
+      "employees": 106,
+      "layoff_type": "WARN",
+      "county": "",
+      "city": "Hayden",
+      "address": "6094 N. Asarco Road; Hayden, Arizona 85135",
       "industry": ""
     }
   ]

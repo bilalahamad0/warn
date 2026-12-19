@@ -1,5 +1,17 @@
 [
  {
+  "employer": "ASARCO L.L.C",
+  "city": "Hayden",
+  "zip": "85135",
+  "lwib_area": "2003 - ARIZONA@WORK - Pinal",
+  "notice_date": "Dec 18, 2026",
+  "warn_type": "WARN",
+  "record_number": "1019",
+  "detail_page_url": "https://www.azjobconnection.gov/search/warn_lookups/1019",
+  "number_of_employees_affected": "106",
+  "address": "6094 N. Asarco Road; Hayden, Arizona 85135"
+ },
+ {
   "employer": "Tejo, Inc.",
   "city": "Phoenix",
   "zip": "85034",

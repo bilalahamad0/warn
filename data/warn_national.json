@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-18T17:31:37.436185+00:00",
+  "last_updated": "2026-12-19T03:24:59.767348+00:00",
   "states_live": 47,
-  "total_records": 61321,
-  "total_employees": 6551844,
+  "total_records": 61324,
+  "total_employees": 6552111,
   "states": {
     "AK": {
       "name": "Alaska",
@@ -22,8 +22,8 @@
       "name": "Arizona",
       "agency": "Arizona Department of Economic Security",
       "source_url": "https://www.azjobconnection.gov/search/warn_lookups",
-      "total_records": 495,
-      "total_employees": 70341
+      "total_records": 496,
+      "total_employees": 70447
     },
     "CA": {
       "name": "California",
@@ -134,8 +134,8 @@
       "name": "Massachusetts",
       "agency": "Massachusetts Executive Office of Labor and Workforce Development",
       "source_url": "https://www.mass.gov/info-details/worker-adjustment-and-retraining-notification-act-warn",
-      "total_records": 402,
-      "total_employees": 36162
+      "total_records": 403,
+      "total_employees": 36215
     },
     "MD": {
       "name": "Maryland",
@@ -316,8 +316,8 @@
       "name": "Washington",
       "agency": "Washington Employment Security Department",
       "source_url": "https://fortress.wa.gov/esd/file/warn/Public/SearchWARN.aspx",
-      "total_records": 1564,
-      "total_employees": 254509
+      "total_records": 1565,
+      "total_employees": 254617
     },
     "WI": {
       "name": "Wisconsin",
@@ -20037,6 +20037,18 @@
       "county": "",
       "city": "Gilbert",
       "address": "",
+      "industry": ""
+    },
+    {
+      "state": "AZ",
+      "company": "ASARCO L.L.C",
+      "notice_date": "2026-12-18",
+      "effective_date": null,
+      "employees": 106,
+      "layoff_type": "WARN",
+      "county": "",
+      "city": "Hayden",
+      "address": "6094 N. Asarco Road; Hayden, Arizona 85135",
       "industry": ""
     },
     {
@@ -378682,6 +378694,18 @@
       "industry": ""
     },
     {
+      "state": "MA",
+      "company": "*Updated* EyePoint US Inc.",
+      "notice_date": "2026-12-16",
+      "effective_date": "2027-02-15",
+      "employees": 53,
+      "layoff_type": "",
+      "county": "Central and Boston",
+      "city": "Northbridge and Watertown",
+      "address": "",
+      "industry": ""
+    },
+    {
       "state": "MD",
       "company": "Taft Broadcasting, LLC",
       "notice_date": "2026-07-20",
@@ -675884,6 +675908,18 @@
       "layoff_type": "Layoff Permanent",
       "county": "",
       "city": "Puget Sound",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "WA",
+      "company": "James King Roofing LLC",
+      "notice_date": "2026-12-18",
+      "effective_date": "2026-12-18",
+      "employees": 108,
+      "layoff_type": "Closure Permanent",
+      "county": "",
+      "city": "Fife",
       "address": "",
       "industry": ""
     },
