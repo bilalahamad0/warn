@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-19T03:24:59.767348+00:00",
+  "last_updated": "2026-12-19T16:51:04.428829+00:00",
   "states_live": 47,
-  "total_records": 61324,
-  "total_employees": 6552111,
+  "total_records": 61326,
+  "total_employees": 6552257,
   "states": {
     "AK": {
       "name": "Alaska",
@@ -281,8 +281,8 @@
       "name": "Tennessee",
       "agency": "Tennessee Department of Labor and Workforce Development",
       "source_url": "https://www.tn.gov/workforce/general-resources/major-publications0/major-publications-redirect/reports.html",
-      "total_records": 1073,
-      "total_employees": 122498
+      "total_records": 1075,
+      "total_employees": 122644
     },
     "TX": {
       "name": "Texas",
@@ -593680,6 +593680,30 @@
       "employees": 69,
       "layoff_type": "",
       "county": "Shelby",
+      "city": "",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "TN",
+      "company": "Heibar",
+      "notice_date": "2026-12-18",
+      "effective_date": "2027-02-16",
+      "employees": 71,
+      "layoff_type": "",
+      "county": "Sumner",
+      "city": "",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "TN",
+      "company": "Jamrose Logistics",
+      "notice_date": "2026-12-18",
+      "effective_date": "2026-12-31",
+      "employees": 75,
+      "layoff_type": "",
+      "county": "Davidson",
       "city": "",
       "address": "",
       "industry": ""

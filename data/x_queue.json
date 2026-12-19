@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T03:26:07.905097+00:00",
+  "updated_at": "2026-12-19T16:51:39.601034+00:00",
   "candidates": [
     {
       "id": "443b50ba894f",
@@ -1101,7 +1101,7 @@
     {
       "id": "ea18551f26fa",
       "created_at": "2026-12-12T05:11:33.100870+00:00",
-      "status": "pending",
+      "status": "expired",
       "company": "iqor holdings us",
       "display": "iQor Holdings US LLC",
       "employees": 536,

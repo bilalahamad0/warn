@@ -1,6 +1,6 @@
 # WARN Layoff Monitor — Diff Report
 
-**Generated:** 2026-12-19 03:24:59 UTC
+**Generated:** 2026-12-19 16:51:04 UTC
 
 ---
 ## 📊 Data Comparison (Latest vs Snapshot)
@@ -50,13 +50,8 @@ M data/states/ak/changelog.jsonl
  M data/states/ak/warn_cumulative.json
  M data/states/ak/warn_latest.json
  M data/states/ak/warn_snapshot.json
- M data/states/al/changelog.jsonl
- M data/states/al/warn_cumulative.json
- M data/states/al/warn_latest.json
- M data/states/al/warn_snapshot.json
  M data/states/az/changelog.jsonl
  M data/states/az/meta.json
- M data/states/az/raw_download
  M data/states/az/warn_cumulative.json
  M data/states/az/warn_latest.json
  M data/states/az/warn_snapshot.json
@@ -116,7 +111,6 @@ M data/states/ak/changelog.jsonl
  M data/states/la/warn_snapshot.json
  M data/states/ma/changelog.jsonl
  M data/states/ma/meta.json
- M data/states/ma/raw_download.csv
  M data/states/ma/warn_cumulative.json
  M data/states/ma/warn_latest.json
  M data/states/ma/warn_snapshot.json
@@ -141,10 +135,6 @@ M data/states/ak/changelog.jsonl
  M data/states/mn/warn_cumulative.json
  M data/states/mn/warn_latest.json
  M data/states/mn/warn_snapshot.json
- M data/states/mt/changelog.jsonl
- M data/states/mt/warn_cumulative.json
- M data/states/mt/warn_latest.json
- M data/states/mt/warn_snapshot.json
  M data/states/nc/changelog.jsonl
  M data/states/nc/meta.json
  M data/states/nc/warn_cumulative.json
@@ -154,11 +144,6 @@ M data/states/ak/changelog.jsonl
  M data/states/nd/warn_cumulative.json
  M data/states/nd/warn_latest.json
  M data/states/nd/warn_snapshot.json
- M data/states/ne/changelog.jsonl
- M data/states/ne/meta.json
- M data/states/ne/warn_cumulative.json
- M data/states/ne/warn_latest.json
- M data/states/ne/warn_snapshot.json
  M data/states/nj/changelog.jsonl
  M data/states/nj/meta.json
  M data/states/nj/warn_cumulative.json
@@ -191,6 +176,7 @@ M data/states/ak/changelog.jsonl
  M data/states/or/warn_snapshot.json
  M data/states/pa/changelog.jsonl
  M data/states/pa/meta.json
+ M data/states/pa/raw_download
  M data/states/pa/warn_cumulative.json
  M data/states/pa/warn_latest.json
  M data/states/pa/warn_snapshot.json
@@ -208,6 +194,11 @@ M data/states/ak/changelog.jsonl
  M data/states/sd/warn_cumulative.json
  M data/states/sd/warn_latest.json
  M data/states/sd/warn_snapshot.json
+ M data/states/tn/changelog.jsonl
+ M data/states/tn/raw_download
+ M data/states/tn/warn_cumulative.json
+ M data/states/tn/warn_latest.json
+ M data/states/tn/warn_snapshot.json
  M data/states/ut/changelog.jsonl
  M data/states/ut/meta.json
  M data/states/ut/warn_cumulative.json
@@ -220,7 +211,6 @@ M data/states/ak/changelog.jsonl
  M data/states/vt/warn_snapshot.json
  M data/states/wa/changelog.jsonl
  M data/states/wa/meta.json
- M data/states/wa/raw_download
  M data/states/wa/warn_cumulative.json
  M data/states/wa/warn_latest.json
  M data/states/wa/warn_snapshot.json
@@ -238,11 +228,11 @@ M data/states/ak/changelog.jsonl
 
 **Recent commits:**
 ```
+b046c2f1f auto: WARN data update [skip ci]
 2f74786bd auto: WARN data update [skip ci]
 673a895a1 auto: WARN data update [skip ci]
 2aba77111 auto: WARN data update [skip ci]
 ef279e85c auto: WARN data update [skip ci]
-2886bcd47 auto: WARN data update [skip ci]
 ```
 
 ---

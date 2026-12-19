@@ -1,9 +1,9 @@
 {
-  "total_records": 1073,
-  "total_employees": 122498,
+  "total_records": 1075,
+  "total_employees": 122644,
   "date_range_start": "2012-01-05",
-  "date_range_end": "2026-12-10",
-  "last_updated": "2026-12-18T17:28:40.100032+00:00",
+  "date_range_end": "2026-12-18",
+  "last_updated": "2026-12-19T16:48:09.916829+00:00",
   "source_url": "https://www.tn.gov/workforce/general-resources/major-publications0/major-publications-redirect/reports.html",
   "records": [
     {
@@ -10948,6 +10948,30 @@
       "employees": 69,
       "layoff_type": "",
       "county": "Shelby",
+      "city": "",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "TN",
+      "company": "Heibar",
+      "notice_date": "2026-12-18",
+      "effective_date": "2027-02-16",
+      "employees": 71,
+      "layoff_type": "",
+      "county": "Sumner",
+      "city": "",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "TN",
+      "company": "Jamrose Logistics",
+      "notice_date": "2026-12-18",
+      "effective_date": "2026-12-31",
+      "employees": 75,
+      "layoff_type": "",
+      "county": "Davidson",
       "city": "",
       "address": "",
       "industry": ""
