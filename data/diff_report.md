@@ -1,6 +1,6 @@
 # WARN Layoff Monitor — Diff Report
 
-**Generated:** 2026-12-20 03:21:29 UTC
+**Generated:** 2026-12-20 16:58:08 UTC
 
 ---
 ## 📊 Data Comparison (Latest vs Snapshot)
@@ -38,18 +38,20 @@
 ---
 ## 📁 File vs Git Comparison
 
-- **Local `file.xlsx` hash:** `3b8643aa678a2633d302bb60fa7937c8`
+- **Local `file.xlsx` hash:** `2c73db1b759812982a57b17b77afa3c5`
 - **Committed hash:**          `2c73db1b759812982a57b17b77afa3c5`
-- 🔴 **Local file differs from committed version**
+- ✅ Local file matches committed version
 
 **Git status:**
 ```
-M data/changelog.jsonl
- M data/meta.json
- M data/states/ak/changelog.jsonl
+M data/states/ak/changelog.jsonl
  M data/states/ak/warn_cumulative.json
  M data/states/ak/warn_latest.json
  M data/states/ak/warn_snapshot.json
+ M data/states/al/changelog.jsonl
+ M data/states/al/warn_cumulative.json
+ M data/states/al/warn_latest.json
+ M data/states/al/warn_snapshot.json
  M data/states/az/changelog.jsonl
  M data/states/az/meta.json
  M data/states/az/warn_cumulative.json
@@ -133,6 +135,10 @@ M data/changelog.jsonl
  M data/states/mn/warn_cumulative.json
  M data/states/mn/warn_latest.json
  M data/states/mn/warn_snapshot.json
+ M data/states/mt/changelog.jsonl
+ M data/states/mt/warn_cumulative.json
+ M data/states/mt/warn_latest.json
+ M data/states/mt/warn_snapshot.json
  M data/states/nc/changelog.jsonl
  M data/states/nc/meta.json
  M data/states/nc/warn_cumulative.json
@@ -144,6 +150,7 @@ M data/changelog.jsonl
  M data/states/nd/warn_snapshot.json
  M data/states/ne/changelog.jsonl
  M data/states/ne/meta.json
+ M data/states/ne/raw_download
  M data/states/ne/warn_cumulative.json
  M data/states/ne/warn_latest.json
  M data/states/ne/warn_snapshot.json
@@ -226,19 +233,15 @@ M data/changelog.jsonl
  M data/states/wv/warn_cumulative.json
  M data/states/wv/warn_latest.json
  M data/states/wv/warn_snapshot.json
- M data/warn_cumulative.json
- M data/warn_latest.json
- M data/warn_snapshot.json
- M file.xlsx
 ```
 
 **Recent commits:**
 ```
+66de87324 chore: weekly AI metrics update [skip actions]
+40f07e567 auto: WARN data update [skip ci]
 c0032cb29 auto: WARN data update [skip ci]
 b046c2f1f auto: WARN data update [skip ci]
 2f74786bd auto: WARN data update [skip ci]
-673a895a1 auto: WARN data update [skip ci]
-2aba77111 auto: WARN data update [skip ci]
 ```
 
 ---
