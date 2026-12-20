@@ -1,52 +1,52 @@
 # WARN Layoff Monitor — Diff Report
 
-**Generated:** 2026-12-19 16:51:04 UTC
+**Generated:** 2026-12-20 03:21:29 UTC
 
 ---
 ## 📊 Data Comparison (Latest vs Snapshot)
 
 | Metric | Snapshot | Latest | Δ |
 |--------|----------|--------|---|
-| Total records | 634 | 36 | +0/+595 |
-| Total employees | 35,702 | 2,560 | -33,142 |
+| Total records | 36 | 648 | +609/+0 |
+| Total employees | 2,560 | 36,454 | +33,894 |
 
-### ✅ No new entries.
+### ✅ New Entries (609 records)
 
-### ❌ Removed Entries (595 records)
-
-| Company | Employees | Effective Date |
-|---------|-----------|----------------|
-| AEG Management Oakland LLC | 1,605 | 2026-12-31 |
-| Covenant Aviation Security, LLC | 1,279 | 2026-11-30 |
-| Dreyer's Grand Ice Cream | 1,095 | 2026-12-19 |
-| 24Hr Homecare | 875 | 2026-12-17 |
-| Ojai Valley Inn | 751 | 2027-01-04 |
-| 24Hr Homecare, LLC | 738 | 2026-09-15 |
-| Fender Musical Instruments Corporation | 533 | 2026-12-14 |
-| Wisk Aero LLC | 477 | 2027-02-02 |
-| Dreyer's Grand Ice Cream | 448 | 2026-12-19 |
-| Qualcomm Incorporated | 442 | 2027-01-12 |
-| Randstad Inhouse Services, LLC (Dreyer's) | 426 | 2026-11-19 |
-| Dole Packaged Foods LLC | 404 | 2027-01-20 |
-| Jabil Inc. | 382 | 2026-11-23 |
-| Straub Distributing Company | 329 | 2026-01-22 |
-| CANUS Services LLC | 326 | 2027-01-25 |
-| Visa | 320 | 2026-10-01 |
-| HV Randall Foods, LLC | 317 | 2026-12-02 |
-| Oracle America, Inc. | 279 | 2026-11-13 |
-| Netflix, Inc. | 267 | 2026-09-14 |
-| PayPal | 251 | 2026-10-30 |
+| Company | Employees | Effective Date | County |
+|---------|-----------|----------------|--------|
+| AEG Management Oakland LLC | 1,605 | 2026-12-31 | Alameda County |
+| Covenant Aviation Security, LLC | 1,279 | 2026-11-30 | San Francisco County |
+| Dreyer's Grand Ice Cream | 1,095 | 2026-12-19 | Kern County |
+| 24Hr Homecare | 875 | 2026-12-17 | Los Angeles County |
+| Ojai Valley Inn | 751 | 2027-01-04 | Ventura County |
+| 24Hr Homecare, LLC | 738 | 2026-09-15 | Los Angeles County |
+| Fender Musical Instruments Corporation | 533 | 2026-12-14 | Riverside County |
+| Dreyer's Grand Ice Cream | 448 | 2026-12-19 | Tulare County |
+| Qualcomm Incorporated | 442 | 2027-01-12 | San Diego County |
+| Randstad Inhouse Services, LLC (Dreyer's) | 426 | 2026-11-19 | Kern County |
+| Dole Packaged Foods LLC | 404 | 2027-01-20 | Merced County |
+| Jabil Inc. | 382 | 2026-11-23 | Santa Clara County |
+| HV Randall Foods, LLC | 339 | 2026-12-02 | Los Angeles County |
+| Straub Distributing Company | 329 | 2026-01-22 | Orange County |
+| CANUS Services LLC | 326 | 2027-01-25 | Orange County |
+| Visa | 320 | 2026-10-01 | San Mateo County |
+| Wisk Aero LLC | 306 | 2027-02-02 | Santa Clara County |
+| Oracle America, Inc. | 279 | 2026-11-13 | San Mateo County |
+| Netflix, Inc. | 267 | 2026-09-14 | Los Angeles County |
+| PayPal | 251 | 2026-10-30 | Santa Clara County |
 
 ---
 ## 📁 File vs Git Comparison
 
-- **Local `file.xlsx` hash:** `2c73db1b759812982a57b17b77afa3c5`
+- **Local `file.xlsx` hash:** `3b8643aa678a2633d302bb60fa7937c8`
 - **Committed hash:**          `2c73db1b759812982a57b17b77afa3c5`
-- ✅ Local file matches committed version
+- 🔴 **Local file differs from committed version**
 
 **Git status:**
 ```
-M data/states/ak/changelog.jsonl
+M data/changelog.jsonl
+ M data/meta.json
+ M data/states/ak/changelog.jsonl
  M data/states/ak/warn_cumulative.json
  M data/states/ak/warn_latest.json
  M data/states/ak/warn_snapshot.json
@@ -71,7 +71,6 @@ M data/states/ak/changelog.jsonl
  M data/states/de/warn_latest.json
  M data/states/de/warn_snapshot.json
  M data/states/fl/changelog.jsonl
- M data/states/fl/raw_download
  M data/states/fl/warn_cumulative.json
  M data/states/fl/warn_latest.json
  M data/states/fl/warn_snapshot.json
@@ -126,7 +125,6 @@ M data/states/ak/changelog.jsonl
  M data/states/me/warn_snapshot.json
  M data/states/mi/changelog.jsonl
  M data/states/mi/meta.json
- M data/states/mi/raw_download
  M data/states/mi/warn_cumulative.json
  M data/states/mi/warn_latest.json
  M data/states/mi/warn_snapshot.json
@@ -144,6 +142,11 @@ M data/states/ak/changelog.jsonl
  M data/states/nd/warn_cumulative.json
  M data/states/nd/warn_latest.json
  M data/states/nd/warn_snapshot.json
+ M data/states/ne/changelog.jsonl
+ M data/states/ne/meta.json
+ M data/states/ne/warn_cumulative.json
+ M data/states/ne/warn_latest.json
+ M data/states/ne/warn_snapshot.json
  M data/states/nj/changelog.jsonl
  M data/states/nj/meta.json
  M data/states/nj/warn_cumulative.json
@@ -176,7 +179,6 @@ M data/states/ak/changelog.jsonl
  M data/states/or/warn_snapshot.json
  M data/states/pa/changelog.jsonl
  M data/states/pa/meta.json
- M data/states/pa/raw_download
  M data/states/pa/warn_cumulative.json
  M data/states/pa/warn_latest.json
  M data/states/pa/warn_snapshot.json
@@ -224,20 +226,25 @@ M data/states/ak/changelog.jsonl
  M data/states/wv/warn_cumulative.json
  M data/states/wv/warn_latest.json
  M data/states/wv/warn_snapshot.json
+ M data/warn_cumulative.json
+ M data/warn_latest.json
+ M data/warn_snapshot.json
+ M file.xlsx
 ```
 
 **Recent commits:**
 ```
+c0032cb29 auto: WARN data update [skip ci]
 b046c2f1f auto: WARN data update [skip ci]
 2f74786bd auto: WARN data update [skip ci]
 673a895a1 auto: WARN data update [skip ci]
 2aba77111 auto: WARN data update [skip ci]
-ef279e85c auto: WARN data update [skip ci]
 ```
 
 ---
 ## 📋 Recent Changelog (last 10 runs)
 
+- `2026-12-20T03:02:45.047181+00:00` — +17 added, -0 removed, 1,594 employees (new)
 - `2026-12-15T09:16:46.964172+00:00` — +0 added, -598 removed, 0 employees (new)
 - `2026-12-14T03:01:20.125902+00:00` — +16 added, -0 removed, 1,340 employees (new)
 - `2026-12-08T01:10:03.860105+00:00` — +0 added, -0 removed, 0 employees (new)
@@ -247,4 +254,3 @@ ef279e85c auto: WARN data update [skip ci]
 - `2026-12-05T19:50:43.448601+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-12-05T05:14:44.744582+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-12-04T20:18:51.694418+00:00` — +0 added, -583 removed, 0 employees (new)
-- `2026-12-04T12:07:14.770853+00:00` — +17 added, -0 removed, 1,483 employees (new)

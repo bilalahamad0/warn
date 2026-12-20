@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:51:25.095149+00:00",
+  "generated_at": "2026-12-20T03:22:06.733678+00:00",
   "charts": [
     {
       "id": "1_timeline_scatter",
@@ -74,9 +74,9 @@
       "status": "ok"
     }
   ],
-  "total_records": 2236,
-  "total_employees": 125406,
+  "total_records": 2251,
+  "total_employees": 126975,
   "date_range_start": "2025-01-03",
-  "date_range_end": "2026-12-09",
-  "last_updated": "2026-12-19T16:51:04.428829+00:00"
+  "date_range_end": "2026-12-16",
+  "last_updated": "2026-12-20T03:21:30.251741+00:00"
 }

@@ -1,154 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T16:51:39.601034+00:00",
+  "updated_at": "2026-12-20T03:22:26.173847+00:00",
   "candidates": [
-    {
-      "id": "443b50ba894f",
-      "created_at": "2026-11-19T20:12:44.963626+00:00",
-      "status": "expired",
-      "company": "wellpath corporate office",
-      "display": "Wellpath Corporate Office",
-      "employees": 548,
-      "states": [
-        "KY"
-      ],
-      "per_state": {
-        "KY": 548
-      },
-      "sites": 1,
-      "card": {
-        "place": "Out of the State County, KY",
-        "effective": "Jan 13, 2027",
-        "employees": 548
-      },
-      "arm": "size",
-      "reason": "548 >= 250",
-      "text": "Wellpath Corporate Office filed a WARN notice for 548 job cuts in Out of the State County, KY.\n\nEffective Jan 13, 2027.\n\n#layoffs #Kentucky",
-      "thread": [],
-      "weighted_len": 139,
-      "warnings": [],
-      "keys": [
-        "KY:Wellpath Corporate Office__2027-01-13__548"
-      ],
-      "approved_by": null,
-      "approved_at": null,
-      "rejected_reason": null,
-      "tweet_id": null,
-      "posted_at": null,
-      "attempts": 0,
-      "last_error": null
-    },
-    {
-      "id": "7163fa6c41dd",
-      "created_at": "2026-11-19T20:12:44.963694+00:00",
-      "status": "expired",
-      "company": "whc payroll",
-      "display": "WHC Payroll Company",
-      "employees": 423,
-      "states": [
-        "WA"
-      ],
-      "per_state": {
-        "WA": 423
-      },
-      "sites": 1,
-      "card": {
-        "place": "Seattle, WA",
-        "effective": "Jan 26, 2027",
-        "employees": 423
-      },
-      "arm": "size",
-      "reason": "423 >= 250",
-      "text": "WHC Payroll Company filed a WARN notice for 423 job cuts in Seattle, WA.\n\nEffective Jan 26, 2027.\n\n#layoffs #Washington",
-      "thread": [],
-      "weighted_len": 119,
-      "warnings": [],
-      "keys": [
-        "WA:WHC Payroll Company, dba The Westin Seattle__2027-01-26__423"
-      ],
-      "approved_by": null,
-      "approved_at": null,
-      "rejected_reason": null,
-      "tweet_id": null,
-      "posted_at": null,
-      "attempts": 0,
-      "last_error": null
-    },
-    {
-      "id": "81b7b3313a0d",
-      "created_at": "2026-11-19T20:12:44.963746+00:00",
-      "status": "expired",
-      "company": "Dole",
-      "display": "Dole",
-      "employees": 404,
-      "states": [
-        "CA"
-      ],
-      "per_state": {
-        "CA": 404
-      },
-      "sites": 1,
-      "card": {
-        "place": "Merced County, CA",
-        "effective": "Jan 20, 2027",
-        "employees": 404
-      },
-      "arm": "size",
-      "reason": "404 >= 250",
-      "text": "Dole filed a WARN notice for 404 job cuts in Merced County, CA.\n\nEffective Jan 20, 2027.\n\n#layoffs #California",
-      "thread": [],
-      "weighted_len": 110,
-      "warnings": [],
-      "keys": [
-        "CA:Dole Packaged Foods LLC__2027-01-20__404"
-      ],
-      "approved_by": null,
-      "approved_at": null,
-      "rejected_reason": null,
-      "tweet_id": null,
-      "posted_at": null,
-      "attempts": 0,
-      "last_error": null
-    },
-    {
-      "id": "dbaccd5c8f87",
-      "created_at": "2026-11-19T20:12:44.963794+00:00",
-      "status": "expired",
-      "company": "Intel",
-      "display": "Intel",
-      "employees": 57,
-      "states": [
-        "CA"
-      ],
-      "per_state": {
-        "CA": 57
-      },
-      "sites": 4,
-      "card": {
-        "place": "4 sites in California",
-        "effective": "Nov 15, 2026",
-        "employees": 57
-      },
-      "arm": "tech",
-      "reason": "tech brand, 57 >= 25",
-      "text": "Intel filed WARN notices for 57 job cuts across 4 sites in California.\n\nFirst effective date Nov 15, 2026.\n\n#layoffs #California",
-      "thread": [],
-      "weighted_len": 128,
-      "warnings": [],
-      "keys": [
-        "CA:Intel Corporation (Robert Noyce Building)__2026-11-15__33",
-        "CA:Intel Corporation (SC-12)__2026-11-15__19",
-        "CA:Intel Corporation (SC-9)__2026-11-15__4",
-        "CA:Intel Corporation (SC-11)__2026-11-15__1"
-      ],
-      "approved_by": null,
-      "approved_at": null,
-      "rejected_reason": null,
-      "tweet_id": null,
-      "posted_at": null,
-      "attempts": 0,
-      "last_error": null
-    },
     {
       "id": "9be2aaecfa36",
       "created_at": "2026-12-01T01:03:56.074036+00:00",
@@ -1377,6 +1230,150 @@
       "warnings": [],
       "keys": [
         "NJ:High Grade Beverage__2027-03-19__303"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "f3e91cb00ee2",
+      "created_at": "2026-12-20T03:22:26.173754+00:00",
+      "status": "pending",
+      "company": "hv randall foods",
+      "display": "HV Randall Foods, LLC",
+      "employees": 339,
+      "states": [
+        "CA"
+      ],
+      "per_state": {
+        "CA": 339
+      },
+      "sites": 1,
+      "card": {
+        "place": "Los Angeles County, CA",
+        "effective": "Dec 2, 2026",
+        "employees": 339
+      },
+      "arm": "size",
+      "reason": "339 >= 250",
+      "text": "HV Randall Foods, LLC filed a WARN notice for 339 job cuts in Los Angeles County, CA.\n\nEffective Dec 2, 2026.\n\n#layoffs #California",
+      "thread": [],
+      "weighted_len": 131,
+      "warnings": [],
+      "keys": [
+        "CA:HV Randall Foods, LLC__2026-12-02__339"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "cefd9f84c5bb",
+      "created_at": "2026-12-20T03:22:26.173794+00:00",
+      "status": "pending",
+      "company": "wisk aero",
+      "display": "Wisk Aero LLC",
+      "employees": 306,
+      "states": [
+        "CA"
+      ],
+      "per_state": {
+        "CA": 306
+      },
+      "sites": 1,
+      "card": {
+        "place": "Santa Clara County, CA",
+        "effective": "Feb 2, 2027",
+        "employees": 306
+      },
+      "arm": "size",
+      "reason": "306 >= 250",
+      "text": "Wisk Aero LLC filed a WARN notice for 306 job cuts in Santa Clara County, CA.\n\nEffective Feb 2, 2027.\n\n#layoffs #California",
+      "thread": [],
+      "weighted_len": 123,
+      "warnings": [],
+      "keys": [
+        "CA:Wisk Aero LLC__2027-02-02__306"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "18fca75615a4",
+      "created_at": "2026-12-20T03:22:26.173819+00:00",
+      "status": "pending",
+      "company": "Gap",
+      "display": "Gap",
+      "employees": 124,
+      "states": [
+        "CA"
+      ],
+      "per_state": {
+        "CA": 124
+      },
+      "sites": 1,
+      "card": {
+        "place": "San Francisco County, CA",
+        "effective": "Jan 12, 2027",
+        "employees": 124
+      },
+      "arm": "brand",
+      "reason": "known brand, 124 >= 50",
+      "text": "Gap filed a WARN notice for 124 job cuts in San Francisco County, CA.\n\nEffective Jan 12, 2027.\n\n#layoffs #California",
+      "thread": [],
+      "weighted_len": 116,
+      "warnings": [],
+      "keys": [
+        "CA:Gap Inc.__2027-01-12__124"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "84afb71dba29",
+      "created_at": "2026-12-20T03:22:26.173840+00:00",
+      "status": "pending",
+      "company": "UPS",
+      "display": "UPS",
+      "employees": 94,
+      "states": [
+        "CA"
+      ],
+      "per_state": {
+        "CA": 94
+      },
+      "sites": 1,
+      "card": {
+        "place": "Yolo County, CA",
+        "effective": "Jan 29, 2027",
+        "employees": 94
+      },
+      "arm": "brand",
+      "reason": "known brand, 94 >= 50",
+      "text": "UPS filed a WARN notice for 94 job cuts in Yolo County, CA.\n\nEffective Jan 29, 2027.\n\n#layoffs #California",
+      "thread": [],
+      "weighted_len": 106,
+      "warnings": [],
+      "keys": [
+        "CA:UPS__2027-01-29__94"
       ],
       "approved_by": null,
       "approved_at": null,
