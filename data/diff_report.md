@@ -1,6 +1,6 @@
 # WARN Layoff Monitor — Diff Report
 
-**Generated:** 2026-12-20 16:58:08 UTC
+**Generated:** 2026-12-21 03:25:23 UTC
 
 ---
 ## 📊 Data Comparison (Latest vs Snapshot)
@@ -150,7 +150,6 @@ M data/states/ak/changelog.jsonl
  M data/states/nd/warn_snapshot.json
  M data/states/ne/changelog.jsonl
  M data/states/ne/meta.json
- M data/states/ne/raw_download
  M data/states/ne/warn_cumulative.json
  M data/states/ne/warn_latest.json
  M data/states/ne/warn_snapshot.json
@@ -203,11 +202,6 @@ M data/states/ak/changelog.jsonl
  M data/states/sd/warn_cumulative.json
  M data/states/sd/warn_latest.json
  M data/states/sd/warn_snapshot.json
- M data/states/tn/changelog.jsonl
- M data/states/tn/raw_download
- M data/states/tn/warn_cumulative.json
- M data/states/tn/warn_latest.json
- M data/states/tn/warn_snapshot.json
  M data/states/ut/changelog.jsonl
  M data/states/ut/meta.json
  M data/states/ut/warn_cumulative.json
@@ -237,11 +231,11 @@ M data/states/ak/changelog.jsonl
 
 **Recent commits:**
 ```
+4674f19cf auto: WARN data update [skip ci]
 66de87324 chore: weekly AI metrics update [skip actions]
 40f07e567 auto: WARN data update [skip ci]
 c0032cb29 auto: WARN data update [skip ci]
 b046c2f1f auto: WARN data update [skip ci]
-2f74786bd auto: WARN data update [skip ci]
 ```
 
 ---
