@@ -1,0 +1,21 @@
+{
+  "count": 1,
+  "last_updated": "2026-12-21T20:58:11.661791+00:00",
+  "amendments": [
+    {
+      "company": "MAT HOLDINGS INC.",
+      "county": "Will County",
+      "city": "Romeoville",
+      "notice_date": "2026-08-25",
+      "effective_date": null,
+      "employees": 83,
+      "old_effective_date": null,
+      "new_effective_date": null,
+      "old_employees": 44,
+      "new_employees": 83,
+      "key": "MAT HOLDINGS INC.__None__83",
+      "held_since": "2026-12-21T20:58:11.661749+00:00",
+      "revisions": 1
+    }
+  ]
+}

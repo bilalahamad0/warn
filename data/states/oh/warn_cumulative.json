@@ -1,9 +1,9 @@
 {
-  "total_records": 1015,
-  "total_employees": 142101,
+  "total_records": 1016,
+  "total_employees": 142251,
   "date_range_start": "2015-01-05",
-  "date_range_end": "2026-12-10",
-  "last_updated": "2026-12-21T03:22:03.298374+00:00",
+  "date_range_end": "2026-12-21",
+  "last_updated": "2026-12-21T20:54:00.983860+00:00",
   "source_url": "https://jfs.ohio.gov/job-workforce-services/job-programs-and-services/submit-a-warn-notice/current-public-notices-of-layoffs-and-closures",
   "records": [
     {
@@ -11643,6 +11643,18 @@
       "layoff_type": "Layoff",
       "county": "Hamilton",
       "city": "Blue Ash",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "OH",
+      "company": "Wyandot USA",
+      "notice_date": "2026-12-21",
+      "effective_date": null,
+      "employees": 150,
+      "layoff_type": "Layoff",
+      "county": "Marion",
+      "city": "Marion",
       "address": "",
       "industry": ""
     }

@@ -1,9 +1,9 @@
 {
-  "total_records": 4847,
-  "total_employees": 422825,
+  "total_records": 4849,
+  "total_employees": 422946,
   "date_range_start": "2016-01-04",
-  "date_range_end": "2026-11-30",
-  "last_updated": "2026-12-21T03:22:01.388001+00:00",
+  "date_range_end": "2026-12-03",
+  "last_updated": "2026-12-21T20:53:59.281321+00:00",
   "source_url": "https://public.tableau.com/views/WorkerAdjustmentRetrainingNotificationWARN/WARN.csv?%3Adisplay_static_image=y&%3AbootstrapWhenNotified=true&%3Aembed=true&%3Alanguage=en-US&:embed=y&:showVizHome=n&:apiID=host0",
   "records": [
     {
@@ -58161,6 +58161,30 @@
     {
       "state": "NY",
       "company": "San Vincente de Paul Skilled Nursing and Rehabilitation Center",
+      "notice_date": "2026-11-30",
+      "effective_date": "2027-03-05",
+      "employees": 64,
+      "layoff_type": "Closure Permanent",
+      "county": "Bronx",
+      "city": "",
+      "address": "900 Intervale Avenue Bronx, NY, 10459",
+      "industry": ""
+    },
+    {
+      "state": "NY",
+      "company": "AdoreMe, LLC",
+      "notice_date": "2026-12-03",
+      "effective_date": "2027-03-06",
+      "employees": 57,
+      "layoff_type": "Closure Permanent",
+      "county": "New York",
+      "city": "",
+      "address": "401 Broadway 12th floor New York, NY, 10013",
+      "industry": ""
+    },
+    {
+      "state": "NY",
+      "company": "San Vicente de Paul Skilled Nursing and Rehabilitation Center",
       "notice_date": "2026-11-30",
       "effective_date": "2027-03-05",
       "employees": 64,

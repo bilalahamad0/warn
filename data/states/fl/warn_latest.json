@@ -1,9 +1,9 @@
 {
-  "total_records": 497,
-  "total_employees": 38168,
+  "total_records": 498,
+  "total_employees": 38236,
   "date_range_start": "2025-01-02",
-  "date_range_end": "2026-12-16",
-  "last_updated": "2026-12-21T03:13:04.430309+00:00",
+  "date_range_end": "2026-12-21",
+  "last_updated": "2026-12-21T20:45:39.358649+00:00",
   "source_url": "https://reactwarn.floridajobs.org/WarnList/Records",
   "records": [
     {
@@ -3245,6 +3245,18 @@
       "city": "BOCA RATON",
       "address": "4700 Exchange Court, Suite 125",
       "industry": "Health Care and Social Assistance"
+    },
+    {
+      "state": "FL",
+      "company": "Electrostim Medical Services, Inc.",
+      "notice_date": "2026-12-21",
+      "effective_date": "2027-02-19",
+      "employees": 68,
+      "layoff_type": "",
+      "county": "",
+      "city": "TAMPA",
+      "address": "3504 Cragmont Drive, Suite 100",
+      "industry": "Wholesale Trade"
     },
     {
       "state": "FL",
