@@ -1,11 +1,23 @@
 {
-  "total_records": 824,
-  "total_employees": 120653,
+  "total_records": 825,
+  "total_employees": 120803,
   "date_range_start": "2017-01-09",
-  "date_range_end": "2026-12-10",
-  "last_updated": "2026-12-21T03:22:03.290630+00:00",
+  "date_range_end": "2026-12-21",
+  "last_updated": "2026-12-21T20:54:00.975571+00:00",
   "source_url": "https://jfs.ohio.gov/job-workforce-services/job-programs-and-services/submit-a-warn-notice/current-public-notices-of-layoffs-and-closures",
   "records": [
+    {
+      "state": "OH",
+      "company": "Wyandot USA",
+      "notice_date": "2026-12-21",
+      "effective_date": null,
+      "employees": 150,
+      "layoff_type": "Layoff",
+      "county": "Marion",
+      "city": "Marion",
+      "address": "",
+      "industry": ""
+    },
     {
       "state": "OH",
       "company": "Kroger Company",

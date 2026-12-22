@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T20:57:27.805923+00:00",
+  "last_updated": "2026-12-22T05:11:49.251122+00:00",
   "states_live": 47,
   "total_records": 61349,
   "total_employees": 6554523,
@@ -569096,18 +569096,6 @@
     },
     {
       "state": "OR",
-      "company": "HS/PRS - Morrison Home Study and Post R",
-      "notice_date": "2026-10-30",
-      "effective_date": "2026-12-31",
-      "employees": 42,
-      "layoff_type": "Large Layoff - 10 or more workers",
-      "county": "",
-      "city": "Portland",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "OR",
       "company": "LTGH - Morrison Long-Term Group Home",
       "notice_date": "2026-10-30",
       "effective_date": "2026-12-31",
@@ -569209,6 +569197,18 @@
       "effective_date": "2027-02-07",
       "employees": 53,
       "layoff_type": "Reduction",
+      "county": "",
+      "city": "Portland",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "OR",
+      "company": "HS/PRS - Morrison Home Study and Post R",
+      "notice_date": "2026-10-30",
+      "effective_date": "2027-02-28",
+      "employees": 42,
+      "layoff_type": "Large Layoff - 10 or more workers",
       "county": "",
       "city": "Portland",
       "address": "",

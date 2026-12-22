@@ -1,9 +1,9 @@
 {
-  "total_records": 1563,
-  "total_employees": 254359,
+  "total_records": 1564,
+  "total_employees": 254438,
   "date_range_start": "2004-01-12",
   "date_range_end": "2026-12-18",
-  "last_updated": "2026-12-21T03:25:18.672299+00:00",
+  "last_updated": "2026-12-21T20:57:22.974279+00:00",
   "source_url": "https://fortress.wa.gov/esd/file/warn/Public/SearchWARN.aspx",
   "records": [
     {
@@ -15,6 +15,18 @@
       "layoff_type": "Closure Permanent",
       "county": "",
       "city": "Fife",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "WA",
+      "company": "Valley Manufactured Housing",
+      "notice_date": "2026-12-18",
+      "effective_date": "2026-12-18",
+      "employees": 79,
+      "layoff_type": "Layoff Temporary",
+      "county": "",
+      "city": "Sunnyside",
       "address": "",
       "industry": ""
     },

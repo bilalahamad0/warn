@@ -1,0 +1,21 @@
+{
+  "count": 1,
+  "last_updated": "2026-12-22T05:12:30.800819+00:00",
+  "amendments": [
+    {
+      "company": "HS/PRS - Morrison Home Study and Post R",
+      "county": "",
+      "city": "Portland",
+      "notice_date": "2026-10-30",
+      "effective_date": "2027-02-28",
+      "employees": 42,
+      "old_effective_date": "2026-12-31",
+      "new_effective_date": "2027-02-28",
+      "old_employees": 42,
+      "new_employees": 42,
+      "key": "HS/PRS - Morrison Home Study and Post R__2027-02-28__42",
+      "held_since": "2026-12-22T05:12:30.800784+00:00",
+      "revisions": 1
+    }
+  ]
+}
