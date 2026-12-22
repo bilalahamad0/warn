@@ -1,57 +1,39 @@
 # WARN Layoff Monitor — Diff Report
 
-**Generated:** 2026-12-22 05:11:48 UTC
+**Generated:** 2026-12-22 19:01:29 UTC
 
 ---
 ## 📊 Data Comparison (Latest vs Snapshot)
 
 | Metric | Snapshot | Latest | Δ |
 |--------|----------|--------|---|
-| Total records | 36 | 648 | +609/+0 |
-| Total employees | 2,560 | 36,454 | +33,894 |
+| Total records | 648 | 652 | +4/+0 |
+| Total employees | 36,454 | 36,603 | +149 |
 
-### ✅ New Entries (609 records)
+### ✅ New Entries (4 records)
 
 | Company | Employees | Effective Date | County |
 |---------|-----------|----------------|--------|
-| AEG Management Oakland LLC | 1,605 | 2026-12-31 | Alameda County |
-| Covenant Aviation Security, LLC | 1,279 | 2026-11-30 | San Francisco County |
-| Dreyer's Grand Ice Cream | 1,095 | 2026-12-19 | Kern County |
-| 24Hr Homecare | 875 | 2026-12-17 | Los Angeles County |
-| Ojai Valley Inn | 751 | 2027-01-04 | Ventura County |
-| 24Hr Homecare, LLC | 738 | 2026-09-15 | Los Angeles County |
-| Fender Musical Instruments Corporation | 533 | 2026-12-14 | Riverside County |
-| Dreyer's Grand Ice Cream | 448 | 2026-12-19 | Tulare County |
-| Qualcomm Incorporated | 442 | 2027-01-12 | San Diego County |
-| Randstad Inhouse Services, LLC (Dreyer's) | 426 | 2026-11-19 | Kern County |
-| Dole Packaged Foods LLC | 404 | 2027-01-20 | Merced County |
-| Jabil Inc. | 382 | 2026-11-23 | Santa Clara County |
-| HV Randall Foods, LLC | 339 | 2026-12-02 | Los Angeles County |
-| Straub Distributing Company | 329 | 2026-01-22 | Orange County |
-| CANUS Services LLC | 326 | 2027-01-25 | Orange County |
-| Visa | 320 | 2026-10-01 | San Mateo County |
-| Wisk Aero LLC | 306 | 2027-02-02 | Santa Clara County |
-| Oracle America, Inc. | 279 | 2026-11-13 | San Mateo County |
-| Netflix, Inc. | 267 | 2026-09-14 | Los Angeles County |
-| PayPal | 251 | 2026-10-30 | Santa Clara County |
+| AbbVie Inc. - Dupont Drive | 69 | 2027-02-02 | Orange County |
+| Sunrise Brands, LLC | 60 | 2027-02-17 | Los Angeles County |
+| Genentech, Inc. | 15 | 2027-03-02 | San Francisco County |
+| AbbVie Inc. - Teller Avenue | 5 | 2027-02-02 | Orange County |
 
 ---
 ## 📁 File vs Git Comparison
 
-- **Local `file.xlsx` hash:** `2c73db1b759812982a57b17b77afa3c5`
+- **Local `file.xlsx` hash:** `a718e3d762775d4b0ebbb2ba82932a16`
 - **Committed hash:**          `2c73db1b759812982a57b17b77afa3c5`
-- ✅ Local file matches committed version
+- 🔴 **Local file differs from committed version**
 
 **Git status:**
 ```
-M data/states/ak/changelog.jsonl
+M data/changelog.jsonl
+ M data/meta.json
+ M data/states/ak/changelog.jsonl
  M data/states/ak/warn_cumulative.json
  M data/states/ak/warn_latest.json
  M data/states/ak/warn_snapshot.json
- M data/states/al/changelog.jsonl
- M data/states/al/warn_cumulative.json
- M data/states/al/warn_latest.json
- M data/states/al/warn_snapshot.json
  M data/states/az/changelog.jsonl
  M data/states/az/meta.json
  M data/states/az/warn_cumulative.json
@@ -135,12 +117,9 @@ M data/states/ak/changelog.jsonl
  M data/states/mn/warn_cumulative.json
  M data/states/mn/warn_latest.json
  M data/states/mn/warn_snapshot.json
- M data/states/mt/changelog.jsonl
- M data/states/mt/warn_cumulative.json
- M data/states/mt/warn_latest.json
- M data/states/mt/warn_snapshot.json
  M data/states/nc/changelog.jsonl
  M data/states/nc/meta.json
+ M data/states/nc/raw_download
  M data/states/nc/warn_cumulative.json
  M data/states/nc/warn_latest.json
  M data/states/nc/warn_snapshot.json
@@ -150,6 +129,7 @@ M data/states/ak/changelog.jsonl
  M data/states/nd/warn_snapshot.json
  M data/states/ne/changelog.jsonl
  M data/states/ne/meta.json
+ M data/states/ne/raw_download
  M data/states/ne/warn_cumulative.json
  M data/states/ne/warn_latest.json
  M data/states/ne/warn_snapshot.json
@@ -165,6 +145,7 @@ M data/states/ak/changelog.jsonl
  M data/states/nm/warn_snapshot.json
  M data/states/ny/changelog.jsonl
  M data/states/ny/meta.json
+ M data/states/ny/raw_download
  M data/states/ny/warn_cumulative.json
  M data/states/ny/warn_latest.json
  M data/states/ny/warn_snapshot.json
@@ -180,7 +161,6 @@ M data/states/ak/changelog.jsonl
  M data/states/or/changelog.jsonl
  M data/states/or/latest.xlsx
  M data/states/or/meta.json
- M data/states/or/raw_download
  M data/states/or/warn_cumulative.json
  M data/states/or/warn_latest.json
  M data/states/or/warn_snapshot.json
@@ -203,6 +183,11 @@ M data/states/ak/changelog.jsonl
  M data/states/sd/warn_cumulative.json
  M data/states/sd/warn_latest.json
  M data/states/sd/warn_snapshot.json
+ M data/states/tn/changelog.jsonl
+ M data/states/tn/raw_download
+ M data/states/tn/warn_cumulative.json
+ M data/states/tn/warn_latest.json
+ M data/states/tn/warn_snapshot.json
  M data/states/ut/changelog.jsonl
  M data/states/ut/meta.json
  M data/states/ut/warn_cumulative.json
@@ -228,20 +213,25 @@ M data/states/ak/changelog.jsonl
  M data/states/wv/warn_cumulative.json
  M data/states/wv/warn_latest.json
  M data/states/wv/warn_snapshot.json
+ M data/warn_cumulative.json
+ M data/warn_latest.json
+ M data/warn_snapshot.json
+ M file.xlsx
 ```
 
 **Recent commits:**
 ```
+34c35ffd8 auto: WARN data update [skip ci]
 bd14635ea auto: WARN data update [skip ci]
 2b9dd1431 auto: WARN data update [skip ci]
 4674f19cf auto: WARN data update [skip ci]
 66de87324 chore: weekly AI metrics update [skip actions]
-40f07e567 auto: WARN data update [skip ci]
 ```
 
 ---
 ## 📋 Recent Changelog (last 10 runs)
 
+- `2026-12-22T18:44:31.823090+00:00` — +4 added, -0 removed, 149 employees (new)
 - `2026-12-20T03:02:45.047181+00:00` — +17 added, -0 removed, 1,594 employees (new)
 - `2026-12-15T09:16:46.964172+00:00` — +0 added, -598 removed, 0 employees (new)
 - `2026-12-14T03:01:20.125902+00:00` — +16 added, -0 removed, 1,340 employees (new)
@@ -251,4 +241,3 @@ bd14635ea auto: WARN data update [skip ci]
 - `2026-12-06T04:54:06.291539+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-12-05T19:50:43.448601+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-12-05T05:14:44.744582+00:00` — +0 added, -0 removed, 0 employees (new)
-- `2026-12-04T20:18:51.694418+00:00` — +0 added, -583 removed, 0 employees (new)

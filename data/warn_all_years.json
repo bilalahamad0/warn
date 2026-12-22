@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T05:11:49.055253+00:00",
-  "total_records": 2489,
-  "total_employees": 142953,
+  "generated_at": "2026-12-22T19:01:29.676648+00:00",
+  "total_records": 2493,
+  "total_employees": 143102,
   "yearly_summary": [
     {
       "fiscal_year": 2014,
@@ -83,8 +83,8 @@
     {
       "fiscal_year": "current",
       "label": "FY 2025-26 (Live)",
-      "records": 2188,
-      "employees": 121659,
+      "records": 2192,
+      "employees": 121808,
       "source": "xlsx"
     }
   ],
@@ -33785,6 +33785,62 @@
       "county": "San Diego County",
       "city": "",
       "address": "5600 Avenida Encinas, Suite 100  Carlsbad CA 92008",
+      "industry": "31-33 Manufacturing",
+      "fiscal_year": "current",
+      "source": "xlsx"
+    },
+    {
+      "state": "CA",
+      "company": "AbbVie Inc. - Teller Avenue",
+      "notice_date": "2026-12-02",
+      "effective_date": "2027-02-02",
+      "employees": 5,
+      "layoff_type": "Layoff Permanent",
+      "county": "Orange County",
+      "city": "",
+      "address": "18581 Teller Avenue  Irvine CA 92612",
+      "industry": "54 Professional Scientific and Technical Services",
+      "fiscal_year": "current",
+      "source": "xlsx"
+    },
+    {
+      "state": "CA",
+      "company": "AbbVie Inc. - Dupont Drive",
+      "notice_date": "2026-12-02",
+      "effective_date": "2027-02-02",
+      "employees": 69,
+      "layoff_type": "Layoff Permanent",
+      "county": "Orange County",
+      "city": "",
+      "address": "2525 Dupont Drive  Irvine CA 92612",
+      "industry": "54 Professional Scientific and Technical Services",
+      "fiscal_year": "current",
+      "source": "xlsx"
+    },
+    {
+      "state": "CA",
+      "company": "Sunrise Brands, LLC",
+      "notice_date": "2026-12-18",
+      "effective_date": "2027-02-17",
+      "employees": 60,
+      "layoff_type": "Layoff Permanent",
+      "county": "Los Angeles County",
+      "city": "",
+      "address": "801 S. Figueroa Street, Suite 2500  Los Angeles CA 90017",
+      "industry": "42 Wholesale Trade",
+      "fiscal_year": "current",
+      "source": "xlsx"
+    },
+    {
+      "state": "CA",
+      "company": "Genentech, Inc.",
+      "notice_date": "2026-12-18",
+      "effective_date": "2027-03-02",
+      "employees": 15,
+      "layoff_type": "Closure Permanent",
+      "county": "San Francisco County",
+      "city": "",
+      "address": "655 Montgomery Street, Suite 1500  San Francisco CA 94111",
       "industry": "31-33 Manufacturing",
       "fiscal_year": "current",
       "source": "xlsx"

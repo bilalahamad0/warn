@@ -1,9 +1,9 @@
 {
-  "total_records": 387,
-  "total_employees": 36474,
+  "total_records": 388,
+  "total_employees": 36742,
   "date_range_start": "2022-01-25",
-  "date_range_end": "2026-12-10",
-  "last_updated": "2026-12-22T05:07:24.055633+00:00",
+  "date_range_end": "2026-12-18",
+  "last_updated": "2026-12-22T18:57:18.319099+00:00",
   "source_url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports",
   "records": [
     {
@@ -4648,6 +4648,18 @@
       "county": "Mecklenburg",
       "city": "Charlotte",
       "address": "14401 Carowinds Blvd",
+      "industry": ""
+    },
+    {
+      "state": "NC",
+      "company": "Foxconn Assembly LLC",
+      "notice_date": "2026-12-18",
+      "effective_date": "2027-06-30",
+      "employees": 268,
+      "layoff_type": "Closure Permanent",
+      "county": "Durham",
+      "city": "Durham",
+      "address": "4018 Patriot Dr.",
       "industry": ""
     }
   ]

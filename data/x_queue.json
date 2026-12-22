@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T05:12:30.845141+00:00",
+  "updated_at": "2026-12-22T19:02:19.959020+00:00",
   "candidates": [
     {
       "id": "9be2aaecfa36",
@@ -1098,7 +1098,7 @@
     {
       "id": "89f0a3de89fd",
       "created_at": "2026-12-15T09:33:05.003019+00:00",
-      "status": "pending",
+      "status": "expired",
       "company": "Boeing",
       "display": "Boeing",
       "employees": 835,
@@ -1134,7 +1134,7 @@
     {
       "id": "2670118069da",
       "created_at": "2026-12-15T09:33:05.003061+00:00",
-      "status": "pending",
+      "status": "expired",
       "company": "commowealth equity services",
       "display": "Commowealth Equity Services, LLC",
       "employees": 297,
@@ -1170,7 +1170,7 @@
     {
       "id": "d711dd9f74fb",
       "created_at": "2026-12-15T09:33:05.003111+00:00",
-      "status": "pending",
+      "status": "expired",
       "company": "Amentum",
       "display": "Amentum",
       "employees": 69,
@@ -1374,6 +1374,79 @@
       "warnings": [],
       "keys": [
         "CA:UPS__2027-01-29__94"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "3447b7378794",
+      "created_at": "2026-12-22T19:02:19.958966+00:00",
+      "status": "pending",
+      "company": "foxconn assembly",
+      "display": "Foxconn Assembly LLC",
+      "employees": 268,
+      "states": [
+        "NC"
+      ],
+      "per_state": {
+        "NC": 268
+      },
+      "sites": 1,
+      "card": {
+        "place": "Durham, NC",
+        "effective": "Jun 30, 2027",
+        "employees": 268
+      },
+      "arm": "size",
+      "reason": "268 >= 250",
+      "text": "Foxconn Assembly LLC filed a WARN notice for 268 job cuts in Durham, NC.\n\nEffective Jun 30, 2027.\n\n#layoffs #NorthCarolina",
+      "thread": [],
+      "weighted_len": 122,
+      "warnings": [],
+      "keys": [
+        "NC:Foxconn Assembly LLC__2027-06-30__268"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "86694ade621a",
+      "created_at": "2026-12-22T19:02:19.959010+00:00",
+      "status": "pending",
+      "company": "AbbVie",
+      "display": "AbbVie",
+      "employees": 74,
+      "states": [
+        "CA"
+      ],
+      "per_state": {
+        "CA": 74
+      },
+      "sites": 2,
+      "card": {
+        "place": "2 sites in California",
+        "effective": "Feb 2, 2027",
+        "employees": 74
+      },
+      "arm": "brand",
+      "reason": "known brand, 74 >= 50",
+      "text": "AbbVie filed WARN notices for 74 job cuts across 2 sites in California.\n\nFirst effective date Feb 2, 2027.\n\n#layoffs #California",
+      "thread": [],
+      "weighted_len": 128,
+      "warnings": [],
+      "keys": [
+        "CA:AbbVie Inc. - Teller Avenue__2027-02-02__5",
+        "CA:AbbVie Inc. - Dupont Drive__2027-02-02__69"
       ],
       "approved_by": null,
       "approved_at": null,

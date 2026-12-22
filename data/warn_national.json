@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-22T05:11:49.251122+00:00",
+  "last_updated": "2026-12-22T19:01:29.849943+00:00",
   "states_live": 47,
-  "total_records": 61349,
-  "total_employees": 6554523,
+  "total_records": 61354,
+  "total_employees": 6554940,
   "states": {
     "AK": {
       "name": "Alaska",
@@ -29,8 +29,8 @@
       "name": "California",
       "agency": "California Employment Development Department",
       "source_url": "https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn_report1.xlsx",
-      "total_records": 16777,
-      "total_employees": 1418923
+      "total_records": 16781,
+      "total_employees": 1419072
     },
     "CO": {
       "name": "Colorado",
@@ -183,8 +183,8 @@
       "name": "North Carolina",
       "agency": "North Carolina Department of Commerce",
       "source_url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports",
-      "total_records": 387,
-      "total_employees": 36474
+      "total_records": 388,
+      "total_employees": 36742
     },
     "ND": {
       "name": "North Dakota",
@@ -46305,6 +46305,54 @@
       "county": "San Diego County",
       "city": "",
       "address": "5600 Avenida Encinas, Suite 100  Carlsbad CA 92008",
+      "industry": "31-33 Manufacturing"
+    },
+    {
+      "state": "CA",
+      "company": "AbbVie Inc. - Teller Avenue",
+      "notice_date": "2026-12-02",
+      "effective_date": "2027-02-02",
+      "employees": 5,
+      "layoff_type": "Layoff Permanent",
+      "county": "Orange County",
+      "city": "",
+      "address": "18581 Teller Avenue  Irvine CA 92612",
+      "industry": "54 Professional Scientific and Technical Services"
+    },
+    {
+      "state": "CA",
+      "company": "AbbVie Inc. - Dupont Drive",
+      "notice_date": "2026-12-02",
+      "effective_date": "2027-02-02",
+      "employees": 69,
+      "layoff_type": "Layoff Permanent",
+      "county": "Orange County",
+      "city": "",
+      "address": "2525 Dupont Drive  Irvine CA 92612",
+      "industry": "54 Professional Scientific and Technical Services"
+    },
+    {
+      "state": "CA",
+      "company": "Sunrise Brands, LLC",
+      "notice_date": "2026-12-18",
+      "effective_date": "2027-02-17",
+      "employees": 60,
+      "layoff_type": "Layoff Permanent",
+      "county": "Los Angeles County",
+      "city": "",
+      "address": "801 S. Figueroa Street, Suite 2500  Los Angeles CA 90017",
+      "industry": "42 Wholesale Trade"
+    },
+    {
+      "state": "CA",
+      "company": "Genentech, Inc.",
+      "notice_date": "2026-12-18",
+      "effective_date": "2027-03-02",
+      "employees": 15,
+      "layoff_type": "Closure Permanent",
+      "county": "San Francisco County",
+      "city": "",
+      "address": "655 Montgomery Street, Suite 1500  San Francisco CA 94111",
       "industry": "31-33 Manufacturing"
     },
     {
@@ -419500,6 +419548,18 @@
       "county": "Mecklenburg",
       "city": "Charlotte",
       "address": "14401 Carowinds Blvd",
+      "industry": ""
+    },
+    {
+      "state": "NC",
+      "company": "Foxconn Assembly LLC",
+      "notice_date": "2026-12-18",
+      "effective_date": "2027-06-30",
+      "employees": 268,
+      "layoff_type": "Closure Permanent",
+      "county": "Durham",
+      "city": "Durham",
+      "address": "4018 Patriot Dr.",
       "industry": ""
     },
     {
