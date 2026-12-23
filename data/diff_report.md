@@ -1,39 +1,61 @@
 # WARN Layoff Monitor — Diff Report
 
-**Generated:** 2026-12-22 19:01:29 UTC
+**Generated:** 2026-12-23 04:28:49 UTC
 
 ---
 ## 📊 Data Comparison (Latest vs Snapshot)
 
 | Metric | Snapshot | Latest | Δ |
 |--------|----------|--------|---|
-| Total records | 648 | 652 | +4/+0 |
-| Total employees | 36,454 | 36,603 | +149 |
+| Total records | 652 | 36 | +0/+613 |
+| Total employees | 36,603 | 2,560 | -34,043 |
 
-### ✅ New Entries (4 records)
+### ✅ No new entries.
 
-| Company | Employees | Effective Date | County |
-|---------|-----------|----------------|--------|
-| AbbVie Inc. - Dupont Drive | 69 | 2027-02-02 | Orange County |
-| Sunrise Brands, LLC | 60 | 2027-02-17 | Los Angeles County |
-| Genentech, Inc. | 15 | 2027-03-02 | San Francisco County |
-| AbbVie Inc. - Teller Avenue | 5 | 2027-02-02 | Orange County |
+### ❌ Removed Entries (613 records)
+
+| Company | Employees | Effective Date |
+|---------|-----------|----------------|
+| AEG Management Oakland LLC | 1,605 | 2026-12-31 |
+| Covenant Aviation Security, LLC | 1,279 | 2026-11-30 |
+| Dreyer's Grand Ice Cream | 1,095 | 2026-12-19 |
+| 24Hr Homecare | 875 | 2026-12-17 |
+| Ojai Valley Inn | 751 | 2027-01-04 |
+| 24Hr Homecare, LLC | 738 | 2026-09-15 |
+| Fender Musical Instruments Corporation | 533 | 2026-12-14 |
+| Dreyer's Grand Ice Cream | 448 | 2026-12-19 |
+| Qualcomm Incorporated | 442 | 2027-01-12 |
+| Randstad Inhouse Services, LLC (Dreyer's) | 426 | 2026-11-19 |
+| Dole Packaged Foods LLC | 404 | 2027-01-20 |
+| Jabil Inc. | 382 | 2026-11-23 |
+| HV Randall Foods, LLC | 339 | 2026-12-02 |
+| Straub Distributing Company | 329 | 2026-01-22 |
+| CANUS Services LLC | 326 | 2027-01-25 |
+| Visa | 320 | 2026-10-01 |
+| Wisk Aero LLC | 306 | 2027-02-02 |
+| Oracle America, Inc. | 279 | 2026-11-13 |
+| Netflix, Inc. | 267 | 2026-09-14 |
+| PayPal | 251 | 2026-10-30 |
 
 ---
 ## 📁 File vs Git Comparison
 
-- **Local `file.xlsx` hash:** `a718e3d762775d4b0ebbb2ba82932a16`
+- **Local `file.xlsx` hash:** `2c73db1b759812982a57b17b77afa3c5`
 - **Committed hash:**          `2c73db1b759812982a57b17b77afa3c5`
-- 🔴 **Local file differs from committed version**
+- ✅ Local file matches committed version
 
 **Git status:**
 ```
 M data/changelog.jsonl
- M data/meta.json
  M data/states/ak/changelog.jsonl
  M data/states/ak/warn_cumulative.json
  M data/states/ak/warn_latest.json
  M data/states/ak/warn_snapshot.json
+ M data/states/al/changelog.jsonl
+ M data/states/al/raw_download
+ M data/states/al/warn_cumulative.json
+ M data/states/al/warn_latest.json
+ M data/states/al/warn_snapshot.json
  M data/states/az/changelog.jsonl
  M data/states/az/meta.json
  M data/states/az/warn_cumulative.json
@@ -119,7 +141,6 @@ M data/changelog.jsonl
  M data/states/mn/warn_snapshot.json
  M data/states/nc/changelog.jsonl
  M data/states/nc/meta.json
- M data/states/nc/raw_download
  M data/states/nc/warn_cumulative.json
  M data/states/nc/warn_latest.json
  M data/states/nc/warn_snapshot.json
@@ -129,7 +150,6 @@ M data/changelog.jsonl
  M data/states/nd/warn_snapshot.json
  M data/states/ne/changelog.jsonl
  M data/states/ne/meta.json
- M data/states/ne/raw_download
  M data/states/ne/warn_cumulative.json
  M data/states/ne/warn_latest.json
  M data/states/ne/warn_snapshot.json
@@ -145,7 +165,6 @@ M data/changelog.jsonl
  M data/states/nm/warn_snapshot.json
  M data/states/ny/changelog.jsonl
  M data/states/ny/meta.json
- M data/states/ny/raw_download
  M data/states/ny/warn_cumulative.json
  M data/states/ny/warn_latest.json
  M data/states/ny/warn_snapshot.json
@@ -210,27 +229,28 @@ M data/changelog.jsonl
  M data/states/wi/warn_snapshot.json
  M data/states/wv/changelog.jsonl
  M data/states/wv/meta.json
+ M data/states/wv/raw_download
  M data/states/wv/warn_cumulative.json
  M data/states/wv/warn_latest.json
  M data/states/wv/warn_snapshot.json
  M data/warn_cumulative.json
  M data/warn_latest.json
  M data/warn_snapshot.json
- M file.xlsx
 ```
 
 **Recent commits:**
 ```
+946b1a1b6 auto: WARN data update [skip ci]
 34c35ffd8 auto: WARN data update [skip ci]
 bd14635ea auto: WARN data update [skip ci]
 2b9dd1431 auto: WARN data update [skip ci]
 4674f19cf auto: WARN data update [skip ci]
-66de87324 chore: weekly AI metrics update [skip actions]
 ```
 
 ---
 ## 📋 Recent Changelog (last 10 runs)
 
+- `2026-12-23T04:10:11.465993+00:00` — +0 added, -616 removed, 0 employees (new)
 - `2026-12-22T18:44:31.823090+00:00` — +4 added, -0 removed, 149 employees (new)
 - `2026-12-20T03:02:45.047181+00:00` — +17 added, -0 removed, 1,594 employees (new)
 - `2026-12-15T09:16:46.964172+00:00` — +0 added, -598 removed, 0 employees (new)
@@ -240,4 +260,3 @@ bd14635ea auto: WARN data update [skip ci]
 - `2026-12-06T19:49:17.701719+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-12-06T04:54:06.291539+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-12-05T19:50:43.448601+00:00` — +0 added, -0 removed, 0 employees (new)
-- `2026-12-05T05:14:44.744582+00:00` — +0 added, -0 removed, 0 employees (new)

@@ -1,9 +1,9 @@
 {
-  "total_records": 1081,
+  "total_records": 1082,
   "total_employees": 184694,
   "date_range_start": "1998-07-14",
   "date_range_end": "2026-12-08",
-  "last_updated": "2026-12-22T04:45:56.348769+00:00",
+  "last_updated": "2026-12-23T03:57:10.710015+00:00",
   "source_url": "https://workforce.alabama.gov/warn-list/",
   "records": [
     {
@@ -12975,6 +12975,18 @@
       "layoff_type": "'296289SxEOiX'",
       "county": "",
       "city": "'1880312dSAaKC'",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "AL",
+      "company": "'plugins'",
+      "notice_date": null,
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "'addEventLi'",
+      "county": "",
+      "city": "'map'",
       "address": "",
       "industry": ""
     }
