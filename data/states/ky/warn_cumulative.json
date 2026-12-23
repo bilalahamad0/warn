@@ -1,9 +1,9 @@
 {
-  "total_records": 1246,
-  "total_employees": 157528,
+  "total_records": 1247,
+  "total_employees": 157612,
   "date_range_start": "1998-10-02",
-  "date_range_end": "2026-12-03",
-  "last_updated": "2026-12-23T04:17:31.521101+00:00",
+  "date_range_end": "2026-12-18",
+  "last_updated": "2026-12-23T18:42:36.057483+00:00",
   "source_url": "https://kyworks.ky.gov/Services/Pages/Rapid-Response-Layoffs-and-Closures.aspx",
   "records": [
     {
@@ -14170,7 +14170,19 @@
       "county": "Christian",
       "city": "",
       "address": "",
-      "industry": ""
+      "industry": "541330"
+    },
+    {
+      "state": "KY",
+      "company": "H.B. Fuller Company",
+      "notice_date": "2026-12-18",
+      "effective_date": "2027-09-30",
+      "employees": 84,
+      "layoff_type": "Closure",
+      "county": "McCracken",
+      "city": "",
+      "address": "",
+      "industry": "325520"
     }
   ]
 }

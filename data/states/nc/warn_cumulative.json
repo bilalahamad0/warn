@@ -1,9 +1,9 @@
 {
-  "total_records": 388,
-  "total_employees": 36742,
+  "total_records": 390,
+  "total_employees": 36846,
   "date_range_start": "2022-01-25",
-  "date_range_end": "2026-12-18",
-  "last_updated": "2026-12-23T04:24:38.923269+00:00",
+  "date_range_end": "2026-12-22",
+  "last_updated": "2026-12-23T18:48:51.646716+00:00",
   "source_url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports",
   "records": [
     {
@@ -4660,6 +4660,30 @@
       "county": "Durham",
       "city": "Durham",
       "address": "4018 Patriot Dr.",
+      "industry": ""
+    },
+    {
+      "state": "NC",
+      "company": "Greene Resources, Inc.",
+      "notice_date": "2026-12-22",
+      "effective_date": "2027-02-19",
+      "employees": 19,
+      "layoff_type": "Layoff Permanent",
+      "county": "Durham",
+      "city": "Durham",
+      "address": "4018 Patriot Dr.",
+      "industry": ""
+    },
+    {
+      "state": "NC",
+      "company": "American Roller Bearing",
+      "notice_date": "2026-12-22",
+      "effective_date": "2027-12-01",
+      "employees": 85,
+      "layoff_type": "Closure Permanent",
+      "county": "Burke",
+      "city": "Morganton",
+      "address": "307 Burke Drive",
       "industry": ""
     }
   ]

@@ -1,9 +1,9 @@
 {
-  "total_records": 1389,
-  "total_employees": 118148,
+  "total_records": 1390,
+  "total_employees": 118173,
   "date_range_start": "2010-01-07",
-  "date_range_end": "2026-12-03",
-  "last_updated": "2026-12-23T04:18:03.436663+00:00",
+  "date_range_end": "2026-12-21",
+  "last_updated": "2026-12-23T18:43:08.424967+00:00",
   "source_url": "https://www.dllr.state.md.us/employment/warn.shtml",
   "records": [
     {
@@ -16673,6 +16673,18 @@
       "city": "",
       "address": "2730 Shadelands Drive Walnut Creek, CA 94598",
       "industry": "624120"
+    },
+    {
+      "state": "MD",
+      "company": "Toby\u2019s Dinner Theatre",
+      "notice_date": "2026-12-21",
+      "effective_date": "2027-02-15",
+      "employees": 25,
+      "layoff_type": "Mass Layoff- Note: ( No job loss) Temporary closure due to transition to new facility",
+      "county": "Howard County",
+      "city": "",
+      "address": "5900 Symphony Woods Road Columbia, MD 21044",
+      "industry": "711110"
     }
   ]
 }

@@ -1,41 +1,16 @@
 # WARN Layoff Monitor — Diff Report
 
-**Generated:** 2026-12-23 04:28:49 UTC
+**Generated:** 2026-12-23 18:53:02 UTC
 
 ---
 ## 📊 Data Comparison (Latest vs Snapshot)
 
 | Metric | Snapshot | Latest | Δ |
 |--------|----------|--------|---|
-| Total records | 652 | 36 | +0/+613 |
-| Total employees | 36,603 | 2,560 | -34,043 |
+| Total records | 36 | 36 | +0/+0 |
+| Total employees | 2,560 | 2,560 | +0 |
 
 ### ✅ No new entries.
-
-### ❌ Removed Entries (613 records)
-
-| Company | Employees | Effective Date |
-|---------|-----------|----------------|
-| AEG Management Oakland LLC | 1,605 | 2026-12-31 |
-| Covenant Aviation Security, LLC | 1,279 | 2026-11-30 |
-| Dreyer's Grand Ice Cream | 1,095 | 2026-12-19 |
-| 24Hr Homecare | 875 | 2026-12-17 |
-| Ojai Valley Inn | 751 | 2027-01-04 |
-| 24Hr Homecare, LLC | 738 | 2026-09-15 |
-| Fender Musical Instruments Corporation | 533 | 2026-12-14 |
-| Dreyer's Grand Ice Cream | 448 | 2026-12-19 |
-| Qualcomm Incorporated | 442 | 2027-01-12 |
-| Randstad Inhouse Services, LLC (Dreyer's) | 426 | 2026-11-19 |
-| Dole Packaged Foods LLC | 404 | 2027-01-20 |
-| Jabil Inc. | 382 | 2026-11-23 |
-| HV Randall Foods, LLC | 339 | 2026-12-02 |
-| Straub Distributing Company | 329 | 2026-01-22 |
-| CANUS Services LLC | 326 | 2027-01-25 |
-| Visa | 320 | 2026-10-01 |
-| Wisk Aero LLC | 306 | 2027-02-02 |
-| Oracle America, Inc. | 279 | 2026-11-13 |
-| Netflix, Inc. | 267 | 2026-09-14 |
-| PayPal | 251 | 2026-10-30 |
 
 ---
 ## 📁 File vs Git Comparison
@@ -106,6 +81,7 @@ M data/changelog.jsonl
  M data/states/ks/warn_snapshot.json
  M data/states/ky/changelog.jsonl
  M data/states/ky/meta.json
+ M data/states/ky/raw_download
  M data/states/ky/warn_cumulative.json
  M data/states/ky/warn_latest.json
  M data/states/ky/warn_snapshot.json
@@ -141,6 +117,7 @@ M data/changelog.jsonl
  M data/states/mn/warn_snapshot.json
  M data/states/nc/changelog.jsonl
  M data/states/nc/meta.json
+ M data/states/nc/raw_download
  M data/states/nc/warn_cumulative.json
  M data/states/nc/warn_latest.json
  M data/states/nc/warn_snapshot.json
@@ -150,6 +127,7 @@ M data/changelog.jsonl
  M data/states/nd/warn_snapshot.json
  M data/states/ne/changelog.jsonl
  M data/states/ne/meta.json
+ M data/states/ne/raw_download
  M data/states/ne/warn_cumulative.json
  M data/states/ne/warn_latest.json
  M data/states/ne/warn_snapshot.json
@@ -165,6 +143,7 @@ M data/changelog.jsonl
  M data/states/nm/warn_snapshot.json
  M data/states/ny/changelog.jsonl
  M data/states/ny/meta.json
+ M data/states/ny/raw_download
  M data/states/ny/warn_cumulative.json
  M data/states/ny/warn_latest.json
  M data/states/ny/warn_snapshot.json
@@ -185,6 +164,7 @@ M data/changelog.jsonl
  M data/states/or/warn_snapshot.json
  M data/states/pa/changelog.jsonl
  M data/states/pa/meta.json
+ M data/states/pa/raw_download
  M data/states/pa/warn_cumulative.json
  M data/states/pa/warn_latest.json
  M data/states/pa/warn_snapshot.json
@@ -229,7 +209,6 @@ M data/changelog.jsonl
  M data/states/wi/warn_snapshot.json
  M data/states/wv/changelog.jsonl
  M data/states/wv/meta.json
- M data/states/wv/raw_download
  M data/states/wv/warn_cumulative.json
  M data/states/wv/warn_latest.json
  M data/states/wv/warn_snapshot.json
@@ -240,16 +219,17 @@ M data/changelog.jsonl
 
 **Recent commits:**
 ```
+f014c9ff2 auto: WARN data update [skip ci]
 946b1a1b6 auto: WARN data update [skip ci]
 34c35ffd8 auto: WARN data update [skip ci]
 bd14635ea auto: WARN data update [skip ci]
 2b9dd1431 auto: WARN data update [skip ci]
-4674f19cf auto: WARN data update [skip ci]
 ```
 
 ---
 ## 📋 Recent Changelog (last 10 runs)
 
+- `2026-12-23T18:35:06.454327+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-12-23T04:10:11.465993+00:00` — +0 added, -616 removed, 0 employees (new)
 - `2026-12-22T18:44:31.823090+00:00` — +4 added, -0 removed, 149 employees (new)
 - `2026-12-20T03:02:45.047181+00:00` — +17 added, -0 removed, 1,594 employees (new)
@@ -259,4 +239,3 @@ bd14635ea auto: WARN data update [skip ci]
 - `2026-12-07T05:13:44.123500+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-12-06T19:49:17.701719+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-12-06T04:54:06.291539+00:00` — +0 added, -0 removed, 0 employees (new)
-- `2026-12-05T19:50:43.448601+00:00` — +0 added, -0 removed, 0 employees (new)

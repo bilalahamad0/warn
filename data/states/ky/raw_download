@@ -1,9 +1,24 @@
 [
  {
+  "date_received": "2026-12-18 00:00:00",
+  "region": "Western Kentucky",
+  "county": "McCracken",
+  "company": "H.B. Fuller Company",
+  "NAICS": 325520,
+  "employees": 84,
+  "closure_or_layoff": "Closure",
+  "date_effective": "2027-09-30 00:00:00",
+  "union_affected": "Both",
+  "source": "WARN Notice",
+  "notice_url": "https://kydev.my.salesforce.com/sfc/p/t00000004X3h/a/eq00000c7nVx/4ZU6H00H.SwRYjriNCKwK_CImZcDSLiHSD6j1QKlYCY",
+  "notice_number": "Notice 2882"
+ },
+ {
   "date_received": "2026-12-03 00:00:00",
   "region": "Western Kentucky",
   "county": "Christian",
   "company": "Amentum Services, Inc.",
+  "NAICS": 541330,
   "employees": 69,
   "closure_or_layoff": "Layoff",
   "date_effective": "2027-03-01 00:00:00",

@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-23T04:28:50.363012+00:00",
+  "last_updated": "2026-12-23T18:53:02.540886+00:00",
   "states_live": 47,
-  "total_records": 61356,
-  "total_employees": 6554940,
+  "total_records": 61361,
+  "total_employees": 6555188,
   "states": {
     "AK": {
       "name": "Alaska",
@@ -120,8 +120,8 @@
       "name": "Kentucky",
       "agency": "Kentucky Career Center (Education & Labor Cabinet)",
       "source_url": "https://kyworks.ky.gov/Services/Pages/Rapid-Response-Layoffs-and-Closures.aspx",
-      "total_records": 1246,
-      "total_employees": 157528
+      "total_records": 1247,
+      "total_employees": 157612
     },
     "LA": {
       "name": "Louisiana",
@@ -141,8 +141,8 @@
       "name": "Maryland",
       "agency": "Maryland Department of Labor",
       "source_url": "https://www.dllr.state.md.us/employment/warn.shtml",
-      "total_records": 1389,
-      "total_employees": 118148
+      "total_records": 1390,
+      "total_employees": 118173
     },
     "ME": {
       "name": "Maine",
@@ -183,8 +183,8 @@
       "name": "North Carolina",
       "agency": "North Carolina Department of Commerce",
       "source_url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports",
-      "total_records": 388,
-      "total_employees": 36742
+      "total_records": 390,
+      "total_employees": 36846
     },
     "ND": {
       "name": "North Dakota",
@@ -225,8 +225,8 @@
       "name": "New York",
       "agency": "New York State Department of Labor",
       "source_url": "https://public.tableau.com/views/WorkerAdjustmentRetrainingNotificationWARN/WARN.csv?%3Adisplay_static_image=y&%3AbootstrapWhenNotified=true&%3Aembed=true&%3Alanguage=en-US&:embed=y&:showVizHome=n&:apiID=host0",
-      "total_records": 5398,
-      "total_employees": 437875
+      "total_records": 5399,
+      "total_employees": 437910
     },
     "OH": {
       "name": "Ohio",
@@ -373615,7 +373615,19 @@
       "county": "Christian",
       "city": "",
       "address": "",
-      "industry": ""
+      "industry": "541330"
+    },
+    {
+      "state": "KY",
+      "company": "H.B. Fuller Company",
+      "notice_date": "2026-12-18",
+      "effective_date": "2027-09-30",
+      "employees": 84,
+      "layoff_type": "Closure",
+      "county": "McCracken",
+      "city": "",
+      "address": "",
+      "industry": "325520"
     },
     {
       "state": "LA",
@@ -395660,6 +395672,18 @@
       "city": "",
       "address": "2730 Shadelands Drive Walnut Creek, CA 94598",
       "industry": "624120"
+    },
+    {
+      "state": "MD",
+      "company": "Toby\u2019s Dinner Theatre",
+      "notice_date": "2026-12-21",
+      "effective_date": "2027-02-15",
+      "employees": 25,
+      "layoff_type": "Mass Layoff- Note: ( No job loss) Temporary closure due to transition to new facility",
+      "county": "Howard County",
+      "city": "",
+      "address": "5900 Symphony Woods Road Columbia, MD 21044",
+      "industry": "711110"
     },
     {
       "state": "ME",
@@ -419572,6 +419596,30 @@
       "county": "Durham",
       "city": "Durham",
       "address": "4018 Patriot Dr.",
+      "industry": ""
+    },
+    {
+      "state": "NC",
+      "company": "Greene Resources, Inc.",
+      "notice_date": "2026-12-22",
+      "effective_date": "2027-02-19",
+      "employees": 19,
+      "layoff_type": "Layoff Permanent",
+      "county": "Durham",
+      "city": "Durham",
+      "address": "4018 Patriot Dr.",
+      "industry": ""
+    },
+    {
+      "state": "NC",
+      "company": "American Roller Bearing",
+      "notice_date": "2026-12-22",
+      "effective_date": "2027-12-01",
+      "employees": 85,
+      "layoff_type": "Closure Permanent",
+      "county": "Burke",
+      "city": "Morganton",
+      "address": "307 Burke Drive",
       "industry": ""
     },
     {
@@ -528616,6 +528664,18 @@
       "county": "Bronx",
       "city": "",
       "address": "900 Intervale Avenue Bronx, NY, 10459",
+      "industry": ""
+    },
+    {
+      "state": "NY",
+      "company": "FAC Management Group LLC",
+      "notice_date": "2026-11-30",
+      "effective_date": "2027-02-28",
+      "employees": 35,
+      "layoff_type": "Closure Permanent",
+      "county": "Bronx",
+      "city": "",
+      "address": "2241 Southern Blvd. Bronx, NY, 10460",
       "industry": ""
     },
     {
