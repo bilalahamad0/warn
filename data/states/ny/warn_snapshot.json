@@ -1,9 +1,9 @@
 {
-  "total_records": 247,
-  "total_employees": 15264,
+  "total_records": 248,
+  "total_employees": 15299,
   "date_range_start": "2026-01-06",
   "date_range_end": "2026-12-03",
-  "last_updated": "2026-12-23T04:25:38.469974+00:00",
+  "last_updated": "2026-12-23T18:49:49.587743+00:00",
   "source_url": "https://public.tableau.com/views/WorkerAdjustmentRetrainingNotificationWARN/WARN.csv?%3Adisplay_static_image=y&%3AbootstrapWhenNotified=true&%3Aembed=true&%3Alanguage=en-US&:embed=y&:showVizHome=n&:apiID=host0",
   "records": [
     {
@@ -784,6 +784,18 @@
       "county": "Warren",
       "city": "",
       "address": "6030-6032 US-9 Chestertown, NY, 12817",
+      "industry": ""
+    },
+    {
+      "state": "NY",
+      "company": "FAC Management Group LLC",
+      "notice_date": "2026-11-30",
+      "effective_date": "2027-02-28",
+      "employees": 35,
+      "layoff_type": "Closure Permanent",
+      "county": "Bronx",
+      "city": "",
+      "address": "2241 Southern Blvd. Bronx, NY, 10460",
       "industry": ""
     },
     {

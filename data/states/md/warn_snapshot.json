@@ -1,11 +1,23 @@
 {
-  "total_records": 1437,
-  "total_employees": 119269,
+  "total_records": 1438,
+  "total_employees": 119294,
   "date_range_start": "2010-01-07",
-  "date_range_end": "2026-12-03",
-  "last_updated": "2026-12-23T04:18:03.425629+00:00",
+  "date_range_end": "2026-12-21",
+  "last_updated": "2026-12-23T18:43:08.414250+00:00",
   "source_url": "https://www.dllr.state.md.us/employment/warn.shtml",
   "records": [
+    {
+      "state": "MD",
+      "company": "Toby\u2019s Dinner Theatre",
+      "notice_date": "2026-12-21",
+      "effective_date": "2027-02-15",
+      "employees": 25,
+      "layoff_type": "Mass Layoff- Note: ( No job loss) Temporary closure due to transition to new facility",
+      "county": "Howard County",
+      "city": "",
+      "address": "5900 Symphony Woods Road Columbia, MD 21044",
+      "industry": "711110"
+    },
     {
       "state": "MD",
       "company": "The Catalight Foundation",

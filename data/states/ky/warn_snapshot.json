@@ -1,11 +1,23 @@
 {
-  "total_records": 460,
-  "total_employees": 55165,
+  "total_records": 461,
+  "total_employees": 55249,
   "date_range_start": "2017-01-25",
-  "date_range_end": "2026-12-03",
-  "last_updated": "2026-12-23T04:17:31.515511+00:00",
+  "date_range_end": "2026-12-18",
+  "last_updated": "2026-12-23T18:42:36.051998+00:00",
   "source_url": "https://kyworks.ky.gov/Services/Pages/Rapid-Response-Layoffs-and-Closures.aspx",
   "records": [
+    {
+      "state": "KY",
+      "company": "H.B. Fuller Company",
+      "notice_date": "2026-12-18",
+      "effective_date": "2027-09-30",
+      "employees": 84,
+      "layoff_type": "Closure",
+      "county": "McCracken",
+      "city": "",
+      "address": "",
+      "industry": "325520"
+    },
     {
       "state": "KY",
       "company": "Amentum Services, Inc.",
@@ -16,7 +28,7 @@
       "county": "Christian",
       "city": "",
       "address": "",
-      "industry": ""
+      "industry": "541330"
     },
     {
       "state": "KY",
