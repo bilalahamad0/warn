@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T18:27:34.231551+00:00",
+  "updated_at": "2026-12-25T04:12:46.263938+00:00",
   "candidates": [
     {
       "id": "9be2aaecfa36",
@@ -1447,6 +1447,42 @@
       "keys": [
         "CA:AbbVie Inc. - Teller Avenue__2027-02-02__5",
         "CA:AbbVie Inc. - Dupont Drive__2027-02-02__69"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "80e0d14c0841",
+      "created_at": "2026-12-25T04:12:46.263909+00:00",
+      "status": "pending",
+      "company": "Paramount",
+      "display": "Paramount",
+      "employees": 71,
+      "states": [
+        "NY"
+      ],
+      "per_state": {
+        "NY": 71
+      },
+      "sites": 1,
+      "card": {
+        "place": "New York, NY",
+        "effective": "Aug 20, 2026",
+        "employees": 71
+      },
+      "arm": "brand",
+      "reason": "known brand, 71 >= 50",
+      "text": "Paramount filed a WARN notice for 71 job cuts in New York, NY.\n\nEffective Aug 20, 2026.\n\n#layoffs #NewYork",
+      "thread": [],
+      "weighted_len": 106,
+      "warnings": [],
+      "keys": [
+        "NY:Paramount Skydance Corporation__2026-08-20__71"
       ],
       "approved_by": null,
       "approved_at": null,
