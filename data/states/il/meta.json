@@ -1,6 +1,6 @@
 {
-  "file_hash": "32f628ab8f6fb8723641df3d3dc17116",
-  "last_checked": "2026-12-26T03:58:28.949555+00:00",
+  "file_hash": "4c3f84e494eeb15e916c3a9242590ea5",
+  "last_checked": "2026-12-26T17:19:34.850358+00:00",
   "url": "https://apps.illinoisworknet.com/iebs/api/public/export?search=&layoffTypes=&trade=0&dateReportedStart=Invalid%20Date&dateReportedEnd=Invalid%20Date&statuses=4&reasons=&eventCauses=&naicsCodes=1&naicIndustries=&naics=&unionsInvolved=0&geolocation=1&cities=&counties=&lwias=&includeAdditionalLwias=false&edrs=&lat=0&lng=0&distance=.5&memberType=1&users=&accessList=&bookmarked=false",
   "bytes": 1207642
 }
