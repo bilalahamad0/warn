@@ -1,31 +1,57 @@
 # WARN Layoff Monitor — Diff Report
 
-**Generated:** 2026-12-26 17:30:35 UTC
+**Generated:** 2026-12-27 03:47:23 UTC
 
 ---
 ## 📊 Data Comparison (Latest vs Snapshot)
 
 | Metric | Snapshot | Latest | Δ |
 |--------|----------|--------|---|
-| Total records | 36 | 36 | +0/+0 |
-| Total employees | 2,560 | 2,560 | +0 |
+| Total records | 36 | 652 | +613/+0 |
+| Total employees | 2,560 | 36,603 | +34,043 |
 
-### ✅ No new entries.
+### ✅ New Entries (613 records)
+
+| Company | Employees | Effective Date | County |
+|---------|-----------|----------------|--------|
+| AEG Management Oakland LLC | 1,605 | 2026-12-31 | Alameda County |
+| Covenant Aviation Security, LLC | 1,279 | 2026-11-30 | San Francisco County |
+| Dreyer's Grand Ice Cream | 1,095 | 2026-12-19 | Kern County |
+| 24Hr Homecare | 875 | 2026-12-17 | Los Angeles County |
+| Ojai Valley Inn | 751 | 2027-01-04 | Ventura County |
+| 24Hr Homecare, LLC | 738 | 2026-09-15 | Los Angeles County |
+| Fender Musical Instruments Corporation | 533 | 2026-12-14 | Riverside County |
+| Dreyer's Grand Ice Cream | 448 | 2026-12-19 | Tulare County |
+| Qualcomm Incorporated | 442 | 2027-01-12 | San Diego County |
+| Randstad Inhouse Services, LLC (Dreyer's) | 426 | 2026-11-19 | Kern County |
+| Dole Packaged Foods LLC | 404 | 2027-01-20 | Merced County |
+| Jabil Inc. | 382 | 2026-11-23 | Santa Clara County |
+| HV Randall Foods, LLC | 339 | 2026-12-02 | Los Angeles County |
+| Straub Distributing Company | 329 | 2026-01-22 | Orange County |
+| CANUS Services LLC | 326 | 2027-01-25 | Orange County |
+| Visa | 320 | 2026-10-01 | San Mateo County |
+| Wisk Aero LLC | 306 | 2027-02-02 | Santa Clara County |
+| Oracle America, Inc. | 279 | 2026-11-13 | San Mateo County |
+| Netflix, Inc. | 267 | 2026-09-14 | Los Angeles County |
+| PayPal | 251 | 2026-10-30 | Santa Clara County |
 
 ---
 ## 📁 File vs Git Comparison
 
-- **Local `file.xlsx` hash:** `2c73db1b759812982a57b17b77afa3c5`
+- **Local `file.xlsx` hash:** `b6a8b2a206c4b1fcd08a09e89336f333`
 - **Committed hash:**          `2c73db1b759812982a57b17b77afa3c5`
-- ✅ Local file matches committed version
+- 🔴 **Local file differs from committed version**
 
 **Git status:**
 ```
-M data/states/ak/changelog.jsonl
+M data/changelog.jsonl
+ M data/meta.json
+ M data/states/ak/changelog.jsonl
  M data/states/ak/warn_cumulative.json
  M data/states/ak/warn_latest.json
  M data/states/ak/warn_snapshot.json
  M data/states/al/changelog.jsonl
+ M data/states/al/raw_download
  M data/states/al/warn_cumulative.json
  M data/states/al/warn_latest.json
  M data/states/al/warn_snapshot.json
@@ -112,10 +138,6 @@ M data/states/ak/changelog.jsonl
  M data/states/mn/warn_cumulative.json
  M data/states/mn/warn_latest.json
  M data/states/mn/warn_snapshot.json
- M data/states/mt/changelog.jsonl
- M data/states/mt/warn_cumulative.json
- M data/states/mt/warn_latest.json
- M data/states/mt/warn_snapshot.json
  M data/states/nc/changelog.jsonl
  M data/states/nc/meta.json
  M data/states/nc/warn_cumulative.json
@@ -209,20 +231,25 @@ M data/states/ak/changelog.jsonl
  M data/states/wv/warn_cumulative.json
  M data/states/wv/warn_latest.json
  M data/states/wv/warn_snapshot.json
+ M data/warn_cumulative.json
+ M data/warn_latest.json
+ M data/warn_snapshot.json
+ M file.xlsx
 ```
 
 **Recent commits:**
 ```
+20f5e216c auto: WARN data update [skip ci]
 c6b1c8c9c auto: WARN data update [skip ci]
 3a8b2101d auto: WARN data update [skip ci]
 f4a684e55 auto: WARN data update [skip ci]
 11250c3fa auto: WARN data update [skip ci]
-96d35f33b auto: WARN data update [skip ci]
 ```
 
 ---
 ## 📋 Recent Changelog (last 10 runs)
 
+- `2026-12-27T03:29:01.149691+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-12-23T18:35:06.454327+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-12-23T04:10:11.465993+00:00` — +0 added, -616 removed, 0 employees (new)
 - `2026-12-22T18:44:31.823090+00:00` — +4 added, -0 removed, 149 employees (new)
@@ -232,4 +259,3 @@ f4a684e55 auto: WARN data update [skip ci]
 - `2026-12-08T01:10:03.860105+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-12-07T05:13:44.123500+00:00` — +0 added, -0 removed, 0 employees (new)
 - `2026-12-06T19:49:17.701719+00:00` — +0 added, -0 removed, 0 employees (new)
-- `2026-12-06T04:54:06.291539+00:00` — +0 added, -0 removed, 0 employees (new)

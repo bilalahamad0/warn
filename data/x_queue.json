@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T17:31:31.532666+00:00",
+  "updated_at": "2026-12-27T03:48:01.938134+00:00",
   "candidates": [
     {
       "id": "9be2aaecfa36",
@@ -1242,7 +1242,7 @@
     {
       "id": "f3e91cb00ee2",
       "created_at": "2026-12-20T03:22:26.173754+00:00",
-      "status": "pending",
+      "status": "expired",
       "company": "hv randall foods",
       "display": "HV Randall Foods, LLC",
       "employees": 339,
@@ -1278,7 +1278,7 @@
     {
       "id": "cefd9f84c5bb",
       "created_at": "2026-12-20T03:22:26.173794+00:00",
-      "status": "pending",
+      "status": "expired",
       "company": "wisk aero",
       "display": "Wisk Aero LLC",
       "employees": 306,
@@ -1314,7 +1314,7 @@
     {
       "id": "18fca75615a4",
       "created_at": "2026-12-20T03:22:26.173819+00:00",
-      "status": "pending",
+      "status": "expired",
       "company": "Gap",
       "display": "Gap",
       "employees": 124,
@@ -1350,7 +1350,7 @@
     {
       "id": "84afb71dba29",
       "created_at": "2026-12-20T03:22:26.173840+00:00",
-      "status": "pending",
+      "status": "expired",
       "company": "UPS",
       "display": "UPS",
       "employees": 94,
