@@ -1,6 +1,6 @@
 # WARN Layoff Monitor — Diff Report
 
-**Generated:** 2026-12-27 03:47:23 UTC
+**Generated:** 2026-12-27 18:05:35 UTC
 
 ---
 ## 📊 Data Comparison (Latest vs Snapshot)
@@ -38,15 +38,13 @@
 ---
 ## 📁 File vs Git Comparison
 
-- **Local `file.xlsx` hash:** `b6a8b2a206c4b1fcd08a09e89336f333`
+- **Local `file.xlsx` hash:** `2c73db1b759812982a57b17b77afa3c5`
 - **Committed hash:**          `2c73db1b759812982a57b17b77afa3c5`
-- 🔴 **Local file differs from committed version**
+- ✅ Local file matches committed version
 
 **Git status:**
 ```
-M data/changelog.jsonl
- M data/meta.json
- M data/states/ak/changelog.jsonl
+M data/states/ak/changelog.jsonl
  M data/states/ak/warn_cumulative.json
  M data/states/ak/warn_latest.json
  M data/states/ak/warn_snapshot.json
@@ -138,6 +136,10 @@ M data/changelog.jsonl
  M data/states/mn/warn_cumulative.json
  M data/states/mn/warn_latest.json
  M data/states/mn/warn_snapshot.json
+ M data/states/mt/changelog.jsonl
+ M data/states/mt/warn_cumulative.json
+ M data/states/mt/warn_latest.json
+ M data/states/mt/warn_snapshot.json
  M data/states/nc/changelog.jsonl
  M data/states/nc/meta.json
  M data/states/nc/warn_cumulative.json
@@ -147,11 +149,6 @@ M data/changelog.jsonl
  M data/states/nd/warn_cumulative.json
  M data/states/nd/warn_latest.json
  M data/states/nd/warn_snapshot.json
- M data/states/ne/changelog.jsonl
- M data/states/ne/meta.json
- M data/states/ne/warn_cumulative.json
- M data/states/ne/warn_latest.json
- M data/states/ne/warn_snapshot.json
  M data/states/nj/changelog.jsonl
  M data/states/nj/meta.json
  M data/states/nj/warn_cumulative.json
@@ -231,19 +228,15 @@ M data/changelog.jsonl
  M data/states/wv/warn_cumulative.json
  M data/states/wv/warn_latest.json
  M data/states/wv/warn_snapshot.json
- M data/warn_cumulative.json
- M data/warn_latest.json
- M data/warn_snapshot.json
- M file.xlsx
 ```
 
 **Recent commits:**
 ```
+d2bb6a767 chore: weekly AI metrics update [skip actions]
+fb521ce15 ci: gate GitHub Actions to milestones/releases and remove redundant runs (#28)
+c8ed59b4d ci: optimize site-watchdog.yml triggers for monthly quota efficiency
+7f0dab8be auto: WARN data update [skip ci]
 20f5e216c auto: WARN data update [skip ci]
-c6b1c8c9c auto: WARN data update [skip ci]
-3a8b2101d auto: WARN data update [skip ci]
-f4a684e55 auto: WARN data update [skip ci]
-11250c3fa auto: WARN data update [skip ci]
 ```
 
 ---
