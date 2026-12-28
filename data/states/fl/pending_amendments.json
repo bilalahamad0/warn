@@ -1,0 +1,21 @@
+{
+  "count": 1,
+  "last_updated": "2026-12-28T22:16:51.637815+00:00",
+  "amendments": [
+    {
+      "company": "Host International, Inc.",
+      "county": "",
+      "city": "ORLANDO",
+      "notice_date": "2026-01-16",
+      "effective_date": "2026-01-30",
+      "employees": 122,
+      "old_effective_date": "2026-01-30",
+      "new_effective_date": "2026-01-30",
+      "old_employees": 117,
+      "new_employees": 122,
+      "key": "Host International, Inc.__2026-01-30__122",
+      "held_since": "2026-12-28T22:16:51.637771+00:00",
+      "revisions": 1
+    }
+  ]
+}

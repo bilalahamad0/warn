@@ -1,9 +1,9 @@
 {
   "total_records": 490,
-  "total_employees": 37349,
+  "total_employees": 37354,
   "date_range_start": "2025-01-02",
   "date_range_end": "2026-12-21",
-  "last_updated": "2026-12-28T04:01:55.887837+00:00",
+  "last_updated": "2026-12-28T22:03:15.346007+00:00",
   "source_url": "https://reactwarn.floridajobs.org/WarnList/Records",
   "records": [
     {
@@ -5540,18 +5540,6 @@
     },
     {
       "state": "FL",
-      "company": "Host International, Inc.",
-      "notice_date": "2026-01-16",
-      "effective_date": "2026-01-30",
-      "employees": 117,
-      "layoff_type": "",
-      "county": "",
-      "city": "ORLANDO",
-      "address": "1 Jeff Fuqua Blvd",
-      "industry": "Transportation and Warehousing"
-    },
-    {
-      "state": "FL",
       "company": "Health First Inc., and Health First Shared Services, Inc.",
       "notice_date": "2026-09-16",
       "effective_date": "2026-09-16",
@@ -5885,6 +5873,18 @@
       "city": "TAMPA",
       "address": "3504 Cragmont Drive, Suite 100",
       "industry": "Wholesale Trade"
+    },
+    {
+      "state": "FL",
+      "company": "Host International, Inc.",
+      "notice_date": "2026-01-16",
+      "effective_date": "2026-01-30",
+      "employees": 122,
+      "layoff_type": "",
+      "county": "",
+      "city": "ORLANDO",
+      "address": "1 Jeff Fuqua Blvd",
+      "industry": "Transportation and Warehousing"
     }
   ]
 }

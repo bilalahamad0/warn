@@ -1,9 +1,9 @@
 {
-  "total_records": 1016,
-  "total_employees": 142251,
+  "total_records": 1018,
+  "total_employees": 142569,
   "date_range_start": "2015-01-05",
-  "date_range_end": "2026-12-21",
-  "last_updated": "2026-12-28T04:09:54.255111+00:00",
+  "date_range_end": "2026-12-23",
+  "last_updated": "2026-12-28T22:12:19.110200+00:00",
   "source_url": "https://jfs.ohio.gov/job-workforce-services/job-programs-and-services/submit-a-warn-notice/current-public-notices-of-layoffs-and-closures",
   "records": [
     {
@@ -11655,6 +11655,30 @@
       "layoff_type": "Layoff",
       "county": "Marion",
       "city": "Marion",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "OH",
+      "company": "Havens of Ohio LLC",
+      "notice_date": "2026-12-23",
+      "effective_date": null,
+      "employees": 199,
+      "layoff_type": "Layoff",
+      "county": "Montgomery",
+      "city": "Dayton",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "OH",
+      "company": "Lisinski Law Firm",
+      "notice_date": "2026-12-23",
+      "effective_date": null,
+      "employees": 119,
+      "layoff_type": "Closure",
+      "county": "Franklin",
+      "city": "Dublin",
       "address": "",
       "industry": ""
     }
