@@ -1,6 +1,6 @@
 # WARN Layoff Monitor — Diff Report
 
-**Generated:** 2026-12-27 18:05:35 UTC
+**Generated:** 2026-12-28 04:13:13 UTC
 
 ---
 ## 📊 Data Comparison (Latest vs Snapshot)
@@ -49,7 +49,6 @@ M data/states/ak/changelog.jsonl
  M data/states/ak/warn_latest.json
  M data/states/ak/warn_snapshot.json
  M data/states/al/changelog.jsonl
- M data/states/al/raw_download
  M data/states/al/warn_cumulative.json
  M data/states/al/warn_latest.json
  M data/states/al/warn_snapshot.json
@@ -149,6 +148,12 @@ M data/states/ak/changelog.jsonl
  M data/states/nd/warn_cumulative.json
  M data/states/nd/warn_latest.json
  M data/states/nd/warn_snapshot.json
+ M data/states/ne/changelog.jsonl
+ M data/states/ne/meta.json
+ M data/states/ne/raw_download
+ M data/states/ne/warn_cumulative.json
+ M data/states/ne/warn_latest.json
+ M data/states/ne/warn_snapshot.json
  M data/states/nj/changelog.jsonl
  M data/states/nj/meta.json
  M data/states/nj/warn_cumulative.json
@@ -232,11 +237,11 @@ M data/states/ak/changelog.jsonl
 
 **Recent commits:**
 ```
+28f2c433a auto: WARN data update [skip ci]
 d2bb6a767 chore: weekly AI metrics update [skip actions]
 fb521ce15 ci: gate GitHub Actions to milestones/releases and remove redundant runs (#28)
 c8ed59b4d ci: optimize site-watchdog.yml triggers for monthly quota efficiency
 7f0dab8be auto: WARN data update [skip ci]
-20f5e216c auto: WARN data update [skip ci]
 ```
 
 ---
