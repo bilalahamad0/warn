@@ -1,6 +1,6 @@
 # WARN Layoff Monitor — Diff Report
 
-**Generated:** 2026-12-28 22:15:45 UTC
+**Generated:** 2026-12-29 05:37:28 UTC
 
 ---
 ## 📊 Data Comparison (Latest vs Snapshot)
@@ -73,7 +73,6 @@ M data/states/ak/changelog.jsonl
  M data/states/de/warn_latest.json
  M data/states/de/warn_snapshot.json
  M data/states/fl/changelog.jsonl
- M data/states/fl/raw_download
  M data/states/fl/warn_cumulative.json
  M data/states/fl/warn_latest.json
  M data/states/fl/warn_snapshot.json
@@ -151,7 +150,6 @@ M data/states/ak/changelog.jsonl
  M data/states/nd/warn_snapshot.json
  M data/states/ne/changelog.jsonl
  M data/states/ne/meta.json
- M data/states/ne/raw_download
  M data/states/ne/warn_cumulative.json
  M data/states/ne/warn_latest.json
  M data/states/ne/warn_snapshot.json
@@ -171,7 +169,6 @@ M data/states/ak/changelog.jsonl
  M data/states/ny/warn_latest.json
  M data/states/ny/warn_snapshot.json
  M data/states/oh/changelog.jsonl
- M data/states/oh/raw_download
  M data/states/oh/warn_cumulative.json
  M data/states/oh/warn_latest.json
  M data/states/oh/warn_snapshot.json
@@ -187,7 +184,6 @@ M data/states/ak/changelog.jsonl
  M data/states/or/warn_latest.json
  M data/states/or/warn_snapshot.json
  M data/states/pa/changelog.jsonl
- M data/states/pa/meta.json
  M data/states/pa/warn_cumulative.json
  M data/states/pa/warn_latest.json
  M data/states/pa/warn_snapshot.json
@@ -233,11 +229,11 @@ M data/states/ak/changelog.jsonl
 
 **Recent commits:**
 ```
+abccd212a auto: WARN data update [skip ci]
 32f03fa95 auto: WARN data update [skip ci]
 28f2c433a auto: WARN data update [skip ci]
 d2bb6a767 chore: weekly AI metrics update [skip actions]
 fb521ce15 ci: gate GitHub Actions to milestones/releases and remove redundant runs (#28)
-c8ed59b4d ci: optimize site-watchdog.yml triggers for monthly quota efficiency
 ```
 
 ---

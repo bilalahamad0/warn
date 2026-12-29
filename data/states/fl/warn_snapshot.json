@@ -1,9 +1,9 @@
 {
   "total_records": 498,
-  "total_employees": 38236,
+  "total_employees": 38241,
   "date_range_start": "2025-01-02",
   "date_range_end": "2026-12-21",
-  "last_updated": "2026-12-28T04:01:55.881495+00:00",
+  "last_updated": "2026-12-28T22:03:15.339807+00:00",
   "source_url": "https://reactwarn.floridajobs.org/WarnList/Records",
   "records": [
     {
@@ -5795,7 +5795,7 @@
       "company": "Host International, Inc.",
       "notice_date": "2026-01-16",
       "effective_date": "2026-01-30",
-      "employees": 117,
+      "employees": 122,
       "layoff_type": "",
       "county": "",
       "city": "ORLANDO",
