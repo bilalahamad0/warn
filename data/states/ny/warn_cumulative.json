@@ -1,9 +1,9 @@
 {
-  "total_records": 4852,
-  "total_employees": 423093,
+  "total_records": 4854,
+  "total_employees": 423126,
   "date_range_start": "2016-01-04",
   "date_range_end": "2026-12-03",
-  "last_updated": "2026-12-29T05:34:05.238745+00:00",
+  "last_updated": "2026-12-29T19:44:10.049721+00:00",
   "source_url": "https://public.tableau.com/views/WorkerAdjustmentRetrainingNotificationWARN/WARN.csv?%3Adisplay_static_image=y&%3AbootstrapWhenNotified=true&%3Aembed=true&%3Alanguage=en-US&:embed=y&:showVizHome=n&:apiID=host0",
   "records": [
     {
@@ -58228,6 +58228,30 @@
       "county": "New York",
       "city": "",
       "address": "767 Fifth Avenue New York, NY, 10153",
+      "industry": ""
+    },
+    {
+      "state": "NY",
+      "company": "Hudson Valley Chicken LLC",
+      "notice_date": "2026-11-20",
+      "effective_date": "2026-11-20",
+      "employees": 1,
+      "layoff_type": "Layoff Permanent",
+      "county": "Sullivan",
+      "city": "",
+      "address": "346 Airport Rd Mongaup Valley, NY, 12762",
+      "industry": ""
+    },
+    {
+      "state": "NY",
+      "company": "HVFG LLC",
+      "notice_date": "2026-11-20",
+      "effective_date": "2026-11-20",
+      "employees": 32,
+      "layoff_type": "Layoff Permanent",
+      "county": "Sullivan",
+      "city": "",
+      "address": "346 Airport Rd Mongaup Valley, NY, 12762",
       "industry": ""
     }
   ]

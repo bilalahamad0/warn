@@ -1,9 +1,9 @@
 {
-  "total_records": 1018,
+  "total_records": 1019,
   "total_employees": 142569,
   "date_range_start": "2015-01-05",
-  "date_range_end": "2026-12-23",
-  "last_updated": "2026-12-29T05:34:07.206531+00:00",
+  "date_range_end": "2026-12-24",
+  "last_updated": "2026-12-29T19:44:12.130653+00:00",
   "source_url": "https://jfs.ohio.gov/job-workforce-services/job-programs-and-services/submit-a-warn-notice/current-public-notices-of-layoffs-and-closures",
   "records": [
     {
@@ -11679,6 +11679,18 @@
       "layoff_type": "Closure",
       "county": "Franklin",
       "city": "Dublin",
+      "address": "",
+      "industry": ""
+    },
+    {
+      "state": "OH",
+      "company": "InfoCision, Inc.",
+      "notice_date": "2026-12-24",
+      "effective_date": null,
+      "employees": 0,
+      "layoff_type": "Layoff",
+      "county": "Summit",
+      "city": "Akron",
       "address": "",
       "industry": ""
     }
