@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T04:28:35.601899+00:00",
+  "updated_at": "2026-12-30T19:18:51.910001+00:00",
   "candidates": [
     {
       "id": "9be2aaecfa36",
@@ -1483,6 +1483,78 @@
       "warnings": [],
       "keys": [
         "NY:Paramount Skydance Corporation__2026-08-20__71"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "15991924b834",
+      "created_at": "2026-12-30T19:18:51.909951+00:00",
+      "status": "pending",
+      "company": "pacifica hospital of the valley",
+      "display": "Pacifica Hospital of the Valley",
+      "employees": 714,
+      "states": [
+        "CA"
+      ],
+      "per_state": {
+        "CA": 714
+      },
+      "sites": 1,
+      "card": {
+        "place": "Los Angeles County, CA",
+        "effective": "Jan 7, 2027",
+        "employees": 714
+      },
+      "arm": "size",
+      "reason": "714 >= 250",
+      "text": "Pacifica Hospital of the Valley filed a WARN notice for 714 job cuts in Los Angeles County, CA.\n\nEffective Jan 7, 2027.\n\n#layoffs #California",
+      "thread": [],
+      "weighted_len": 141,
+      "warnings": [],
+      "keys": [
+        "CA:Pacifica Hospital of the Valley dba Pacifica Hospital__2027-01-07__714"
+      ],
+      "approved_by": null,
+      "approved_at": null,
+      "rejected_reason": null,
+      "tweet_id": null,
+      "posted_at": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "151d63b99d12",
+      "created_at": "2026-12-30T19:18:51.909991+00:00",
+      "status": "pending",
+      "company": "Broadcom",
+      "display": "Broadcom",
+      "employees": 62,
+      "states": [
+        "CA"
+      ],
+      "per_state": {
+        "CA": 62
+      },
+      "sites": 1,
+      "card": {
+        "place": "Santa Clara County, CA",
+        "effective": "Feb 26, 2027",
+        "employees": 62
+      },
+      "arm": "tech",
+      "reason": "tech brand, 62 >= 25",
+      "text": "Broadcom filed a WARN notice for 62 job cuts in Santa Clara County, CA.\n\nEffective Feb 26, 2027.\n\n#layoffs #California",
+      "thread": [],
+      "weighted_len": 118,
+      "warnings": [],
+      "keys": [
+        "CA:Broadcom Inc.__2027-02-26__62"
       ],
       "approved_by": null,
       "approved_at": null,

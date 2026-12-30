@@ -2,13 +2,39 @@
   "scope": "ca",
   "state": "CA",
   "coverage_start": "2025-01-01",
-  "last_updated": "2026-12-30T04:28:01.688120+00:00",
+  "last_updated": "2026-12-30T19:18:07.051213+00:00",
   "source_url": "https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn_report1.xlsx",
-  "total_records": 2255,
-  "total_employees": 127124,
+  "total_records": 2258,
+  "total_employees": 128073,
   "date_range_start": "2025-01-03",
-  "date_range_end": "2026-12-18",
+  "date_range_end": "2026-12-22",
   "records": [
+    {
+      "company": "Pacifica Hospital of the Valley dba Pacifica Hospital",
+      "notice_date": "2026-12-22",
+      "effective_date": "2027-01-07",
+      "employees": 714,
+      "layoff_type": "Closure Permanent",
+      "county": "Los Angeles County",
+      "city": "",
+      "address": "9449 San Fernando Rd.  Sun Valley CA 91352",
+      "industry": "62 Healthcare and Social Assistance",
+      "state": "CA",
+      "_is_new": true
+    },
+    {
+      "company": "Broadcom Inc.",
+      "notice_date": "2026-12-21",
+      "effective_date": "2027-02-26",
+      "employees": 62,
+      "layoff_type": "Layoff Permanent",
+      "county": "Santa Clara County",
+      "city": "",
+      "address": "270 Innovation Drive  San Jose CA 95134",
+      "industry": "31-33 Manufacturing",
+      "state": "CA",
+      "_is_new": true
+    },
     {
       "company": "Sunrise Brands, LLC",
       "notice_date": "2026-12-18",
@@ -34,6 +60,19 @@
       "industry": "31-33 Manufacturing",
       "state": "CA",
       "_is_new": false
+    },
+    {
+      "company": "Vanta, Inc.",
+      "notice_date": "2026-12-18",
+      "effective_date": "2026-12-18",
+      "employees": 117,
+      "layoff_type": "Layoff Permanent",
+      "county": "San Francisco County",
+      "city": "",
+      "address": "655 Montgomery Street, Suite 1600  San Francisco CA 94111",
+      "industry": "54 Professional Scientific and Technical Services",
+      "state": "CA",
+      "_is_new": true
     },
     {
       "company": "University of Southern California",
@@ -1908,19 +1947,6 @@
       "_is_new": false
     },
     {
-      "company": "Ellison Institute, LLC dba Ellison Medical Institute",
-      "notice_date": "2026-11-04",
-      "effective_date": "2027-01-03",
-      "employees": 88,
-      "layoff_type": "Layoff Permanent",
-      "county": "Los Angeles County",
-      "city": "",
-      "address": "12414 Exposition Boulevard  Los Angeles CA 90064",
-      "industry": "54 Professional Scientific and Technical Services",
-      "state": "CA",
-      "_is_new": false
-    },
-    {
       "company": "National Distribution Centers, LLC",
       "notice_date": "2026-11-04",
       "effective_date": "2027-01-04",
@@ -1932,6 +1958,19 @@
       "industry": "48-49 Transportation and Warehousing",
       "state": "CA",
       "_is_new": false
+    },
+    {
+      "company": "Ellison Institute, LLC dba Ellison Medical Institute",
+      "notice_date": "2026-11-04",
+      "effective_date": "2027-01-03",
+      "employees": 101,
+      "layoff_type": "Layoff Permanent",
+      "county": "Los Angeles County",
+      "city": "",
+      "address": "12414 Exposition Boulevard  Los Angeles CA 90064",
+      "industry": "54 Professional Scientific and Technical Services",
+      "state": "CA",
+      "_is_new": true
     },
     {
       "company": "Crinetics Pharmaceuticals, Inc.",
@@ -6029,19 +6068,6 @@
       "_is_new": false
     },
     {
-      "company": "Arsenal Biosciences, Inc.",
-      "notice_date": "2026-08-31",
-      "effective_date": "2026-10-29",
-      "employees": 58,
-      "layoff_type": "Layoff Permanent",
-      "county": "San Mateo County",
-      "city": "",
-      "address": "329 Oyster Point Blvd  South San Francisco CA 94080",
-      "industry": "54 Professional Scientific and Technical Services",
-      "state": "CA",
-      "_is_new": false
-    },
-    {
       "company": "PayPal",
       "notice_date": "2026-08-31",
       "effective_date": "2026-10-30",
@@ -6053,6 +6079,19 @@
       "industry": "52 Finance and Insurance",
       "state": "CA",
       "_is_new": false
+    },
+    {
+      "company": "Arsenal Biosciences, Inc.",
+      "notice_date": "2026-08-31",
+      "effective_date": "2026-10-29",
+      "employees": 101,
+      "layoff_type": "Layoff Permanent",
+      "county": "San Mateo County",
+      "city": "",
+      "address": "329 Oyster Point Blvd  South San Francisco CA 94080",
+      "industry": "54 Professional Scientific and Technical Services",
+      "state": "CA",
+      "_is_new": true
     },
     {
       "company": "Astrion",

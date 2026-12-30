@@ -1,9 +1,9 @@
 {
-  "total_records": 2192,
-  "total_employees": 121808,
+  "total_records": 2195,
+  "total_employees": 122757,
   "date_range_start": "2001-11-10",
-  "date_range_end": "2026-12-18",
-  "last_updated": "2026-12-27T03:29:01.162039+00:00",
+  "date_range_end": "2026-12-22",
+  "last_updated": "2026-12-30T19:02:59.562345+00:00",
   "source_url": "https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn_report1.xlsx",
   "records": [
     {
@@ -19997,18 +19997,6 @@
     },
     {
       "state": "CA",
-      "company": "Arsenal Biosciences, Inc.",
-      "notice_date": "2026-08-31",
-      "effective_date": "2026-10-29",
-      "employees": 58,
-      "layoff_type": "Layoff Permanent",
-      "county": "San Mateo County",
-      "city": "",
-      "address": "329 Oyster Point Blvd  South San Francisco CA 94080",
-      "industry": "54 Professional Scientific and Technical Services"
-    },
-    {
-      "state": "CA",
       "company": "Foundation for California Community Colleges",
       "notice_date": "2026-09-02",
       "effective_date": "2026-10-30",
@@ -23333,18 +23321,6 @@
     },
     {
       "state": "CA",
-      "company": "Ellison Institute, LLC dba Ellison Medical Institute",
-      "notice_date": "2026-11-04",
-      "effective_date": "2027-01-03",
-      "employees": 88,
-      "layoff_type": "Layoff Permanent",
-      "county": "Los Angeles County",
-      "city": "",
-      "address": "12414 Exposition Boulevard  Los Angeles CA 90064",
-      "industry": "54 Professional Scientific and Technical Services"
-    },
-    {
-      "state": "CA",
       "company": "Ojai Valley Inn",
       "notice_date": "2026-10-21",
       "effective_date": "2027-01-04",
@@ -26065,6 +26041,66 @@
       "county": "San Francisco County",
       "city": "",
       "address": "655 Montgomery Street, Suite 1500  San Francisco CA 94111",
+      "industry": "31-33 Manufacturing"
+    },
+    {
+      "state": "CA",
+      "company": "Arsenal Biosciences, Inc.",
+      "notice_date": "2026-08-31",
+      "effective_date": "2026-10-29",
+      "employees": 101,
+      "layoff_type": "Layoff Permanent",
+      "county": "San Mateo County",
+      "city": "",
+      "address": "329 Oyster Point Blvd  South San Francisco CA 94080",
+      "industry": "54 Professional Scientific and Technical Services"
+    },
+    {
+      "state": "CA",
+      "company": "Vanta, Inc.",
+      "notice_date": "2026-12-18",
+      "effective_date": "2026-12-18",
+      "employees": 117,
+      "layoff_type": "Layoff Permanent",
+      "county": "San Francisco County",
+      "city": "",
+      "address": "655 Montgomery Street, Suite 1600  San Francisco CA 94111",
+      "industry": "54 Professional Scientific and Technical Services"
+    },
+    {
+      "state": "CA",
+      "company": "Ellison Institute, LLC dba Ellison Medical Institute",
+      "notice_date": "2026-11-04",
+      "effective_date": "2027-01-03",
+      "employees": 101,
+      "layoff_type": "Layoff Permanent",
+      "county": "Los Angeles County",
+      "city": "",
+      "address": "12414 Exposition Boulevard  Los Angeles CA 90064",
+      "industry": "54 Professional Scientific and Technical Services"
+    },
+    {
+      "state": "CA",
+      "company": "Pacifica Hospital of the Valley dba Pacifica Hospital",
+      "notice_date": "2026-12-22",
+      "effective_date": "2027-01-07",
+      "employees": 714,
+      "layoff_type": "Closure Permanent",
+      "county": "Los Angeles County",
+      "city": "",
+      "address": "9449 San Fernando Rd.  Sun Valley CA 91352",
+      "industry": "62 Healthcare and Social Assistance"
+    },
+    {
+      "state": "CA",
+      "company": "Broadcom Inc.",
+      "notice_date": "2026-12-21",
+      "effective_date": "2027-02-26",
+      "employees": 62,
+      "layoff_type": "Layoff Permanent",
+      "county": "Santa Clara County",
+      "city": "",
+      "address": "270 Innovation Drive  San Jose CA 95134",
       "industry": "31-33 Manufacturing"
     }
   ]
