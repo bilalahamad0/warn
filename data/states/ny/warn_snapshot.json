@@ -1,9 +1,9 @@
 {
-  "total_records": 250,
-  "total_employees": 15411,
+  "total_records": 252,
+  "total_employees": 15444,
   "date_range_start": "2026-01-06",
   "date_range_end": "2026-12-03",
-  "last_updated": "2026-12-29T05:34:05.212577+00:00",
+  "last_updated": "2026-12-29T19:44:10.029197+00:00",
   "source_url": "https://public.tableau.com/views/WorkerAdjustmentRetrainingNotificationWARN/WARN.csv?%3Adisplay_static_image=y&%3AbootstrapWhenNotified=true&%3Aembed=true&%3Alanguage=en-US&:embed=y&:showVizHome=n&:apiID=host0",
   "records": [
     {
@@ -1064,6 +1064,18 @@
     },
     {
       "state": "NY",
+      "company": "Hudson Valley Chicken LLC",
+      "notice_date": "2026-11-20",
+      "effective_date": "2026-11-20",
+      "employees": 1,
+      "layoff_type": "Layoff Permanent",
+      "county": "Sullivan",
+      "city": "",
+      "address": "346 Airport Rd Mongaup Valley, NY, 12762",
+      "industry": ""
+    },
+    {
+      "state": "NY",
       "company": "Hudson Valley Fish Farm, Inc.",
       "notice_date": "2026-07-30",
       "effective_date": "2026-10-28",
@@ -1072,6 +1084,18 @@
       "county": "Columbia",
       "city": "",
       "address": "4269 Route 9 Hudson, NY, 12534",
+      "industry": ""
+    },
+    {
+      "state": "NY",
+      "company": "HVFG LLC",
+      "notice_date": "2026-11-20",
+      "effective_date": "2026-11-20",
+      "employees": 32,
+      "layoff_type": "Layoff Permanent",
+      "county": "Sullivan",
+      "city": "",
+      "address": "346 Airport Rd Mongaup Valley, NY, 12762",
       "industry": ""
     },
     {
