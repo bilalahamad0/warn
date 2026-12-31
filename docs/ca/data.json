@@ -2,7 +2,7 @@
   "scope": "ca",
   "state": "CA",
   "coverage_start": "2025-01-01",
-  "last_updated": "2026-12-30T19:18:07.051213+00:00",
+  "last_updated": "2026-12-31T04:41:41.145504+00:00",
   "source_url": "https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn_report1.xlsx",
   "total_records": 2258,
   "total_employees": 128073,
@@ -20,7 +20,7 @@
       "address": "9449 San Fernando Rd.  Sun Valley CA 91352",
       "industry": "62 Healthcare and Social Assistance",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "Broadcom Inc.",
@@ -33,7 +33,7 @@
       "address": "270 Innovation Drive  San Jose CA 95134",
       "industry": "31-33 Manufacturing",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "Sunrise Brands, LLC",
@@ -72,7 +72,7 @@
       "address": "655 Montgomery Street, Suite 1600  San Francisco CA 94111",
       "industry": "54 Professional Scientific and Technical Services",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "University of Southern California",
@@ -1970,7 +1970,7 @@
       "address": "12414 Exposition Boulevard  Los Angeles CA 90064",
       "industry": "54 Professional Scientific and Technical Services",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "Crinetics Pharmaceuticals, Inc.",
@@ -6091,7 +6091,7 @@
       "address": "329 Oyster Point Blvd  South San Francisco CA 94080",
       "industry": "54 Professional Scientific and Technical Services",
       "state": "CA",
-      "_is_new": true
+      "_is_new": false
     },
     {
       "company": "Astrion",

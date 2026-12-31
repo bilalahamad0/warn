@@ -1,9 +1,9 @@
 {
-  "total_records": 1389,
-  "total_employees": 187963,
+  "total_records": 1388,
+  "total_employees": 187932,
   "date_range_start": "1988-11-28",
   "date_range_end": "2026-12-08",
-  "last_updated": "2026-12-30T04:24:50.547311+00:00",
+  "last_updated": "2026-12-30T19:14:52.405602+00:00",
   "source_url": "https://ccwd.hecc.oregon.gov/Layoff/WARN",
   "records": [
     {
@@ -60,18 +60,6 @@
       "notice_date": "2026-10-30",
       "effective_date": "2027-02-28",
       "employees": 42,
-      "layoff_type": "Large Layoff - 10 or more workers",
-      "county": "",
-      "city": "Portland",
-      "address": "",
-      "industry": ""
-    },
-    {
-      "state": "OR",
-      "company": "LTGH - Morrison Long-Term Group Home",
-      "notice_date": "2026-10-30",
-      "effective_date": "2026-12-31",
-      "employees": 31,
       "layoff_type": "Large Layoff - 10 or more workers",
       "county": "",
       "city": "Portland",
