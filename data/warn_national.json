@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-31T04:41:41.145504+00:00",
+  "last_updated": "2026-12-31T19:40:01.387658+00:00",
   "states_live": 47,
-  "total_records": 61376,
-  "total_employees": 6557102,
+  "total_records": 61383,
+  "total_employees": 6557388,
   "states": {
     "AK": {
       "name": "Alaska",
@@ -183,8 +183,8 @@
       "name": "North Carolina",
       "agency": "North Carolina Department of Commerce",
       "source_url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports",
-      "total_records": 390,
-      "total_employees": 36846
+      "total_records": 394,
+      "total_employees": 37003
     },
     "ND": {
       "name": "North Dakota",
@@ -267,8 +267,8 @@
       "name": "South Carolina",
       "agency": "South Carolina Department of Employment and Workforce",
       "source_url": "https://scworks.org/employer/employer-programs/risk-closing/layoff-notification-reports",
-      "total_records": 613,
-      "total_employees": 81968
+      "total_records": 616,
+      "total_employees": 82097
     },
     "SD": {
       "name": "South Dakota",
@@ -419671,6 +419671,54 @@
       "industry": ""
     },
     {
+      "state": "NC",
+      "company": "EnergySolutions Nuclear Services",
+      "notice_date": "2026-12-30",
+      "effective_date": "2027-01-05",
+      "employees": 53,
+      "layoff_type": "Layoff Permanent",
+      "county": "Brunswick",
+      "city": "Southport",
+      "address": "8470 River Road SE",
+      "industry": ""
+    },
+    {
+      "state": "NC",
+      "company": "EnergySolutions Nuclear Services",
+      "notice_date": "2026-12-30",
+      "effective_date": "2027-01-05",
+      "employees": 22,
+      "layoff_type": "Layoff Permanent",
+      "county": "Wake",
+      "city": "New Hill",
+      "address": "5413 Shearon Harris Road",
+      "industry": ""
+    },
+    {
+      "state": "NC",
+      "company": "EnergySolutions Nuclear Services",
+      "notice_date": "2026-12-30",
+      "effective_date": "2027-01-05",
+      "employees": 34,
+      "layoff_type": "Layoff Permanent",
+      "county": "Mecklenburg",
+      "city": "Huntersville",
+      "address": "12700 Hagers Ferry Road",
+      "industry": ""
+    },
+    {
+      "state": "NC",
+      "company": "ACTS Airport Services, Inc.",
+      "notice_date": "2026-12-30",
+      "effective_date": "2027-03-01",
+      "employees": 48,
+      "layoff_type": "Layoff Permanent",
+      "county": "Mecklenburg",
+      "city": "Charlotte",
+      "address": "5501 Josh Birmingham Parkway",
+      "industry": ""
+    },
+    {
       "state": "ND",
       "company": "EGS Customer Care Inc",
       "notice_date": "2015-07-31",
@@ -582352,6 +582400,42 @@
       "county": "Charleston",
       "city": "",
       "address": "2066 Sam Rittenburg Rd., Charleston, SC 29407",
+      "industry": ""
+    },
+    {
+      "state": "SC",
+      "company": "EnergySolutions Nuclear Services",
+      "notice_date": "2026-12-30",
+      "effective_date": "2027-01-05",
+      "employees": 40,
+      "layoff_type": "Permanent Layoff",
+      "county": "York",
+      "city": "",
+      "address": "4800 Concord Road, York, SC 29745",
+      "industry": ""
+    },
+    {
+      "state": "SC",
+      "company": "EnergySolutions Nuclear Services",
+      "notice_date": "2026-12-30",
+      "effective_date": "2027-01-05",
+      "employees": 14,
+      "layoff_type": "Permanent Layoff",
+      "county": "Darlington",
+      "city": "",
+      "address": "3581 West Entrance Road, Hartsville, SC 29550",
+      "industry": ""
+    },
+    {
+      "state": "SC",
+      "company": "EnergySolutions Nuclear Services",
+      "notice_date": "2026-12-30",
+      "effective_date": "2027-01-05",
+      "employees": 75,
+      "layoff_type": "Permanent Layoff",
+      "county": "Oconee",
+      "city": "",
+      "address": "7800 Rochester Highway, Seneca, SC 29672",
       "industry": ""
     },
     {

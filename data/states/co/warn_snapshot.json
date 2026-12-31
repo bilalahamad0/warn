@@ -1,9 +1,9 @@
 {
-  "total_records": 873,
-  "total_employees": 88949,
+  "total_records": 874,
+  "total_employees": 88963,
   "date_range_start": "2015-01-02",
-  "date_range_end": "2026-12-08",
-  "last_updated": "2026-12-30T19:03:22.260510+00:00",
+  "date_range_end": "2026-12-30",
+  "last_updated": "2026-12-31T04:24:57.313906+00:00",
   "source_url": "https://cdle.colorado.gov/employers/layoff-separations/layoff-warn-list",
   "records": [
     {
@@ -653,6 +653,18 @@
       "city": "",
       "address": "",
       "industry": "541330 \u2013 Engineering Services (also 541512 \u2013 Computer Systems Design Services)"
+    },
+    {
+      "state": "CO",
+      "company": "TIAA-Update",
+      "notice_date": "2026-12-30",
+      "effective_date": "2027-03-01",
+      "employees": 14,
+      "layoff_type": "Closure of Denver location",
+      "county": "Denver, RA (Broomfield)",
+      "city": "",
+      "address": "",
+      "industry": "52: Finance and Insurance"
     },
     {
       "state": "CO",
