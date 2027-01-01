@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-31T19:40:01.387658+00:00",
+  "last_updated": "2027-01-01T04:55:12.866581+00:00",
   "states_live": 47,
-  "total_records": 61383,
-  "total_employees": 6557388,
+  "total_records": 61384,
+  "total_employees": 6557551,
   "states": {
     "AK": {
       "name": "Alaska",
@@ -49,7 +49,7 @@
     "DC": {
       "name": "District of Columbia",
       "agency": "District of Columbia Department of Employment Services",
-      "source_url": "https://does.dc.gov/page/industry-closings-and-layoffs-warn-notifications-2026",
+      "source_url": "https://does.dc.gov/page/industry-closings-and-layoffs-warn-notifications-2027",
       "total_records": 144,
       "total_employees": 26328
     },
@@ -141,8 +141,8 @@
       "name": "Maryland",
       "agency": "Maryland Department of Labor",
       "source_url": "https://www.dllr.state.md.us/employment/warn.shtml",
-      "total_records": 1390,
-      "total_employees": 118173
+      "total_records": 1391,
+      "total_employees": 118336
     },
     "ME": {
       "name": "Maine",
@@ -395732,6 +395732,18 @@
       "city": "",
       "address": "5900 Symphony Woods Road Columbia, MD 21044",
       "industry": "711110"
+    },
+    {
+      "state": "MD",
+      "company": "Nexion Health Managment, Inc.",
+      "notice_date": "2026-12-30",
+      "effective_date": "2027-03-01",
+      "employees": 163,
+      "layoff_type": "Plant Closure",
+      "county": "Carroll County",
+      "city": "",
+      "address": "6937 Warfield Avenue Sykesville, MD 21784",
+      "industry": "623110"
     },
     {
       "state": "ME",

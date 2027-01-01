@@ -1,11 +1,23 @@
 {
-  "total_records": 1438,
-  "total_employees": 119294,
+  "total_records": 1439,
+  "total_employees": 119457,
   "date_range_start": "2010-01-07",
-  "date_range_end": "2026-12-21",
-  "last_updated": "2026-12-31T19:31:52.280873+00:00",
+  "date_range_end": "2026-12-30",
+  "last_updated": "2027-01-01T04:48:09.396262+00:00",
   "source_url": "https://www.dllr.state.md.us/employment/warn.shtml",
   "records": [
+    {
+      "state": "MD",
+      "company": "Nexion Health Managment, Inc.",
+      "notice_date": "2026-12-30",
+      "effective_date": "2027-03-01",
+      "employees": 163,
+      "layoff_type": "Plant Closure",
+      "county": "Carroll County",
+      "city": "",
+      "address": "6937 Warfield Avenue Sykesville, MD 21784",
+      "industry": "623110"
+    },
     {
       "state": "MD",
       "company": "Toby\u2019s Dinner Theatre",

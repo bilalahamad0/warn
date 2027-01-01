@@ -1,9 +1,9 @@
 {
-  "total_records": 390,
-  "total_employees": 36735,
+  "total_records": 394,
+  "total_employees": 36892,
   "date_range_start": "2022-01-25",
-  "date_range_end": "2026-12-22",
-  "last_updated": "2026-12-31T04:37:16.097864+00:00",
+  "date_range_end": "2026-12-30",
+  "last_updated": "2026-12-31T19:35:34.720725+00:00",
   "source_url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports",
   "records": [
     {
@@ -4684,6 +4684,54 @@
       "county": "Burke",
       "city": "Morganton",
       "address": "307 Burke Drive",
+      "industry": ""
+    },
+    {
+      "state": "NC",
+      "company": "EnergySolutions Nuclear Services",
+      "notice_date": "2026-12-30",
+      "effective_date": "2027-01-05",
+      "employees": 53,
+      "layoff_type": "Layoff Permanent",
+      "county": "Brunswick",
+      "city": "Southport",
+      "address": "8470 River Road SE",
+      "industry": ""
+    },
+    {
+      "state": "NC",
+      "company": "EnergySolutions Nuclear Services",
+      "notice_date": "2026-12-30",
+      "effective_date": "2027-01-05",
+      "employees": 22,
+      "layoff_type": "Layoff Permanent",
+      "county": "Wake",
+      "city": "New Hill",
+      "address": "5413 Shearon Harris Road",
+      "industry": ""
+    },
+    {
+      "state": "NC",
+      "company": "EnergySolutions Nuclear Services",
+      "notice_date": "2026-12-30",
+      "effective_date": "2027-01-05",
+      "employees": 34,
+      "layoff_type": "Layoff Permanent",
+      "county": "Mecklenburg",
+      "city": "Huntersville",
+      "address": "12700 Hagers Ferry Road",
+      "industry": ""
+    },
+    {
+      "state": "NC",
+      "company": "ACTS Airport Services, Inc.",
+      "notice_date": "2026-12-30",
+      "effective_date": "2027-03-01",
+      "employees": 48,
+      "layoff_type": "Layoff Permanent",
+      "county": "Mecklenburg",
+      "city": "Charlotte",
+      "address": "5501 Josh Birmingham Parkway",
       "industry": ""
     }
   ]
